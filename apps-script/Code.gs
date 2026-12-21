@@ -14,9 +14,9 @@
  */
 
 const CONFIG = {
-  // Ersetze DEIN_USER/DEIN_REPO mit deinem GitHub-Repository (Branch ggf. main)
+  // Raw-URL zu deinem GitHub-Repository (Branch main)
   GITHUB_DASHBOARD_JSON_URL:
-    "https://raw.githubusercontent.com/DEIN_USER/DEIN_REPO/main/docs/data/dashboard.json",
+    "https://raw.githubusercontent.com/Late-bloomer420/pro-automation-hub/main/docs/data/dashboard.json",
   // Empfänger für Zusammenfassung & Preisalarme (leer = eigenes Google-Konto)
   RECIPIENT_EMAIL: "",
   // Uhrzeit für den täglichen Morgen-Digest (0-23)

@@ -2,6 +2,10 @@
 
 Dein modulares, serverloses Komplett-Paket für **Preis-Tracking**, **News-Monitoring**, **Webseiten-Änderungserkennung**, **Google-Sheets/Gmail-Automatisierung**, **Colab-Datenauswertung** und ein **Live-Dashboard** – komplett ohne eigenen Server.
 
+- **Live-Dashboard (GitHub Pages):** https://late-bloomer420.github.io/pro-automation-hub/
+- **Google Colab (1-Klick-Start):** https://colab.research.google.com/github/Late-bloomer420/pro-automation-hub/blob/main/notebooks/auswertung_colab.ipynb
+- **Rohdaten JSON (für Apps Script):** https://raw.githubusercontent.com/Late-bloomer420/pro-automation-hub/main/docs/data/dashboard.json
+
 ## Architektur im Überblick
 
 | Baustein | Aufgabe | Läuft wo? |
