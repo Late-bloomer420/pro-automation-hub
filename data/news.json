@@ -12,8 +12,8 @@
       "Agent",
       "Cloud"
     ],
-    "collected_at": "2026-12-21T10:22:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-21T10:39:45+00:00",
+    "is_new": false
   },
   {
     "id": "9f8ca130570c07f4",
@@ -28,8 +28,8 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-21T10:22:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-21T10:39:45+00:00",
+    "is_new": false
   },
   {
     "id": "00b6697ed6bc7da8",
@@ -43,8 +43,8 @@
       "Google",
       "Cloud"
     ],
-    "collected_at": "2026-12-21T10:22:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-21T10:39:45+00:00",
+    "is_new": false
   },
   {
     "id": "9f2705964cef72fe",
@@ -60,8 +60,8 @@
       "GitHub",
       "Cloud"
     ],
-    "collected_at": "2026-12-21T10:22:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-21T10:39:45+00:00",
+    "is_new": false
   },
   {
     "id": "3fab204318e29ce5",
@@ -75,7 +75,7 @@
       "GitHub",
       "Sicherheit"
     ],
-    "collected_at": "2026-12-21T10:22:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-21T10:39:45+00:00",
+    "is_new": false
   }
 ]
