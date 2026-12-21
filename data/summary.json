@@ -1,38 +1,17 @@
 {
-  "run_at": "2026-12-21T10:39:45+00:00",
-  "mode": "demo",
+  "run_at": "2026-12-21T21:32:52+00:00",
+  "mode": "live",
   "prices_checked": 3,
-  "price_alerts": [
-    {
-      "timestamp": "2026-12-21T10:39:45+00:00",
-      "tracker_id": "sony-wh1000xm5",
-      "name": "Sony WH-1000XM5 Kopfhörer",
-      "url": "https://example.com/shop/sony-wh1000xm5",
-      "price": 269.0,
-      "target_price": 279.0,
-      "currency": "EUR",
-      "method": "selector:.product-price",
-      "is_alert": true,
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "timestamp": "2026-12-21T10:39:45+00:00",
-      "tracker_id": "ssd-2tb-nvme",
-      "name": "Samsung 990 PRO 2TB NVMe SSD",
-      "url": "https://example.com/shop/samsung-990-pro-2tb",
-      "price": 141.9,
-      "target_price": 145.0,
-      "currency": "EUR",
-      "method": "selector:.price-current",
-      "is_alert": true,
-      "status": "ok",
-      "error": ""
-    }
-  ],
-  "news_new_count": 0,
-  "news_total_count": 5,
+  "price_alerts": [],
+  "news_new_count": 20,
+  "news_total_count": 25,
   "pages_checked": 2,
   "pages_changed": [],
-  "errors": []
+  "errors": [
+    "Preis-Tracker 'Sony WH-1000XM5 Kopfhörer': Abruf fehlgeschlagen für https://example.com/shop/sony-wh1000xm5: 404 Client Error: Not Found for url: https://example.com/shop/sony-wh1000xm5",
+    "Preis-Tracker 'Kindle Paperwhite (16 GB)': Abruf fehlgeschlagen für https://example.com/shop/kindle-paperwhite: 404 Client Error: Not Found for url: https://example.com/shop/kindle-paperwhite",
+    "Preis-Tracker 'Samsung 990 PRO 2TB NVMe SSD': Abruf fehlgeschlagen für https://example.com/shop/samsung-990-pro-2tb: 404 Client Error: Not Found for url: https://example.com/shop/samsung-990-pro-2tb",
+    "Web-Monitor 'Produkt-Changelog & Releases': Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog",
+    "Web-Monitor 'Förderungen & Fristen': Abruf fehlgeschlagen für https://example.com/foerderungen: 404 Client Error: Not Found for url: https://example.com/foerderungen"
+  ]
 }

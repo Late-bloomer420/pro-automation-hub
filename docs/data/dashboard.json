@@ -3,56 +3,35 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2026-12-21T10:39:45+00:00",
-    "mode": "demo",
+    "run_at": "2026-12-21T21:32:52+00:00",
+    "mode": "live",
     "prices_checked": 3,
-    "price_alerts": [
-      {
-        "timestamp": "2026-12-21T10:39:45+00:00",
-        "tracker_id": "sony-wh1000xm5",
-        "name": "Sony WH-1000XM5 Kopfhörer",
-        "url": "https://example.com/shop/sony-wh1000xm5",
-        "price": 269.0,
-        "target_price": 279.0,
-        "currency": "EUR",
-        "method": "selector:.product-price",
-        "is_alert": true,
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "timestamp": "2026-12-21T10:39:45+00:00",
-        "tracker_id": "ssd-2tb-nvme",
-        "name": "Samsung 990 PRO 2TB NVMe SSD",
-        "url": "https://example.com/shop/samsung-990-pro-2tb",
-        "price": 141.9,
-        "target_price": 145.0,
-        "currency": "EUR",
-        "method": "selector:.price-current",
-        "is_alert": true,
-        "status": "ok",
-        "error": ""
-      }
-    ],
-    "news_new_count": 0,
-    "news_total_count": 5,
+    "price_alerts": [],
+    "news_new_count": 20,
+    "news_total_count": 25,
     "pages_checked": 2,
     "pages_changed": [],
-    "errors": []
+    "errors": [
+      "Preis-Tracker 'Sony WH-1000XM5 Kopfhörer': Abruf fehlgeschlagen für https://example.com/shop/sony-wh1000xm5: 404 Client Error: Not Found for url: https://example.com/shop/sony-wh1000xm5",
+      "Preis-Tracker 'Kindle Paperwhite (16 GB)': Abruf fehlgeschlagen für https://example.com/shop/kindle-paperwhite: 404 Client Error: Not Found for url: https://example.com/shop/kindle-paperwhite",
+      "Preis-Tracker 'Samsung 990 PRO 2TB NVMe SSD': Abruf fehlgeschlagen für https://example.com/shop/samsung-990-pro-2tb: 404 Client Error: Not Found for url: https://example.com/shop/samsung-990-pro-2tb",
+      "Web-Monitor 'Produkt-Changelog & Releases': Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog",
+      "Web-Monitor 'Förderungen & Fristen': Abruf fehlgeschlagen für https://example.com/foerderungen: 404 Client Error: Not Found for url: https://example.com/foerderungen"
+    ]
   },
   "prices": [
     {
-      "timestamp": "2026-12-21T10:39:45+00:00",
+      "timestamp": "2026-12-21T21:32:27+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
-      "price": 269.0,
+      "price": null,
       "target_price": 279.0,
       "currency": "EUR",
-      "method": "selector:.product-price",
-      "is_alert": true,
-      "status": "ok",
-      "error": "",
+      "method": "",
+      "is_alert": false,
+      "status": "error",
+      "error": "Abruf fehlgeschlagen für https://example.com/shop/sony-wh1000xm5: 404 Client Error: Not Found for url: https://example.com/shop/sony-wh1000xm5",
       "min_price": 269.0,
       "max_price": 319.0,
       "delta": 0.0,
@@ -108,17 +87,17 @@
       ]
     },
     {
-      "timestamp": "2026-12-21T10:39:45+00:00",
+      "timestamp": "2026-12-21T21:32:27+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
-      "price": 142.99,
+      "price": null,
       "target_price": 139.0,
       "currency": "EUR",
-      "method": "selector:[data-price]",
+      "method": "",
       "is_alert": false,
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "Abruf fehlgeschlagen für https://example.com/shop/kindle-paperwhite: 404 Client Error: Not Found for url: https://example.com/shop/kindle-paperwhite",
       "min_price": 142.99,
       "max_price": 159.99,
       "delta": 0.0,
@@ -174,17 +153,17 @@
       ]
     },
     {
-      "timestamp": "2026-12-21T10:39:45+00:00",
+      "timestamp": "2026-12-21T21:32:27+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
-      "price": 141.9,
+      "price": null,
       "target_price": 145.0,
       "currency": "EUR",
-      "method": "selector:.price-current",
-      "is_alert": true,
-      "status": "ok",
-      "error": "",
+      "method": "",
+      "is_alert": false,
+      "status": "error",
+      "error": "Abruf fehlgeschlagen für https://example.com/shop/samsung-990-pro-2tb: 404 Client Error: Not Found for url: https://example.com/shop/samsung-990-pro-2tb",
       "min_price": 141.9,
       "max_price": 162.5,
       "delta": 0.0,
@@ -241,6 +220,297 @@
     }
   ],
   "news": [
+    {
+      "id": "3abfa3df08d6ac69",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini Helium: Google präsentiert die nächste KI - heise online",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjRNc3RKa3V6NHdjR0hfc0tzQkJ4cURvTTBZOEF4alRaSGcySXliUmtLZzh1Q3o1dWxoVjBkUXBCcjdTTjNKZTZxcVFSMTFNS21scnNpTFR6SjZSUkhLQ0JYM1pBZEZnV05YMzZDZmlSQUZKdkxCVjhnQWdtMWFEaWVOeVNmazVoVTl5RnBjVnZNQU0?oc=5",
+      "published": "Sat, 19 Dec 2026 11:02:00 GMT",
+      "summary": "Gemini Helium: Google präsentiert die nächste KI heise online",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "4fbdd068bda569d3",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Antigravity kommt aufs iPhone, aber nicht nach Deutschland - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNk1iRlZWQlh2VmVFeFNtY1YzTFVVTjZfWjV3TzhKVGxWQ2VWOUc3eEhXeHVGaVFBMmxTeE5Zb3UzbzM1UFRCaU5YMVktdWNlRzhtVUZIejU1OWlYX0Z5azdteHlVR2gxSFRmaWtfVHBZTlZTYzdtMzM3dm1XS1lpaWF5QzJJd09zMDNFSTVR?oc=5",
+      "published": "Mon, 21 Dec 2026 19:56:46 GMT",
+      "summary": "Google Antigravity kommt aufs iPhone, aber nicht nach Deutschland Pasquale Pillitteri",
+      "matched_keywords": [
+        "Google"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "78b0abec3f99841b",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Maps auf CarPlay: Gemini hilft unterwegs mit Sprachbefehlen - BornCity",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbGc5OGcxRGpEMVcwdFBVbTdVUlphYUtfcWE1TEdnMER1V2pVcnp3czVRTy1NMnNGX2g2ejgzS1lKWmFOVDJoM2VzeXJhZlJ3QldxV1U4VjZpcTZxLUxaeVZ6azByVDFmbjMxY2V1SF9lZ1dFNHlzZ1JXNGh0MFpMcHlGdDQ2c1lzSnZZU1VPV05tX25POENR?oc=5",
+      "published": "Mon, 21 Dec 2026 14:40:06 GMT",
+      "summary": "Google Maps auf CarPlay: Gemini hilft unterwegs mit Sprachbefehlen BornCity",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "d9c1be92c7b6d67f",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini Helium: Google arbeitet sich durchs Periodensystem - Trending Topics",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYlJNZlhwLXlYZUxaUXo5clRabjhWMHJ1UE15ZkR2STFWOUxZcGNIRng4OGhJNS1FRzVkRGZrRHRqZzR2WnlzNWtDejdiTlk5dE43NE1OVGQwQWRtVzZONmFzRkFlQkR2b3ZoWUpvT2JkelRN?oc=5",
+      "published": "Fri, 18 Dec 2026 16:51:00 GMT",
+      "summary": "Gemini Helium: Google arbeitet sich durchs Periodensystem Trending Topics",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "5f1fe3dc6e7624a3",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Claude Opus 5.6 vs. Gemini 4 Argon: Nach Argons Ausstieg - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50azNUMndhODZhYW5nby0ycnR0Qk5BSW1MTGw2N0lrREdqZFRfdFhnMXRwMm56OGJXRTNzWllFeFZ1ZHlyYlVVaEhRMmpvR2hJX3N5SWpJUXlneXQ4VDU0M2dRWkxkcFR1U1Y2dVVVajM2VjJQUHc?oc=5",
+      "published": "Mon, 21 Dec 2026 20:51:32 GMT",
+      "summary": "Claude Opus 5.6 vs. Gemini 4 Argon: Nach Argons Ausstieg OrcaRouter",
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "40dcce882b8a1fe3",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Wallet: Neue Gemini-Funktion macht App noch nützlicher - Giga",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmRXN0pmb3B0clRyYzBJNkRJVGlobDJMNkY1MThibWM5RndDdEk3TGNGeEkyaWVrMm54UXlyTkVPOGtmVDNmc2FrN3ZQSTlTX3p1ZXF4Y29Fb3R6XzB4NGp1TVpfdHdEems3THlPWDJKSnpWZmNMSnRKV3ZQbG5XSkRaWHpKbEl0WUl0dzhMRURPekRyb2wyLXVaaUxXQ1dHTmFqVWkyam5NSUt0eFVKZHFCM0E?oc=5",
+      "published": "Mon, 21 Dec 2026 07:38:31 GMT",
+      "summary": "Google Wallet: Neue Gemini-Funktion macht App noch nützlicher Giga",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "14ed56d47834da83",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
+      "published": "Sat, 19 Dec 2026 09:16:00 GMT",
+      "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "cf3582c19e96d15e",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Gemini: Lücke ließ Chat-Titel fremder Nutzer mitlesen - Caschys Blog",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFBveUs5djQ1bTNnamZpNk9EOTY3MUdubTNjWmZfbXpfc2R0aW1lTGpBYkhUTVRqTk5aM1EtMnZweGlhUHI0NzBnVXgzTDhsQ2s0QkRjVDItejN5QUE5NEZDeThMMThMcFMtZFRBNEJ3V1lzU2lmZGI3R1JkbDZGVVpZN01FNnJGMUJXa05xTEQ4YTNJS1E?oc=5",
+      "published": "Mon, 21 Dec 2026 06:00:03 GMT",
+      "summary": "Google Gemini: Lücke ließ Chat-Titel fremder Nutzer mitlesen Caschys Blog",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "7b3c0c4c40e649ba",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google startet neues KI-Modell Gemini Helium als schnelles Arbeits- und Agentenmodell - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDNwb2NGdUZuaks1S0tJX2k5UHNxTl8xQ1dFVzRuR3BTQjBGMWRpeWU2dmdwdWZMQzF2U3VpZy11UzVZeW15LVJkUWxKU1BfTGk0cklJT3piMDZKX2dULVB2c3JRc1JmdDFLQnVMWlBJZms0Q0d6NW1zeERZbXVzYVJacFJyOGcyV3Z4Q1pYVHRNWVdQeWZWbWFqWE0zdjZMYmc4Z2VQeXNFT3dO?oc=5",
+      "published": "Fri, 18 Dec 2026 18:14:29 GMT",
+      "summary": "Google startet neues KI-Modell Gemini Helium als schnelles Arbeits- und Agentenmodell The Decoder",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google",
+        "Agent"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "9638ff77ded95509",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Vorsicht bei Google Gemini – auch Mitarbeiter anderer Firmen können deine privaten Fotos sehen - Mimikama",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93Um42M3FTTjljbUoyUVFiaE1tMm91bV96a280VVdEM25RcnlOVXRRLWxOSzc1NkMwbW5rLVhnTHh1NnU4bFR6SjFSZFJJekRRN0RTSHBPeGFidjZOelp1Z0Q4MG55T1QzdklN?oc=5",
+      "published": "Fri, 18 Dec 2026 10:40:56 GMT",
+      "summary": "Vorsicht bei Google Gemini – auch Mitarbeiter anderer Firmen können deine privaten Fotos sehen Mimikama",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "9ea5389d5a599f7c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
+      "link": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T21:09:00+01:00",
+      "summary": "Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "470f45078aba840c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
+      "link": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T20:30:00+01:00",
+      "summary": "Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "bed3e508653b6618",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
+      "link": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T18:01:00+01:00",
+      "summary": "Wer künftig Zugang zu den leistungsfähigsten KI-Modellen bekommt, könnte auch eine Frage des Geldes sein. OpenAI will am Erfolg seiner Kunden mitverdienen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "dff4662ede6b4af4",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
+      "link": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T16:50:00+01:00",
+      "summary": "Die EU-Kommission prüft Nvidias Kauf der KI-Plattform Hugging Face – auf eigenen Wunsch des Chipkonzerns.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "fa3f714a996761d8",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
+      "link": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T15:43:00+01:00",
+      "summary": "Ausgerechnet beim Ausbau seiner KI-Infrastruktur drohen OpenAI strengere Kreditbedingungen. Zuletzt blieb das Umsatzwachstum hinter den Erwartungen zurück.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "6e2879f6f8661363",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "KI-Update kompakt: Mistral, Datenschutz, Claude Conjectures, PIN-Diebstahl",
+      "link": "https://www.heise.de/news/KI-Update-kompakt-Mistral-Datenschutz-Claude-Conjectures-PIN-Diebstahl-11566133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T15:00:00+01:00",
+      "summary": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "650e718289bd5987",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Halo wird Kinofilm, Warcraft Serie: Erweiterte Skydance-Partnerschaft mit Xbox",
+      "link": "https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T13:47:00+01:00",
+      "summary": "Xbox und Skydance planen Neuauflagen von Warcraft und Halo – mit vertauschten Rollen: Halo wird ein Film, Warcraft eine Serie.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "08b89bcb186b414b",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
+      "link": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T11:23:00+01:00",
+      "summary": "Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "2346b43a5d7b445e",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
+      "link": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T08:51:00+01:00",
+      "summary": "Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis.",
+      "matched_keywords": [
+        "KI",
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "96979a2572efb374",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise-Angebot: c’t-Webinar: Copilot kann mehr als chatten – Microsofts KI ausreizen",
+      "link": "https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T08:00:00+01:00",
+      "summary": "Wer Copilot nur für schnelle Antworten nutzt, verschenkt nützliche Funktionen. Das Webinar zeigt Vorlagen, Teamarbeit und Arbeitsbereiche.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-21T21:32:41+00:00",
+      "is_new": true
+    },
     {
       "id": "72106d4bc90a446e",
       "source_id": "ki-google-news",
@@ -323,7 +593,7 @@
   ],
   "pages": [
     {
-      "timestamp": "2026-12-21T10:39:45+00:00",
+      "timestamp": "2026-12-21T21:32:42+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -331,11 +601,11 @@
       "content_hash": "82fbd0c5bb4d91ca520ec8f1acd6da0bf8220eff5aa41283d31db3da1d8c975f",
       "previous_hash": "82fbd0c5bb4d91ca520ec8f1acd6da0bf8220eff5aa41283d31db3da1d8c975f",
       "diff_preview": "",
-      "status": "ok",
-      "error": ""
+      "status": "error",
+      "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2026-12-21T10:39:45+00:00",
+      "timestamp": "2026-12-21T21:32:42+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
@@ -343,8 +613,8 @@
       "content_hash": "44ecad01efeb967ae57ea7897ed4d8af5d0b2b31c867fe9815c398ad509b2e91",
       "previous_hash": "44ecad01efeb967ae57ea7897ed4d8af5d0b2b31c867fe9815c398ad509b2e91",
       "diff_preview": "",
-      "status": "ok",
-      "error": ""
+      "status": "error",
+      "error": "Abruf fehlgeschlagen für https://example.com/foerderungen: 404 Client Error: Not Found for url: https://example.com/foerderungen"
     }
   ]
 }

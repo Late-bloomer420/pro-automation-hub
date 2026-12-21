@@ -1,10 +1,16 @@
 # Pro Automation Hub – Laufbericht
-- **Zeitpunkt (UTC):** 2026-12-21T10:39:45+00:00
-- **Modus:** `demo`
-- **Preise geprüft:** 3 (Alarme: 2)
-- **Neue News:** 0 (Gesamt gespeichert: 5)
+- **Zeitpunkt (UTC):** 2026-12-21T21:32:52+00:00
+- **Modus:** `live`
+- **Preise geprüft:** 3 (Alarme: 0)
+- **Neue News:** 20 (Gesamt gespeichert: 25)
 - **Webseiten geprüft:** 2 (Änderungen: 0)
 
-## Preisalarme
-- **Sony WH-1000XM5 Kopfhörer**: 269.00 EUR (Ziel: <= 279.00 EUR) – https://example.com/shop/sony-wh1000xm5
-- **Samsung 990 PRO 2TB NVMe SSD**: 141.90 EUR (Ziel: <= 145.00 EUR) – https://example.com/shop/samsung-990-pro-2tb
+## Neue News-Highlights
+- [Gemini Helium: Google präsentiert die nächste KI - heise online](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjRNc3RKa3V6NHdjR0hfc0tzQkJ4cURvTTBZOEF4alRaSGcySXliUmtLZzh1Q3o1dWxoVjBkUXBCcjdTTjNKZTZxcVFSMTFNS21scnNpTFR6SjZSUkhLQ0JYM1pBZEZnV05YMzZDZmlSQUZKdkxCVjhnQWdtMWFEaWVOeVNmazVoVTl5RnBjVnZNQU0?oc=5) (KI & Google Updates (DE)) `[Gemini, KI, Google]`
+- [Google Antigravity kommt aufs iPhone, aber nicht nach Deutschland - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNk1iRlZWQlh2VmVFeFNtY1YzTFVVTjZfWjV3TzhKVGxWQ2VWOUc3eEhXeHVGaVFBMmxTeE5Zb3UzbzM1UFRCaU5YMVktdWNlRzhtVUZIejU1OWlYX0Z5azdteHlVR2gxSFRmaWtfVHBZTlZTYzdtMzM3dm1XS1lpaWF5QzJJd09zMDNFSTVR?oc=5) (KI & Google Updates (DE)) `[Google]`
+- [Google Maps auf CarPlay: Gemini hilft unterwegs mit Sprachbefehlen - BornCity](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbGc5OGcxRGpEMVcwdFBVbTdVUlphYUtfcWE1TEdnMER1V2pVcnp3czVRTy1NMnNGX2g2ejgzS1lKWmFOVDJoM2VzeXJhZlJ3QldxV1U4VjZpcTZxLUxaeVZ6azByVDFmbjMxY2V1SF9lZ1dFNHlzZ1JXNGh0MFpMcHlGdDQ2c1lzSnZZU1VPV05tX25POENR?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
+- [Gemini Helium: Google arbeitet sich durchs Periodensystem - Trending Topics](https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYlJNZlhwLXlYZUxaUXo5clRabjhWMHJ1UE15ZkR2STFWOUxZcGNIRng4OGhJNS1FRzVkRGZrRHRqZzR2WnlzNWtDejdiTlk5dE43NE1OVGQwQWRtVzZONmFzRkFlQkR2b3ZoWUpvT2JkelRN?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
+- [Claude Opus 5.6 vs. Gemini 4 Argon: Nach Argons Ausstieg - OrcaRouter](https://news.google.com/rss/articles/CBMidkFVX3lxTE50azNUMndhODZhYW5nby0ycnR0Qk5BSW1MTGw2N0lrREdqZFRfdFhnMXRwMm56OGJXRTNzWllFeFZ1ZHlyYlVVaEhRMmpvR2hJX3N5SWpJUXlneXQ4VDU0M2dRWkxkcFR1U1Y2dVVVajM2VjJQUHc?oc=5) (KI & Google Updates (DE)) `[Gemini]`
+- [Google Wallet: Neue Gemini-Funktion macht App noch nützlicher - Giga](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmRXN0pmb3B0clRyYzBJNkRJVGlobDJMNkY1MThibWM5RndDdEk3TGNGeEkyaWVrMm54UXlyTkVPOGtmVDNmc2FrN3ZQSTlTX3p1ZXF4Y29Fb3R6XzB4NGp1TVpfdHdEems3THlPWDJKSnpWZmNMSnRKV3ZQbG5XSkRaWHpKbEl0WUl0dzhMRURPekRyb2wyLXVaaUxXQ1dHTmFqVWkyam5NSUt0eFVKZHFCM0E?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
+- [Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5) (KI & Google Updates (DE)) `[Gemini]`
+- [Google Gemini: Lücke ließ Chat-Titel fremder Nutzer mitlesen - Caschys Blog](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFBveUs5djQ1bTNnamZpNk9EOTY3MUdubTNjWmZfbXpfc2R0aW1lTGpBYkhUTVRqTk5aM1EtMnZweGlhUHI0NzBnVXgzTDhsQ2s0QkRjVDItejN5QUE5NEZDeThMMThMcFMtZFRBNEJ3V1lzU2lmZGI3R1JkbDZGVVpZN01FNnJGMUJXa05xTEQ4YTNJS1E?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
