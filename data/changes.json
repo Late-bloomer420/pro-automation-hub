@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-12-21T10:22:18+00:00",
+    "monitor_id": "status-releases",
+    "name": "Produkt-Changelog & Releases",
+    "url": "https://example.com/changelog",
+    "changed": true,
+    "content_hash": "82fbd0c5bb4d91ca520ec8f1acd6da0bf8220eff5aa41283d31db3da1d8c975f",
+    "previous_hash": "initial-demo-hash-v1",
+    "diff_preview": "--- vorher\n+++ jetzt\n@@ -1,3 +1,4 @@\n-Release v2.3\n+Release v2.4 (NEU)\n+- Neue Preisalarm-Schwellenwerte pro Produkt\n+- Direkt-Export nach Google Sheets & Gmail Digest\n - Verbesserte Export-Funktion\n-- Bugfixes im Dashboard",
+    "status": "ok",
+    "error": ""
+  },
+  {
+    "timestamp": "2026-12-21T10:22:18+00:00",
+    "monitor_id": "foerderungen-portal",
+    "name": "Förderungen & Fristen",
+    "url": "https://example.com/foerderungen",
+    "changed": false,
+    "content_hash": "44ecad01efeb967ae57ea7897ed4d8af5d0b2b31c867fe9815c398ad509b2e91",
+    "previous_hash": "44ecad01efeb967ae57ea7897ed4d8af5d0b2b31c867fe9815c398ad509b2e91",
+    "diff_preview": "",
+    "status": "ok",
+    "error": ""
+  }
+]

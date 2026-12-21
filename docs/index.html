@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pro Automation Hub – Live Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #263348;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --danger: #f87171;
+    }
+    body.light {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --primary: #0284c7;
+      --success: #059669;
+      --warning: #d97706;
+      --danger: #dc2626;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 20px 16px 48px; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+      margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .subtitle { color: var(--muted); font-size: 0.875rem; margin-top: 2px; }
+    .btn {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.85rem;
+    }
+    .btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .kpis {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 20px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    }
+    .kpi-label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.7rem; font-weight: 700; margin-top: 4px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;
+    }
+    .badge-ok { background: rgba(52, 211, 153, 0.16); color: var(--success); }
+    .badge-warn { background: rgba(251, 191, 36, 0.16); color: var(--warning); }
+    .badge-info { background: rgba(56, 189, 248, 0.16); color: var(--primary); }
+    .price-row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px; }
+    .price-big { font-size: 1.5rem; font-weight: 700; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .search-bar {
+      width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--text); margin-bottom: 12px; font-size: 0.9rem;
+    }
+    .news-item { padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .news-item:last-child { border-bottom: none; }
+    pre.diff {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
+      padding: 10px; overflow-x: auto; font-size: 0.8rem; color: var(--text);
+    }
+    .hidden { display: none; }
+    svg.chart { width: 100%; height: 220px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="project-title">Pro Automation Hub</h1>
+        <div class="subtitle" id="last-run">Lade Dashboard-Daten...</div>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn" id="theme-toggle">Hell / Dunkel</button>
+      </div>
+    </header>
+
+    <section class="kpis" id="kpi-grid"></section>
+
+    <nav class="tabs">
+      <button class="btn active" data-tab="prices">Preis-Tracker</button>
+      <button class="btn" data-tab="news">News-Feed</button>
+      <button class="btn" data-tab="pages">Web-Monitor</button>
+    </nav>
+
+    <section id="tab-prices">
+      <div class="card" style="margin-bottom:14px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+          <strong>Preisverlauf &amp; Zielpreis</strong>
+          <select id="product-select" class="btn"></select>
+        </div>
+        <div id="chart-container"></div>
+      </div>
+      <div class="grid-2" id="price-cards"></div>
+    </section>
+
+    <section id="tab-news" class="hidden">
+      <div class="card">
+        <input id="news-search" class="search-bar" type="search" placeholder="News nach Titel, Quelle oder Keyword filtern..." />
+        <div id="news-list"></div>
+      </div>
+    </section>
+
+    <section id="tab-pages" class="hidden">
+      <div class="grid-2" id="page-cards"></div>
+    </section>
+  </div>
+
+  <script>
+    let STATE = null;
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.body.classList.toggle("light");
+      if (STATE) renderChart(document.getElementById("product-select").value);
+    });
+
+    document.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-tab]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const target = btn.dataset.tab;
+        ["prices", "news", "pages"].forEach((t) => {
+          document.getElementById("tab-" + t).classList.toggle("hidden", t !== target);
+        });
+      });
+    });
+
+    function fmtPrice(val, cur = "EUR") {
+      if (val === null || val === undefined) return "–";
+      return Number(val).toLocaleString("de-AT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " " + cur;
+    }
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function renderChart(trackerId) {
+      const container = document.getElementById("chart-container");
+      const item = (STATE.prices || []).find((p) => p.tracker_id === trackerId) || (STATE.prices || [])[0];
+      if (!item || !item.history || item.history.length === 0) {
+        container.innerHTML = '<div class="subtitle">Noch keine Verlaufsdaten vorhanden.</div>';
+        return;
+      }
+
+      const hist = item.history;
+      const w = 720, h = 210, padL = 56, padR = 20, padT = 18, padB = 30;
+      const vals = hist.map((d) => d.price);
+      if (item.target_price) vals.push(item.target_price);
+      const minV = Math.min(...vals) * 0.96;
+      const maxV = Math.max(...vals) * 1.03;
+      const span = Math.max(1, maxV - minV);
+
+      const xFor = (i) => padL + (i / Math.max(1, hist.length - 1)) * (w - padL - padR);
+      const yFor = (v) => padT + (1 - (v - minV) / span) * (h - padT - padB);
+
+      const points = hist.map((d, i) => `${xFor(i).toFixed(1)},${yFor(d.price).toFixed(1)}`).join(" ");
+      const targetY = item.target_price ? yFor(item.target_price) : null;
+
+      let svg = `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">`;
+      for (let g = 0; g <= 3; g++) {
+        const y = padT + (g / 3) * (h - padT - padB);
+        const val = maxV - (g / 3) * span;
+        svg += `<line x1="${padL}" y1="${y}" x2="${w - padR}" y2="${y}" stroke="var(--border)" stroke-dasharray="3,3" />`;
+        svg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="var(--muted)" font-size="12">${val.toFixed(0)}</text>`;
+      }
+      if (targetY !== null) {
+        svg += `<line x1="${padL}" y1="${targetY}" x2="${w - padR}" y2="${targetY}" stroke="var(--success)" stroke-width="2" stroke-dasharray="6,4" />`;
+        svg += `<text x="${w - padR}" y="${targetY - 6}" text-anchor="end" fill="var(--success)" font-size="12">Ziel: ${fmtPrice(item.target_price, item.currency)}</text>`;
+      }
+      svg += `<polyline fill="none" stroke="var(--primary)" stroke-width="3" points="${points}" />`;
+      hist.forEach((d, i) => {
+        svg += `<circle cx="${xFor(i)}" cy="${yFor(d.price)}" r="4.5" fill="${d.is_alert ? "var(--success)" : "var(--primary)"}"><title>${d.timestamp.slice(0, 10)}: ${fmtPrice(d.price, item.currency)}</title></circle>`;
+      });
+      svg += `<text x="${padL}" y="${h - 8}" fill="var(--muted)" font-size="12">${hist[0].timestamp.slice(0, 10)}</text>`;
+      svg += `<text x="${w - padR}" y="${h - 8}" text-anchor="end" fill="var(--muted)" font-size="12">${hist[hist.length - 1].timestamp.slice(0, 10)}</text>`;
+      svg += "</svg>";
+      container.innerHTML = svg;
+    }
+
+    function renderNews(filterText = "") {
+      const q = filterText.trim().toLowerCase();
+      const list = (STATE.news || []).filter((n) => {
+        if (!q) return true;
+        return (n.title + " " + n.source_name + " " + (n.matched_keywords || []).join(" ")).toLowerCase().includes(q);
+      });
+      const el = document.getElementById("news-list");
+      if (list.length === 0) {
+        el.innerHTML = '<div class="subtitle">Keine passenden News gefunden.</div>';
+        return;
+      }
+      el.innerHTML = list.map((n) => `
+        <div class="news-item">
+          <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <a href="${esc(n.link)}" target="_blank" rel="noopener"><strong>${esc(n.title)}</strong></a>
+            ${n.is_new ? '<span class="badge badge-ok">NEU</span>' : ""}
+          </div>
+          <div class="subtitle">${esc(n.source_name)} · ${esc((n.published || "").slice(0, 22))}</div>
+          ${n.summary ? `<div style="margin-top:4px;font-size:0.9rem;">${esc(n.summary)}</div>` : ""}
+          <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;">
+            ${(n.matched_keywords || []).map((k) => `<span class="badge badge-info">${esc(k)}</span>`).join("")}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderAll(data) {
+      STATE = data;
+      const s = data.summary || {};
+      document.getElementById("project-title").textContent = data.project_name || "Pro Automation Hub";
+      document.getElementById("last-run").textContent =
+        `Letzter Lauf: ${(s.run_at || "").replace("T", " ").replace("+00:00", " UTC")} · ${data.schedule_hint || ""} · Modus: ${s.mode || "live"}`;
+
+      document.getElementById("kpi-grid").innerHTML = `
+        <div class="card"><div class="kpi-label">Preisalarme</div><div class="kpi-value" style="color:var(--success);">${(s.price_alerts || []).length}</div></div>
+        <div class="card"><div class="kpi-label">Geprüfte Produkte</div><div class="kpi-value">${s.prices_checked || 0}</div></div>
+        <div class="card"><div class="kpi-label">Neue News</div><div class="kpi-value" style="color:var(--primary);">${s.news_new_count || 0}</div></div>
+        <div class="card"><div class="kpi-label">Geänderte Seiten</div><div class="kpi-value" style="color:var(--warning);">${(s.pages_changed || []).length}</div></div>
+      `;
+
+      const select = document.getElementById("product-select");
+      select.innerHTML = (data.prices || []).map((p) => `<option value="${esc(p.tracker_id)}">${esc(p.name)}</option>`).join("");
+      select.onchange = () => renderChart(select.value);
+      if (data.prices && data.prices.length) renderChart(data.prices[0].tracker_id);
+
+      document.getElementById("price-cards").innerHTML = (data.prices || []).map((p) => `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+            <strong><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></strong>
+            <span class="badge ${p.is_alert ? "badge-ok" : "badge-info"}">${p.is_alert ? "ZIEL ERREICHT" : "BEOBACHTET"}</span>
+          </div>
+          <div class="price-row">
+            <span class="price-big">${fmtPrice(p.price, p.currency)}</span>
+            <span class="subtitle">Ziel: &le; ${fmtPrice(p.target_price, p.currency)}</span>
+          </div>
+          <div class="subtitle" style="margin-top:6px;">
+            Min: ${fmtPrice(p.min_price, p.currency)} · Max: ${fmtPrice(p.max_price, p.currency)} · Delta: ${p.delta > 0 ? "+" : ""}${p.delta} ${p.currency}
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("news-search").oninput = (e) => renderNews(e.target.value);
+      renderNews("");
+
+      document.getElementById("page-cards").innerHTML = (data.pages || []).map((pg) => `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+            <strong><a href="${esc(pg.url)}" target="_blank" rel="noopener">${esc(pg.name)}</a></strong>
+            <span class="badge ${pg.changed ? "badge-warn" : "badge-ok"}">${pg.changed ? "GEÄNDERT" : "UNVERÄNDERT"}</span>
+          </div>
+          <div class="subtitle" style="margin-top:4px;">Hash: <code>${esc((pg.content_hash || "").slice(0, 12))}</code></div>
+          ${pg.diff_preview ? `<pre class="diff">${esc(pg.diff_preview)}</pre>` : '<div class="subtitle" style="margin-top:8px;">Keine inhaltliche Änderung seit dem letzten Check.</div>'}
+        </div>
+      `).join("");
+    }
+
+    fetch("data/dashboard.json")
+      .then((r) => r.json())
+      .then(renderAll)
+      .catch(() => {
+        document.getElementById("last-run").textContent =
+          "Hinweis: Öffne das Dashboard über GitHub Pages oder `python3 -m http.server -d docs 8000`, damit data/dashboard.json geladen werden kann.";
+      });
+  </script>
+</body>
+</html>

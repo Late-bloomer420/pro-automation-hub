@@ -1,0 +1,74 @@
+name: Pro Automation Hub (Mehrmals täglich)
+
+on:
+  schedule:
+    # Läuft 6x täglich (alle 4 Stunden: 02:00, 06:00, 10:00, 14:00, 18:00, 22:00 MEZ)
+    - cron: "0 1,5,9,13,17,21 * * *"
+  workflow_dispatch:
+    inputs:
+      demo_mode:
+        description: "Demo-Modus statt Live-Abruf testen?"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      only_modules:
+        description: "Optional nur bestimmte Module (z.B. prices,news,pages)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  run-trackers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Abhängigkeiten installieren
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Tracker ausführen
+        env:
+          APPS_SCRIPT_WEBHOOK_URL: ${{ secrets.APPS_SCRIPT_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          ARGS="--notify"
+          if [ "${{ github.event.inputs.demo_mode }}" = "true" ]; then
+            ARGS="$ARGS --demo"
+          fi
+          if [ -n "${{ github.event.inputs.only_modules }}" ]; then
+            ARGS="$ARGS --only ${{ github.event.inputs.only_modules }}"
+          fi
+          python -m src.run_all $ARGS
+
+      - name: Laufbericht in GitHub Summary schreiben
+        run: |
+          if [ -f data/latest_digest.md ]; then
+            cat data/latest_digest.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Aktualisierte Daten & Dashboard committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/data/dashboard.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen zum Committen."
+          else
+            git commit -m "chore(tracker): Automatisches Update $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

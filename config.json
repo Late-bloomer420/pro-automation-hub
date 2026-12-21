@@ -1,0 +1,77 @@
+{
+  "project_name": "Pro Automation Hub",
+  "timezone": "Europe/Vienna",
+  "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
+  "notifications": {
+    "apps_script_webhook_env": "APPS_SCRIPT_WEBHOOK_URL",
+    "discord_webhook_env": "DISCORD_WEBHOOK_URL",
+    "send_only_on_alerts": false
+  },
+  "price_trackers": [
+    {
+      "id": "sony-wh1000xm5",
+      "name": "Sony WH-1000XM5 Kopfhörer",
+      "url": "https://example.com/shop/sony-wh1000xm5",
+      "target_price": 279.0,
+      "currency": "EUR",
+      "selector": ".product-price",
+      "enabled": true
+    },
+    {
+      "id": "kindle-paperwhite",
+      "name": "Kindle Paperwhite (16 GB)",
+      "url": "https://example.com/shop/kindle-paperwhite",
+      "target_price": 139.0,
+      "currency": "EUR",
+      "selector": "[data-price]",
+      "enabled": true
+    },
+    {
+      "id": "ssd-2tb-nvme",
+      "name": "Samsung 990 PRO 2TB NVMe SSD",
+      "url": "https://example.com/shop/samsung-990-pro-2tb",
+      "target_price": 145.0,
+      "currency": "EUR",
+      "selector": ".price-current",
+      "enabled": true
+    }
+  ],
+  "news_trackers": [
+    {
+      "id": "ki-google-news",
+      "name": "KI & Google Updates (DE)",
+      "type": "google_news",
+      "query": "Google AI OR Gemini OR Antigravity",
+      "language": "de",
+      "country": "AT",
+      "keywords": ["Gemini", "KI", "Google", "Agent", "Cloud"],
+      "max_items": 10,
+      "enabled": true
+    },
+    {
+      "id": "heise-news",
+      "name": "Heise Online Ticker",
+      "type": "rss",
+      "url": "https://www.heise.de/rss/heise-atom.xml",
+      "keywords": ["KI", "Python", "GitHub", "Sicherheit", "Cloud"],
+      "max_items": 10,
+      "enabled": true
+    }
+  ],
+  "page_monitors": [
+    {
+      "id": "status-releases",
+      "name": "Produkt-Changelog & Releases",
+      "url": "https://example.com/changelog",
+      "selector": "main",
+      "enabled": true
+    },
+    {
+      "id": "foerderungen-portal",
+      "name": "Förderungen & Fristen",
+      "url": "https://example.com/foerderungen",
+      "selector": "article",
+      "enabled": true
+    }
+  ]
+}

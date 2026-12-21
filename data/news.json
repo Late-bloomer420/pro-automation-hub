@@ -1,0 +1,81 @@
+[
+  {
+    "id": "72106d4bc90a446e",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Antigravity erweitert Cloud-Agenten für automatisierte Workflows",
+    "link": "https://example.com/news/antigravity-workflows",
+    "published": "Mon, 21 Dec 2026 08:15:00 GMT",
+    "summary": "Neue Remote-Agenten verbinden GitHub, Google Sheets und Cloud-Analysen nahtlos.",
+    "matched_keywords": [
+      "Google",
+      "Agent",
+      "Cloud"
+    ],
+    "collected_at": "2026-12-21T10:22:18+00:00",
+    "is_new": true
+  },
+  {
+    "id": "9f8ca130570c07f4",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini in Google Apps Script: Schnellere Automatisierung für Gmail und Kalender",
+    "link": "https://example.com/news/apps-script-gemini",
+    "published": "Mon, 21 Dec 2026 07:30:00 GMT",
+    "summary": "KI-gestützte Trigger vereinfachen tägliche Berichte und Daten-Synchronisation.",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-21T10:22:18+00:00",
+    "is_new": true
+  },
+  {
+    "id": "00b6697ed6bc7da8",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Cloud-Preistrends: Worauf Teams bei automatisierten Datenpipelines achten",
+    "link": "https://example.com/news/cloud-pipelines",
+    "published": "Sun, 20 Dec 2026 19:00:00 GMT",
+    "summary": "Serverless-Architekturen mit GitHub Actions und Google Cloud sparen laufende Kosten.",
+    "matched_keywords": [
+      "Google",
+      "Cloud"
+    ],
+    "collected_at": "2026-12-21T10:22:18+00:00",
+    "is_new": true
+  },
+  {
+    "id": "9f2705964cef72fe",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Python 3.13 & KI-Skripte: Schlanke Automatisierung ohne eigene Server",
+    "link": "https://example.com/heise/python-serverless",
+    "published": "2026-12-21T09:00:00Z",
+    "summary": "Wie sich GitHub Actions und Cloud-Skripte ideal für wiederkehrende Aufgaben kombinieren lassen.",
+    "matched_keywords": [
+      "KI",
+      "Python",
+      "GitHub",
+      "Cloud"
+    ],
+    "collected_at": "2026-12-21T10:22:18+00:00",
+    "is_new": true
+  },
+  {
+    "id": "3fab204318e29ce5",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Sicherheit im Blick: Best Practices für API-Keys und Webhooks in GitHub",
+    "link": "https://example.com/heise/github-secrets",
+    "published": "2026-12-21T06:45:00Z",
+    "summary": "Secrets richtig verwalten und Benachrichtigungen sicher an Google Sheets weiterleiten.",
+    "matched_keywords": [
+      "GitHub",
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-21T10:22:18+00:00",
+    "is_new": true
+  }
+]
