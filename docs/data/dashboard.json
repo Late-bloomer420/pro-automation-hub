@@ -3,12 +3,12 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2026-12-22T07:24:51+00:00",
+    "run_at": "2026-12-22T16:33:39+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
-    "news_new_count": 11,
-    "news_total_count": 36,
+    "news_new_count": 16,
+    "news_total_count": 52,
     "pages_checked": 2,
     "pages_changed": [],
     "errors": [
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2026-12-22T07:24:27+00:00",
+      "timestamp": "2026-12-22T16:33:14+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-22T07:24:27+00:00",
+      "timestamp": "2026-12-22T16:33:14+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-22T07:24:27+00:00",
+      "timestamp": "2026-12-22T16:33:14+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -221,6 +221,37 @@
   ],
   "news": [
     {
+      "id": "97a93a11da8bc335",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar - t3n",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
+      "published": "Tue, 22 Dec 2026 12:30:19 GMT",
+      "summary": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar t3n",
+      "matched_keywords": [
+        "KI",
+        "Google",
+        "Agent"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "4150b84ae663bfe7",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 - gHacks",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WWxfaEFqdURIM1JVc3k3TmZSRXVmUVBuOUdnbThtdEJsbndVNXVyZFcxbUFiZEltdWI5WlBnNWdYVjBOVnlmNG1tcEUtdE9JR0RnYTl5Z3FJWUlwVDFXQ3RQbHlUUGUzcUJiRVVlaw?oc=5",
+      "published": "Tue, 22 Dec 2026 06:00:07 GMT",
+      "summary": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 gHacks",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
       "id": "3abfa3df08d6ac69",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -233,8 +264,37 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2026-12-22T07:24:41+00:00",
+      "collected_at": "2026-12-22T16:33:28+00:00",
       "is_new": false
+    },
+    {
+      "id": "d1923fb25d6873e7",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Android 18 Beta 2: Google ergänzt Schalter für proaktive Gemini-Hilfe - BornCity",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcklialRVU1FtSDI5SzFXWlpYaTN1SnJxOXF6ZlRIbG1iRG1Ibmo2TV9zWl9TVWRyMEhyLUU1b01PaFBLMUJHdmFseWZnZ0ZkVF9GNFF5eG9SVWlSQ19PU0pTekk5ZzFwS2FUYjZTMTJzQzJZWmFxdFFBQXVMcUJZVFRDamlid3pXVFpKNmFxMWVnb0F2NHNUNTA1LU9aZw?oc=5",
+      "published": "Tue, 22 Dec 2026 10:31:07 GMT",
+      "summary": "Android 18 Beta 2: Google ergänzt Schalter für proaktive Gemini-Hilfe BornCity",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "db006841739d7040",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google bringt die Antigravity-App für Android und iPhone auf den Markt. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnVuRU1NcUlKR2VNRElKWFV6ckJHNWlmaVgyMkd1WTRDZVFrNVVybjN6TjRjaEY4OS0yY040RXZKazY3cUxZd0VqRkhZS0Y1TUtTaFlSTFIxcm0wY19zeU83X2NONDFPN0MwS1d6eHJkWEZMWkNmLWQxOXhWdmFIdFNoRl9YaDFNRk5B?oc=5",
+      "published": "Tue, 22 Dec 2026 15:37:00 GMT",
+      "summary": "Google bringt die Antigravity-App für Android und iPhone auf den Markt. Vietnam.vn",
+      "matched_keywords": [
+        "Google"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
     },
     {
       "id": "cc3356c79202d16c",
@@ -248,7 +308,22 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-22T07:24:41+00:00",
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": false
+    },
+    {
+      "id": "b4940ba5ca141640",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1tUnVUbEplTmI2MVRxQm1HRTF1cGhPR0tzTDlabGFhMl93bldEbmhtSTRHeFBfMUg4V0tVY1Uxd2gzWlFQcnJ0S2Y5ZURvNFlxQ2J0TTR1eGRyQjlIT0N3V0FlOWNkaWVreWhaalBTV3Q3Z2tNZ2JDa2l6SUtLaXFWODBTM3RvMVJURVZMQ1hKbUhPaUVXSkkwVG5qTkZ3d0JIN2ljdzJRS0lWMmFtV1hDVjNuWms?oc=5",
+      "published": "Tue, 22 Dec 2026 09:54:00 GMT",
+      "summary": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud Onvista",
+      "matched_keywords": [
+        "Google",
+        "Cloud"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
       "is_new": true
     },
     {
@@ -262,8 +337,179 @@
       "matched_keywords": [
         "Google"
       ],
-      "collected_at": "2026-12-22T07:24:41+00:00",
+      "collected_at": "2026-12-22T16:33:28+00:00",
       "is_new": false
+    },
+    {
+      "id": "83e5e7da25e3150f",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "1 Mrd. Dollar Strafe: Google muss Gemini für Kinder abschaltbar machen - Trending Topics",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tcFlWZmdvVGo4UFhFUGlqU283alg2SERLeFNDTXZaTWJWd2M4WmMxMlhiT1Z3V2wzLXY0cHplNDRSdnlWemJ4ZXgxNXhUUjhZdW5qcmdvanV3SmpUNUdpQzFMbk13al9LeEtLbmpJMXdKamthMWF2d1hQaU9qUkE?oc=5",
+      "published": "Thu, 17 Dec 2026 07:22:01 GMT",
+      "summary": "1 Mrd. Dollar Strafe: Google muss Gemini für Kinder abschaltbar machen Trending Topics",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "14ed56d47834da83",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
+      "published": "Sat, 19 Dec 2026 09:16:00 GMT",
+      "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": false
+    },
+    {
+      "id": "42d03e2ae5430d3f",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
+      "link": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published": "2026-12-22T17:30:00+01:00",
+      "summary": "KI-Unternehmen formalisieren ihre Mathebeweise meist mit Lean. Um zu sehen, wie es funktioniert, haben wir ein paar einfache Beweise durchgekaut.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3eefad61d2a3d564",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+      "link": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T15:19:00+01:00",
+      "summary": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "38468ad98bf63781",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "OOP-Konferenz 2027: Jenseits des Hypes – worauf es wirklich ankommt!",
+      "link": "https://www.heise.de/news/OOP-Konferenz-2027-Jenseits-des-Hypes-worauf-es-wirklich-ankommt-11569048.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T14:05:00+01:00",
+      "summary": "Die Konferenz OOP 2027 beschäftigt sich mit moderner Softwarearchitektur und zeigt auf, wo KI tatsächlich Mehrwert bietet.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "08b218298b4b6001",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
+      "link": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T13:35:00+01:00",
+      "summary": "Apple will offenbar künftig Chatbot-artige Suchen in zwei wichtigen Apps ermöglichen. Wie verträgt sich das mit dem Thema Datenschutz?",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "e727f3cdc52ee82f",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
+      "link": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T12:45:00+01:00",
+      "summary": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ce3244033b4352d7",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise-Angebot: IT-Psychologie im Change-Management – wie Technologie Verhalten prägt",
+      "link": "https://www.heise.de/news/IT-Psychologie-im-Change-Management-wie-Technologie-Verhalten-praegt-11548309.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T12:00:00+01:00",
+      "summary": "KI-Einführung, Security und Technostress bringen klassisches Change-Management an Grenzen. Ab dem 11.02.27 lernen Teilnehmende im Classroom, damit umzugehen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "c0acf91669ee5209",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Aufhebung der Zwangsverwaltung von Afrinic vorerst ausgesetzt",
+      "link": "https://www.heise.de/news/Aufhebung-der-Zwangsverwaltung-von-Afrinic-vorerst-ausgesetzt-11569303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T11:50:00+01:00",
+      "summary": "Afrinic muss weiter um eine Rückkehr zum normalen Betrieb kämpfen: Nach Aufhebung der Zwangsverwaltung legte Cloud Innovation sofort Berufung ein.",
+      "matched_keywords": [
+        "Cloud"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "21e9301e769d002c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Stiftung Warentest: Eltern sollten nicht allein auf iOS-Kinderschutz vertrauen",
+      "link": "https://www.heise.de/hintergrund/Stiftung-Warentest-zum-iOS-Kinderschutz-Loecher-nicht-zeitnah-geschlossen-11569114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T11:38:00+01:00",
+      "summary": "Dr. Markus Bieletzki ist wissenschaftlicher Leiter Technik bei der Stiftung Warentest. Im Interview spricht er über Apples Kinderschutz auf iPhone und iPad.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "17864b0874207988",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise+ | Motorradhelm Arai RX-7V Evo im Test: Leiser, luftiger, aerodynamischer",
+      "link": "https://www.heise.de/tests/Motorradhelm-Arai-RX-7V-Evo-im-Test-Leiser-luftiger-aerodynamischer-11544833.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published": "2026-12-22T10:30:00+01:00",
+      "summary": "Der neue Arai RX-7V Evo musste sich eine Saison lang auf tausenden Kilometern bewähren. Schwächen leistete sich teure Helm nicht.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
+    },
+    {
+      "id": "1251bb357871ff38",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Sicherheitsupdates: Angreifer können 2FA bei Nextcloud Server umgehen",
+      "link": "https://www.heise.de/news/Sicherheitsupdates-Angreifer-koennen-2FA-bei-Nextcloud-Server-umgehen-11569054.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T09:23:00+01:00",
+      "summary": "Stimmen die Voraussetzungen, können Angreifer unbefugt auf mit Nextcloud Server gehostete Daten zugreifen.",
+      "matched_keywords": [
+        "Sicherheit",
+        "Cloud"
+      ],
+      "collected_at": "2026-12-22T16:33:28+00:00",
+      "is_new": true
     },
     {
       "id": "4de560dddfc023dd",
@@ -277,7 +523,7 @@
         "Google"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3d7ce42238081d08",
@@ -291,7 +537,7 @@
         "Google"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "78b0abec3f99841b",
@@ -334,20 +580,6 @@
         "Gemini"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
-    },
-    {
-      "id": "14ed56d47834da83",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
-      "published": "Sat, 19 Dec 2026 09:16:00 GMT",
-      "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "collected_at": "2026-12-22T07:24:41+00:00",
       "is_new": false
     },
     {
@@ -362,7 +594,7 @@
         "Google"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7a1efd9ab5aa238e",
@@ -376,7 +608,7 @@
         "KI"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "597bb201285a76c7",
@@ -390,7 +622,7 @@
         "KI"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5411c128ac1c28d2",
@@ -405,7 +637,7 @@
         "Sicherheit"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0c42e1a3d2c47bbf",
@@ -419,7 +651,7 @@
         "KI"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "691d2c3a2191a570",
@@ -433,7 +665,7 @@
         "Sicherheit"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3a788ce9d86f7da2",
@@ -447,7 +679,7 @@
         "KI"
       ],
       "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9ea5389d5a599f7c",
@@ -749,7 +981,7 @@
   ],
   "pages": [
     {
-      "timestamp": "2026-12-22T07:24:42+00:00",
+      "timestamp": "2026-12-22T16:33:30+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -761,7 +993,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2026-12-22T07:24:42+00:00",
+      "timestamp": "2026-12-22T16:33:30+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
