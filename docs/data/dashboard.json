@@ -3,12 +3,12 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2026-12-21T21:32:52+00:00",
+    "run_at": "2026-12-22T07:24:51+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
-    "news_new_count": 20,
-    "news_total_count": 25,
+    "news_new_count": 11,
+    "news_total_count": 36,
     "pages_checked": 2,
     "pages_changed": [],
     "errors": [
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2026-12-21T21:32:27+00:00",
+      "timestamp": "2026-12-22T07:24:27+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-21T21:32:27+00:00",
+      "timestamp": "2026-12-22T07:24:27+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-21T21:32:27+00:00",
+      "timestamp": "2026-12-22T07:24:27+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -233,7 +233,22 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "cc3356c79202d16c",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Jabra bringt Google Gemini auf Evolve3-Headsets - Computerworld.ch",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNalk2LW1SLURkV2hoQkdmLVRYOHhPZ0NLQXhwZGg1b1JIQ1ZmTndnQ283d2dMZlNHVmZNbWxwd05wQnZPSWRsX1ZYN1pEVGV1T0h6OGRyYy1pbV8wWVF5RnZQM1N4N21tNmdrejFpbUJTRkRDbWN5dXhSVjJqUEY4TGxEenpqYzNNcGd4TUdhZmFzN3hBeWhCU0o3dUMwVFFnZkw2dXpHeUhzbmtpRWQw?oc=5",
+      "published": "Tue, 22 Dec 2026 06:00:00 GMT",
+      "summary": "Jabra bringt Google Gemini auf Evolve3-Headsets Computerworld.ch",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
       "is_new": true
     },
     {
@@ -247,7 +262,35 @@
       "matched_keywords": [
         "Google"
       ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "4de560dddfc023dd",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Antigravity ist ab sofort für Android und iOS verfügbar und ermöglicht die Fernsteuerung von Programmieraufgaben. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjN0X3gwbzl2X2szTV9tR25SVW5kUHhlT0trUVVsSXR6MnVLMkVmY2dqY3pnSzBXZE01Z3QzcmRmUzJBdGRUZGpLZFF3R0dsS0FkYVRyUFRYWTRnOVN3WjlKMFBraW5Ud3J1XzhfNmJ1cHBsd0QtSFRzbjJ2M1NTU2M5d3JHdFFGYUN1UzNzRUxaRTBRZnljM2VJak5EeW9oZUptU0pVZW14ejVuSVJ0Y0Zlckw?oc=5",
+      "published": "Tue, 22 Dec 2026 06:37:12 GMT",
+      "summary": "Google Antigravity ist ab sofort für Android und iOS verfügbar und ermöglicht die Fernsteuerung von Programmieraufgaben. Vietnam.vn",
+      "matched_keywords": [
+        "Google"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3d7ce42238081d08",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Antigravity App für Android und iPhone, kostenlos - Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUnBkZmJGSU1RR2FwblhYSi05aFhZeDFkXzlqMHRVcEp3XzcyMGVlQmZuNkI0dUxwWGF6TVdLRklrVGRkUnpHeldCYkV4WEZUMkg3NEVwTXlEUkxXMF8zTjNTSFQ5aExzRk9GZ2JGclF6UklaOHFPbGRaTlRodVp3OTVnVnEwU3dSYUQxVU53QmlabUE?oc=5",
+      "published": "Mon, 21 Dec 2026 17:14:48 GMT",
+      "summary": "Google Antigravity App für Android und iPhone, kostenlos Meteora Web",
+      "matched_keywords": [
+        "Google"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
       "is_new": true
     },
     {
@@ -262,8 +305,205 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5f1fe3dc6e7624a3",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Claude Opus 5.6 vs. Gemini 4 Argon: Nach Argons Ausstieg - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50azNUMndhODZhYW5nby0ycnR0Qk5BSW1MTGw2N0lrREdqZFRfdFhnMXRwMm56OGJXRTNzWllFeFZ1ZHlyYlVVaEhRMmpvR2hJX3N5SWpJUXlneXQ4VDU0M2dRWkxkcFR1U1Y2dVVVajM2VjJQUHc?oc=5",
+      "published": "Mon, 21 Dec 2026 20:51:32 GMT",
+      "summary": "Claude Opus 5.6 vs. Gemini 4 Argon: Nach Argons Ausstieg OrcaRouter",
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "3a40d70902c9c02c",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini ausschalten & deaktivieren: Android, Samsung, Gmail - Fello AI",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UU01VExZMVA4MW5aU1FzWE5tZnlEbng1SDR5bDhrTXJkWVpBSnNZUUt4T21QN0MzVVRpN19TbnZpQjNrbkMwandyMW56NjBFbzRsNXVBdHQwRlRtTWc?oc=5",
+      "published": "Tue, 22 Dec 2026 00:19:51 GMT",
+      "summary": "Gemini ausschalten & deaktivieren: Android, Samsung, Gmail Fello AI",
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
       "is_new": true
+    },
+    {
+      "id": "14ed56d47834da83",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
+      "published": "Sat, 19 Dec 2026 09:16:00 GMT",
+      "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f57aca46c347182d",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund - ComputerBase",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHZWam9ka2x3aUhHdVhJTmtZSV9UOUphRWJUWGxqQ0xSNy1jTVFOSTlyVU1lU3NLUEJiREtnc0dxVmdJbXVQcWlWa1NpVEZyVFl0YnZXU0hSZGhtNkxxZHA1cnM0Rk5ZQmJHN1RSbnMwT0VvM2hCd21jdUVrOWw0eldrTU5ISjJHYUdWV1BHMDh6TW84UW14ZHYtVEc1U2dNOFdUWlQxbFlsaWhXX2Y0?oc=5",
+      "published": "Tue, 15 Dec 2026 18:30:00 GMT",
+      "summary": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund ComputerBase",
+      "matched_keywords": [
+        "Google"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "7a1efd9ab5aa238e",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise+ | Angriffe durch KI-Agenten: Wie Sie sich schützen",
+      "link": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published": "2026-12-22T07:30:00+01:00",
+      "summary": "Agentenschwärme hacken schneller und auf breiter Front, aber über altbekannte Wege. Wer die Grundlagen absichert, macht es auch KI-Agenten schwer.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "597bb201285a76c7",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
+      "link": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T07:24:00+01:00",
+      "summary": "Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "5411c128ac1c28d2",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
+      "link": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T06:15:00+01:00",
+      "summary": "Zugang zu KI-Modellen + Millionen für Sicherheit + Bargeldvorrat wegen Cyberattacken + Überwachungsklausel verlängert + Zweifel an kryptografischen Verfahren",
+      "matched_keywords": [
+        "KI",
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "0c42e1a3d2c47bbf",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Heimkino-Jahresrückblick: Unsere liebsten Filme 2026",
+      "link": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T06:02:00+01:00",
+      "summary": "Wenn einzelne Blockbuster alle Aufmerksamkeit auf sich ziehen, gehen sehenswerte Filme unter. Unsere Favoriten zeigen, was 2026 abseits davon zu entdecken war.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "691d2c3a2191a570",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
+      "link": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T05:40:00+01:00",
+      "summary": "Ein niederländischer IT-Verbrecher soll aus dem Gefängnis heraus zwei Morde in Auftrag gegeben haben. Ein Ziel war ein ehemaliger Googler.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3a788ce9d86f7da2",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
+      "link": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T05:05:00+01:00",
+      "summary": "In ungewöhnlicher Eile und Einigkeit verschärft das US-Parlament Exportverbote für KI-Chips. In beiden Kammern gab es nicht einmal eine Gegenstimme.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "9ea5389d5a599f7c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
+      "link": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T21:09:00+01:00",
+      "summary": "Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "470f45078aba840c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
+      "link": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T20:30:00+01:00",
+      "summary": "Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "bed3e508653b6618",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
+      "link": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T18:01:00+01:00",
+      "summary": "Wer künftig Zugang zu den leistungsfähigsten KI-Modellen bekommt, könnte auch eine Frage des Geldes sein. OpenAI will am Erfolg seiner Kunden mitverdienen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "dff4662ede6b4af4",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
+      "link": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-21T16:50:00+01:00",
+      "summary": "Die EU-Kommission prüft Nvidias Kauf der KI-Plattform Hugging Face – auf eigenen Wunsch des Chipkonzerns.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-22T07:24:41+00:00",
+      "is_new": false
     },
     {
       "id": "d9c1be92c7b6d67f",
@@ -278,21 +518,7 @@
         "Google"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
-    },
-    {
-      "id": "5f1fe3dc6e7624a3",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Claude Opus 5.6 vs. Gemini 4 Argon: Nach Argons Ausstieg - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50azNUMndhODZhYW5nby0ycnR0Qk5BSW1MTGw2N0lrREdqZFRfdFhnMXRwMm56OGJXRTNzWllFeFZ1ZHlyYlVVaEhRMmpvR2hJX3N5SWpJUXlneXQ4VDU0M2dRWkxkcFR1U1Y2dVVVajM2VjJQUHc?oc=5",
-      "published": "Mon, 21 Dec 2026 20:51:32 GMT",
-      "summary": "Claude Opus 5.6 vs. Gemini 4 Argon: Nach Argons Ausstieg OrcaRouter",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "40dcce882b8a1fe3",
@@ -307,21 +533,7 @@
         "Google"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
-    },
-    {
-      "id": "14ed56d47834da83",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
-      "published": "Sat, 19 Dec 2026 09:16:00 GMT",
-      "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "cf3582c19e96d15e",
@@ -336,7 +548,7 @@
         "Google"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7b3c0c4c40e649ba",
@@ -353,7 +565,7 @@
         "Agent"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9638ff77ded95509",
@@ -368,63 +580,7 @@
         "Google"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
-    },
-    {
-      "id": "9ea5389d5a599f7c",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
-      "link": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-21T21:09:00+01:00",
-      "summary": "Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.",
-      "matched_keywords": [
-        "Sicherheit"
-      ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
-    },
-    {
-      "id": "470f45078aba840c",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
-      "link": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-21T20:30:00+01:00",
-      "summary": "Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
-    },
-    {
-      "id": "bed3e508653b6618",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
-      "link": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-21T18:01:00+01:00",
-      "summary": "Wer künftig Zugang zu den leistungsfähigsten KI-Modellen bekommt, könnte auch eine Frage des Geldes sein. OpenAI will am Erfolg seiner Kunden mitverdienen.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
-    },
-    {
-      "id": "dff4662ede6b4af4",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
-      "link": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-21T16:50:00+01:00",
-      "summary": "Die EU-Kommission prüft Nvidias Kauf der KI-Plattform Hugging Face – auf eigenen Wunsch des Chipkonzerns.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fa3f714a996761d8",
@@ -438,7 +594,7 @@
         "KI"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6e2879f6f8661363",
@@ -452,7 +608,7 @@
         "KI"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "650e718289bd5987",
@@ -466,7 +622,7 @@
         "KI"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "08b89bcb186b414b",
@@ -480,7 +636,7 @@
         "KI"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2346b43a5d7b445e",
@@ -495,7 +651,7 @@
         "Sicherheit"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "96979a2572efb374",
@@ -509,7 +665,7 @@
         "KI"
       ],
       "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "72106d4bc90a446e",
@@ -593,7 +749,7 @@
   ],
   "pages": [
     {
-      "timestamp": "2026-12-21T21:32:42+00:00",
+      "timestamp": "2026-12-22T07:24:42+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -605,7 +761,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2026-12-21T21:32:42+00:00",
+      "timestamp": "2026-12-22T07:24:42+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
