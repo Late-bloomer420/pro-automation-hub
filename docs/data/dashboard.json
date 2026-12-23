@@ -3,12 +3,12 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2026-12-22T21:50:56+00:00",
+    "run_at": "2026-12-23T06:57:49+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
     "news_new_count": 6,
-    "news_total_count": 58,
+    "news_total_count": 64,
     "pages_checked": 2,
     "pages_changed": [],
     "errors": [
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2026-12-22T21:50:32+00:00",
+      "timestamp": "2026-12-23T06:57:24+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-22T21:50:32+00:00",
+      "timestamp": "2026-12-23T06:57:24+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-22T21:50:32+00:00",
+      "timestamp": "2026-12-23T06:57:24+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -221,6 +221,21 @@
   ],
   "news": [
     {
+      "id": "6c4316f5ea765bed",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Messages: Gemini durchsucht SMS und fasst Chats in der Beta zusammen - BornCity",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVNvU205MWlfR2taYnNWQ3FKckdlQnJHUWxyaVgwMm90eGtIbDR2eTJZM3hBbkNtM19aUmgwdnVDQnVKaXJha2hyREtZT01IY2hvS1dtdWhjbThKQWpFNW5Cb0JEOTJEZVRsUFJnRTRDWW5jN2NPQlVQRjZIUWtwcVdJZ1lWNWVnRDFQSGIyLWkycmt3RlhPaWVuak1PYVl5dXlF?oc=5",
+      "published": "Wed, 23 Dec 2026 01:20:08 GMT",
+      "summary": "Google Messages: Gemini durchsucht SMS und fasst Chats in der Beta zusammen BornCity",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": true
+    },
+    {
       "id": "97a93a11da8bc335",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -233,8 +248,53 @@
         "Google",
         "Agent"
       ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
+      "collected_at": "2026-12-23T06:57:38+00:00",
       "is_new": false
+    },
+    {
+      "id": "688538f1ff0dd06b",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini Helium vs. Hydrogen – Was sich laut Google ändert - Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZngyclVKekJXTHZnTm1aaVcwRmZxWEQxNzR3OGdEVHc1OHpKZ1I4NEszVjl2bWdWSmljOWhWRDNRNEh4VDB4dnZ3Q2lFSjY3aU9jSDlEb3VZU1ZKWG5qWmFkeVNEZnBTeTJBSTMyTEZzWHF4OEI1N2J6b2FCLWp5OUNiUW1hSU5N?oc=5",
+      "published": "Wed, 23 Dec 2026 01:55:08 GMT",
+      "summary": "Gemini Helium vs. Hydrogen – Was sich laut Google ändert Meteora Web",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ce7bec5f41b24257",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google lässt Gemini Patches für Fehler vorschlagen - BigData-Insider",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDFDMVRUMnR6NFYyemhEOE8zd3BwZmZpUUZZWEFxS09NVmI3SEFIWG82cEZBeW95Wi1RbDRPVGMyd3YzUlM1VHVQSmN3TC1JejZzMHl4SjBLdXdSckVqNnJYMGtTR0RVYmdPaUVpOXRHb3UwMmg0WTZZV041c2FmNmRDUVhZVHpaS2pLN2pqQ0JaVmpRQm9UTUdVN0lUTWxYZUtBNC1OUFBRRWJfM2xCZUkzX0ZZWGlUT0o4?oc=5",
+      "published": "Wed, 23 Dec 2026 06:00:00 GMT",
+      "summary": "Google lässt Gemini Patches für Fehler vorschlagen BigData-Insider",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": true
+    },
+    {
+      "id": "da786b07282392a4",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google bringt Gemini ins Auto: Sprechen statt Tasten und Schalter suchen - SmartDroid",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczdvTmlrLXpqTU9HQ3MtTXM2aDBmbVZnMnhVTDJibHB5TC1jUG1mY3VxSnVhSF9pcXJkR240eWUzU2twcHlXQlJUekRIc3N0NEpiMVB4TjBkN3c4TlFZc0lhTWxkS3ZrTFBWbGZaNGlraS1tMU1peHYtLTJpbmpEZndpUE4wZEx3MV9BejdyTXEwNmF4NFNaRmRCV19Vbms?oc=5",
+      "published": "Wed, 23 Dec 2026 05:00:00 GMT",
+      "summary": "Google bringt Gemini ins Auto: Sprechen statt Tasten und Schalter suchen SmartDroid",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": true
     },
     {
       "id": "4150b84ae663bfe7",
@@ -248,7 +308,204 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "14ed56d47834da83",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
+      "published": "Sat, 19 Dec 2026 09:16:00 GMT",
+      "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
+      "matched_keywords": [
+        "Gemini"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "db006841739d7040",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google bringt die Antigravity-App für Android und iPhone auf den Markt. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnVuRU1NcUlKR2VNRElKWFV6ckJHNWlmaVgyMkd1WTRDZVFrNVVybjN6TjRjaEY4OS0yY040RXZKazY3cUxZd0VqRkhZS0Y1TUtTaFlSTFIxcm0wY19zeU83X2NONDFPN0MwS1d6eHJkWEZMWkNmLWQxOXhWdmFIdFNoRl9YaDFNRk5B?oc=5",
+      "published": "Tue, 22 Dec 2026 15:37:00 GMT",
+      "summary": "Google bringt die Antigravity-App für Android und iPhone auf den Markt. Vietnam.vn",
+      "matched_keywords": [
+        "Google"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f57aca46c347182d",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund - ComputerBase",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHZWam9ka2x3aUhHdVhJTmtZSV9UOUphRWJUWGxqQ0xSNy1jTVFOSTlyVU1lU3NLUEJiREtnc0dxVmdJbXVQcWlWa1NpVEZyVFl0YnZXU0hSZGhtNkxxZHA1cnM0Rk5ZQmJHN1RSbnMwT0VvM2hCd21jdUVrOWw0eldrTU5ISjJHYUdWV1BHMDh6TW84UW14ZHYtVEc1U2dNOFdUWlQxbFlsaWhXX2Y0?oc=5",
+      "published": "Tue, 15 Dec 2026 18:30:00 GMT",
+      "summary": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund ComputerBase",
+      "matched_keywords": [
+        "Google"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "40dcce882b8a1fe3",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Wallet: Neue Gemini-Funktion macht App noch nützlicher - Giga",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmRXN0pmb3B0clRyYzBJNkRJVGlobDJMNkY1MThibWM5RndDdEk3TGNGeEkyaWVrMm54UXlyTkVPOGtmVDNmc2FrN3ZQSTlTX3p1ZXF4Y29Fb3R6XzB4NGp1TVpfdHdEems3THlPWDJKSnpWZmNMSnRKV3ZQbG5XSkRaWHpKbEl0WUl0dzhMRURPekRyb2wyLXVaaUxXQ1dHTmFqVWkyam5NSUt0eFVKZHFCM0E?oc=5",
+      "published": "Mon, 21 Dec 2026 07:38:31 GMT",
+      "summary": "Google Wallet: Neue Gemini-Funktion macht App noch nützlicher Giga",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "fcc392f47827cd1e",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Suzuki SV-7S: Alter Wein in neuen Schläuchen",
+      "link": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-23T07:52:00+01:00",
+      "summary": "Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV 650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": true
+    },
+    {
+      "id": "de7d49d59b3c4dd8",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship",
+      "link": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-23T06:15:00+01:00",
+      "summary": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3ecc65ff6beeb8e4",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Österreich reguliert KI – mit vielen Behörden",
+      "link": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T20:27:00+01:00",
+      "summary": "Bürger sollen KI Vertrauen schenken, Österreich möchte wettbewerbsfähig sein. Die „effiziente Behördenstruktur” zur KI-Regulierung überrascht.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "c4d72d252075fa73",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "„Zelda“-Film: Nintendo zeigt ersten Trailer mit Link, Zelda und Ganondorf",
+      "link": "https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T18:51:00+01:00",
+      "summary": "Blutmond, Master-Schwert, Zora: Die ersten Filmszenen stecken voller Anspielungen auf die Spiele. Im Kino läuft der Film ab 29. April 2027.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "da88e7bda8c80e7e",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen",
+      "link": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T17:31:00+01:00",
+      "summary": "Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "42d03e2ae5430d3f",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
+      "link": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published": "2026-12-22T17:30:00+01:00",
+      "summary": "KI-Unternehmen formalisieren ihre Mathebeweise meist mit Lean. Um zu sehen, wie es funktioniert, haben wir ein paar einfache Beweise durchgekaut.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "3eefad61d2a3d564",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+      "link": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T15:19:00+01:00",
+      "summary": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "38468ad98bf63781",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "OOP-Konferenz 2027: Jenseits des Hypes – worauf es wirklich ankommt!",
+      "link": "https://www.heise.de/news/OOP-Konferenz-2027-Jenseits-des-Hypes-worauf-es-wirklich-ankommt-11569048.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T14:05:00+01:00",
+      "summary": "Die Konferenz OOP 2027 beschäftigt sich mit moderner Softwarearchitektur und zeigt auf, wo KI tatsächlich Mehrwert bietet.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "08b218298b4b6001",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
+      "link": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T13:35:00+01:00",
+      "summary": "Apple will offenbar künftig Chatbot-artige Suchen in zwei wichtigen Apps ermöglichen. Wie verträgt sich das mit dem Thema Datenschutz?",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
+      "is_new": false
+    },
+    {
+      "id": "e727f3cdc52ee82f",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
+      "link": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-22T12:45:00+01:00",
+      "summary": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-23T06:57:38+00:00",
       "is_new": false
     },
     {
@@ -280,7 +537,7 @@
         "Google"
       ],
       "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "cc3356c79202d16c",
@@ -298,20 +555,6 @@
       "is_new": false
     },
     {
-      "id": "db006841739d7040",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google bringt die Antigravity-App für Android und iPhone auf den Markt. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnVuRU1NcUlKR2VNRElKWFV6ckJHNWlmaVgyMkd1WTRDZVFrNVVybjN6TjRjaEY4OS0yY040RXZKazY3cUxZd0VqRkhZS0Y1TUtTaFlSTFIxcm0wY19zeU83X2NONDFPN0MwS1d6eHJkWEZMWkNmLWQxOXhWdmFIdFNoRl9YaDFNRk5B?oc=5",
-      "published": "Tue, 22 Dec 2026 15:37:00 GMT",
-      "summary": "Google bringt die Antigravity-App für Android und iPhone auf den Markt. Vietnam.vn",
-      "matched_keywords": [
-        "Google"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": false
-    },
-    {
       "id": "e228e6f7ffe66214",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -323,7 +566,7 @@
         "Gemini"
       ],
       "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b4940ba5ca141640",
@@ -350,132 +593,6 @@
       "summary": "Google erläutert die thematische Erkennung für Shopping-Einblicke ohne Embeddings Unite.AI",
       "matched_keywords": [
         "Google"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": true
-    },
-    {
-      "id": "14ed56d47834da83",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
-      "published": "Sat, 19 Dec 2026 09:16:00 GMT",
-      "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "3ecc65ff6beeb8e4",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Österreich reguliert KI – mit vielen Behörden",
-      "link": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-22T20:27:00+01:00",
-      "summary": "Bürger sollen KI Vertrauen schenken, Österreich möchte wettbewerbsfähig sein. Die „effiziente Behördenstruktur” zur KI-Regulierung überrascht.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": true
-    },
-    {
-      "id": "c4d72d252075fa73",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "„Zelda“-Film: Nintendo zeigt ersten Trailer mit Link, Zelda und Ganondorf",
-      "link": "https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-22T18:51:00+01:00",
-      "summary": "Blutmond, Master-Schwert, Zora: Die ersten Filmszenen stecken voller Anspielungen auf die Spiele. Im Kino läuft der Film ab 29. April 2027.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": true
-    },
-    {
-      "id": "da88e7bda8c80e7e",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen",
-      "link": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-22T17:31:00+01:00",
-      "summary": "Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien.",
-      "matched_keywords": [
-        "Sicherheit"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": true
-    },
-    {
-      "id": "42d03e2ae5430d3f",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
-      "link": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "published": "2026-12-22T17:30:00+01:00",
-      "summary": "KI-Unternehmen formalisieren ihre Mathebeweise meist mit Lean. Um zu sehen, wie es funktioniert, haben wir ein paar einfache Beweise durchgekaut.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "3eefad61d2a3d564",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
-      "link": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-22T15:19:00+01:00",
-      "summary": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "38468ad98bf63781",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "OOP-Konferenz 2027: Jenseits des Hypes – worauf es wirklich ankommt!",
-      "link": "https://www.heise.de/news/OOP-Konferenz-2027-Jenseits-des-Hypes-worauf-es-wirklich-ankommt-11569048.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-22T14:05:00+01:00",
-      "summary": "Die Konferenz OOP 2027 beschäftigt sich mit moderner Softwarearchitektur und zeigt auf, wo KI tatsächlich Mehrwert bietet.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "08b218298b4b6001",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
-      "link": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-22T13:35:00+01:00",
-      "summary": "Apple will offenbar künftig Chatbot-artige Suchen in zwei wichtigen Apps ermöglichen. Wie verträgt sich das mit dem Thema Datenschutz?",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-22T21:50:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "e727f3cdc52ee82f",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
-      "link": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-22T12:45:00+01:00",
-      "summary": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
-      "matched_keywords": [
-        "Sicherheit"
       ],
       "collected_at": "2026-12-22T21:50:45+00:00",
       "is_new": false
@@ -668,20 +785,6 @@
       "is_new": false
     },
     {
-      "id": "f57aca46c347182d",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund - ComputerBase",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHZWam9ka2x3aUhHdVhJTmtZSV9UOUphRWJUWGxqQ0xSNy1jTVFOSTlyVU1lU3NLUEJiREtnc0dxVmdJbXVQcWlWa1NpVEZyVFl0YnZXU0hSZGhtNkxxZHA1cnM0Rk5ZQmJHN1RSbnMwT0VvM2hCd21jdUVrOWw0eldrTU5ISjJHYUdWV1BHMDh6TW84UW14ZHYtVEc1U2dNOFdUWlQxbFlsaWhXX2Y0?oc=5",
-      "published": "Tue, 15 Dec 2026 18:30:00 GMT",
-      "summary": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund ComputerBase",
-      "matched_keywords": [
-        "Google"
-      ],
-      "collected_at": "2026-12-22T07:24:41+00:00",
-      "is_new": false
-    },
-    {
       "id": "7a1efd9ab5aa238e",
       "source_id": "heise-news",
       "source_name": "Heise Online Ticker",
@@ -838,21 +941,6 @@
       "is_new": false
     },
     {
-      "id": "40dcce882b8a1fe3",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Wallet: Neue Gemini-Funktion macht App noch nützlicher - Giga",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmRXN0pmb3B0clRyYzBJNkRJVGlobDJMNkY1MThibWM5RndDdEk3TGNGeEkyaWVrMm54UXlyTkVPOGtmVDNmc2FrN3ZQSTlTX3p1ZXF4Y29Fb3R6XzB4NGp1TVpfdHdEems3THlPWDJKSnpWZmNMSnRKV3ZQbG5XSkRaWHpKbEl0WUl0dzhMRURPekRyb2wyLXVaaUxXQ1dHTmFqVWkyam5NSUt0eFVKZHFCM0E?oc=5",
-      "published": "Mon, 21 Dec 2026 07:38:31 GMT",
-      "summary": "Google Wallet: Neue Gemini-Funktion macht App noch nützlicher Giga",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-21T21:32:41+00:00",
-      "is_new": false
-    },
-    {
       "id": "cf3582c19e96d15e",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -999,74 +1087,11 @@
       ],
       "collected_at": "2026-12-21T10:39:45+00:00",
       "is_new": false
-    },
-    {
-      "id": "9f8ca130570c07f4",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini in Google Apps Script: Schnellere Automatisierung für Gmail und Kalender",
-      "link": "https://example.com/news/apps-script-gemini",
-      "published": "Mon, 21 Dec 2026 07:30:00 GMT",
-      "summary": "KI-gestützte Trigger vereinfachen tägliche Berichte und Daten-Synchronisation.",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-21T10:39:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "00b6697ed6bc7da8",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Cloud-Preistrends: Worauf Teams bei automatisierten Datenpipelines achten",
-      "link": "https://example.com/news/cloud-pipelines",
-      "published": "Sun, 20 Dec 2026 19:00:00 GMT",
-      "summary": "Serverless-Architekturen mit GitHub Actions und Google Cloud sparen laufende Kosten.",
-      "matched_keywords": [
-        "Google",
-        "Cloud"
-      ],
-      "collected_at": "2026-12-21T10:39:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "9f2705964cef72fe",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Python 3.13 & KI-Skripte: Schlanke Automatisierung ohne eigene Server",
-      "link": "https://example.com/heise/python-serverless",
-      "published": "2026-12-21T09:00:00Z",
-      "summary": "Wie sich GitHub Actions und Cloud-Skripte ideal für wiederkehrende Aufgaben kombinieren lassen.",
-      "matched_keywords": [
-        "KI",
-        "Python",
-        "GitHub",
-        "Cloud"
-      ],
-      "collected_at": "2026-12-21T10:39:45+00:00",
-      "is_new": false
-    },
-    {
-      "id": "3fab204318e29ce5",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Sicherheit im Blick: Best Practices für API-Keys und Webhooks in GitHub",
-      "link": "https://example.com/heise/github-secrets",
-      "published": "2026-12-21T06:45:00Z",
-      "summary": "Secrets richtig verwalten und Benachrichtigungen sicher an Google Sheets weiterleiten.",
-      "matched_keywords": [
-        "GitHub",
-        "Sicherheit"
-      ],
-      "collected_at": "2026-12-21T10:39:45+00:00",
-      "is_new": false
     }
   ],
   "pages": [
     {
-      "timestamp": "2026-12-22T21:50:47+00:00",
+      "timestamp": "2026-12-23T06:57:40+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -1078,7 +1103,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2026-12-22T21:50:47+00:00",
+      "timestamp": "2026-12-23T06:57:40+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
