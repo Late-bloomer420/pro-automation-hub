@@ -11,8 +11,8 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
   },
   {
     "id": "7cd23e4f90839b3d",
@@ -26,8 +26,22 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "b6c2652415baec1c",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
+    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
+    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
   },
   {
     "id": "ad13f575052216ae",
@@ -41,22 +55,8 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "b6c2652415baec1c",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
-    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
-    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
-    "matched_keywords": [
-      "Google"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
   },
   {
     "id": "6bfebaafdba5d4e3",
@@ -70,23 +70,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "97a93a11da8bc335",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar - t3n",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
-    "published": "Tue, 22 Dec 2026 12:30:19 GMT",
-    "summary": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar t3n",
-    "matched_keywords": [
-      "KI",
-      "Google",
-      "Agent"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
+    "collected_at": "2026-12-23T21:52:15+00:00",
     "is_new": false
   },
   {
@@ -101,7 +85,23 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "97a93a11da8bc335",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar - t3n",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
+    "published": "Tue, 22 Dec 2026 12:30:19 GMT",
+    "summary": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar t3n",
+    "matched_keywords": [
+      "KI",
+      "Google",
+      "Agent"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
     "is_new": false
   },
   {
@@ -116,7 +116,179 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f230bf230c591ce2",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Ho Ho Ho, Gemini: Google-KI lässt euch jetzt mit dem Weihnachtsmann sprechen - Santa auf Smart Speaker - GoogleWatchBlog",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMHpURC1heUFaN1VOLTNhMGN2eS0yZ2NxREZwZkM4WlgxYWhsNzRlM1p4blAwN0JHTUJSVUpiTHYtS2NxTEo0d3h6R1BVbDY2OHRXa1g0U3dBZmJiVWdvYWY0TTN6TWlnazBtbEJUZWZ3RUcwc0w0eW8tSTkxaXpZYVcyX3Bpa1A2a1h5d0pQY1BpR1N2dTdiMm9yUlZhMGk1X3dBazgta0ltWmZyYUpLREptUW9zTkZ2VTRaRkNlbmNGamtCZk9zanJTbm43bUVTaGpieGJR0gHbAUFVX3lxTFBOSTdKRE9SVWpIQWlZWS1oYkMwS3puNnk5TElBaUI4Q0x4b1FlMGhDRmZsd2V3elEyQUZ4SUl3VDRUcmNVel93WGRhOUg5bzNQalVLank4clA2QzZVZkpOVjAxaDRVLUtDX2tPcVBiUkEtWVd0a3BGQUpRNnNBVzl2WmNaQ1lBcHBBZlFhY2tlRUNMaUlvdnRSNEo0d3lGZlNXNU5DNGNOV2p3bkpieFlTUk9WZzFRV1FpdmJONXRSaXcwNjRCM3pJM2laTkNKR2t5Nm9IZ0tvR1dhdw?oc=5",
+    "published": "Wed, 23 Dec 2026 16:23:06 GMT",
+    "summary": "Ho Ho Ho, Gemini: Google-KI lässt euch jetzt mit dem Weihnachtsmann sprechen - Santa auf Smart Speaker GoogleWatchBlog",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": true
+  },
+  {
+    "id": "14ed56d47834da83",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
+    "published": "Sat, 19 Dec 2026 09:16:00 GMT",
+    "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
+    "matched_keywords": [
+      "Gemini"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "02d4b1b44de6b162",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
+    "link": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T17:50:00+01:00",
+    "summary": "Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, da ein KI-Agent die Beschwerde selbst führte. Die reine Textgenerierung bleibt aber zulässig.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": true
+  },
+  {
+    "id": "8778063e41acf5be",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
+    "link": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T15:00:00+01:00",
+    "summary": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "70ff0a46c210a57e",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: Agentic AI mit Spring: Online-Konferenz betterCode() Spring 2027 am 22. April",
+    "link": "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T14:00:00+01:00",
+    "summary": "Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "175fb119e5b6a1fa",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
+    "link": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T12:48:00+01:00",
+    "summary": "Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "6847d0d4daa95616",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+    "link": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T11:22:00+01:00",
+    "summary": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "45988504f1554f91",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: c’t-Sonderheft: Lokale KI statt Token aus der Cloud",
+    "link": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T10:00:00+01:00",
+    "summary": "KI muss nicht zwangsläufig bei Anthropic oder OpenAI laufen. Mit der richtigen Ausstattung erzeugt auch der eigene Rechner Token – ohne monatliche Kosten.",
+    "matched_keywords": [
+      "KI",
+      "Cloud"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "3e3c27c8a18a111a",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "openHAB 5.3 erweitert die Sprachsteuerung und schließt 27 Sicherheitslücken",
+    "link": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T09:43:00+01:00",
+    "summary": "Die quelloffene Smart-Home-Plattform openHAB erweitert in Version 5.3 die KI-Funktionen mit Sprachsteuerung im Browser und dem Anbinden lokaler LLMs.",
+    "matched_keywords": [
+      "KI",
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "768f85ab0106556a",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
+    "link": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T09:00:00+01:00",
+    "summary": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "249c6dcd85211820",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+    "link": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T08:23:00+01:00",
+    "summary": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
+    "is_new": false
+  },
+  {
+    "id": "9199599d739f5d7d",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Was die überarbeitete Suzuki SV-7S jetzt kann",
+    "link": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T07:59:00+01:00",
+    "summary": "Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-23T21:52:15+00:00",
     "is_new": false
   },
   {
@@ -150,134 +322,6 @@
     "is_new": false
   },
   {
-    "id": "8778063e41acf5be",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
-    "link": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T15:00:00+01:00",
-    "summary": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "70ff0a46c210a57e",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: Agentic AI mit Spring: Online-Konferenz betterCode() Spring 2027 am 22. April",
-    "link": "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T14:00:00+01:00",
-    "summary": "Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "175fb119e5b6a1fa",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
-    "link": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T12:48:00+01:00",
-    "summary": "Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "6847d0d4daa95616",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
-    "link": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T11:22:00+01:00",
-    "summary": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "45988504f1554f91",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: c’t-Sonderheft: Lokale KI statt Token aus der Cloud",
-    "link": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T10:00:00+01:00",
-    "summary": "KI muss nicht zwangsläufig bei Anthropic oder OpenAI laufen. Mit der richtigen Ausstattung erzeugt auch der eigene Rechner Token – ohne monatliche Kosten.",
-    "matched_keywords": [
-      "KI",
-      "Cloud"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "3e3c27c8a18a111a",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "openHAB 5.3 erweitert die Sprachsteuerung und schließt 27 Sicherheitslücken",
-    "link": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T09:43:00+01:00",
-    "summary": "Die quelloffene Smart-Home-Plattform openHAB erweitert in Version 5.3 die KI-Funktionen mit Sprachsteuerung im Browser und dem Anbinden lokaler LLMs.",
-    "matched_keywords": [
-      "KI",
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "768f85ab0106556a",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
-    "link": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T09:00:00+01:00",
-    "summary": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "249c6dcd85211820",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
-    "link": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T08:23:00+01:00",
-    "summary": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
-    "id": "9199599d739f5d7d",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Was die überarbeitete Suzuki SV-7S jetzt kann",
-    "link": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T07:59:00+01:00",
-    "summary": "Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T16:24:18+00:00",
-    "is_new": true
-  },
-  {
     "id": "de7d49d59b3c4dd8",
     "source_id": "heise-news",
     "source_name": "Heise Online Ticker",
@@ -302,20 +346,6 @@
     "matched_keywords": [
       "Gemini",
       "Google"
-    ],
-    "collected_at": "2026-12-23T06:57:38+00:00",
-    "is_new": false
-  },
-  {
-    "id": "14ed56d47834da83",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen - Notebookcheck",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVduTEV1eVlUeHBLNHVPUktFbVJkamk1NWI4YjREZDRORTMwWlJVLWtYVlp2eDBQUXhKZWFRODlINWhLRFdwTVR5cDlqd3hCa0pjUWd6M0xjRHNSVE9jY2NRTGh6QXZqZm1HcFBSNzBTczUtemRYQVhwdVNuajZuRkxLU1NhYWQ2bHlVYnZqSkN1Q0Y4cHhSeUtOUTFCdUVlRmtVcm9QVGh5V19HQl84?oc=5",
-    "published": "Sat, 19 Dec 2026 09:16:00 GMT",
-    "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
-    "matched_keywords": [
-      "Gemini"
     ],
     "collected_at": "2026-12-23T06:57:38+00:00",
     "is_new": false
