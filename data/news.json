@@ -1,5 +1,198 @@
 [
   {
+    "id": "b73a29e27998ba12",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini-Import: Google erlaubt ZIP-Dateien bis 5 GB für Chatverläufe - BornCity",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVGNCTmR1b1lQTHBONnUwLU1RclNLOWx4WGV2LXpDcmdZdEViTHdMUHEwMHplX1FlczlycEVRTGFzYlc1R3ZyWDAydlNVSnRDdWhpWGVubGswVmlKZjAtSmtEX2htTzR5VWUyUXJJUzdsNkJPNkFDbU12dUN5ZXJabGM1R2dLWXEtSmJNTElsMWttZzRPUkU5SWk4SQ?oc=5",
+    "published": "Thu, 24 Dec 2026 11:55:07 GMT",
+    "summary": "Gemini-Import: Google erlaubt ZIP-Dateien bis 5 GB für Chatverläufe BornCity",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "24d8b1c05a83e696",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Home bringt kurze Gemini-Antworten und Automationen per Chat - Pasquale Pillitteri",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1l4Si1oQmdUM1Bkcnk3NlEtbWZLbE02T0pTVVFEMWZxbGlwbWRkdEZkWEtYSzlqVmVvaUpLXzc3M0VzQ3JkMHAxMXVnWEN6Y3NxblJpRjlEeU1nQnJhSlp2c1pnaERnZW0ySTE5TGtsS3BEVkt5cXlPckt0Wkg1R3RybDBjcVppbGZVeUQ2N2tmanA3b1Y0TEdTVkw?oc=5",
+    "published": "Thu, 24 Dec 2026 10:54:22 GMT",
+    "summary": "Google Home bringt kurze Gemini-Antworten und Automationen per Chat Pasquale Pillitteri",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "824c1b926dac36b8",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Warum könnte Google Antigravitation die Lebensdauer einer SSD verkürzen? - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5tM0loS2ZLQktwWk5KRHNwYVlURzJLZVVhbTdua1dNNjVOUkQyanEwTmhOTGdYYnZNaFBwTUpNSWZWZl93Y2tuck1KQ1hPUzJmM2JQWk1IZEhCa0dwTXFoTGZfV1NfOHd6UmRGVFJRY2tVZTViVy1EUXlrT2ZLWk4weXVRWjlxdVE?oc=5",
+    "published": "Thu, 24 Dec 2026 05:45:32 GMT",
+    "summary": "Warum könnte Google Antigravitation die Lebensdauer einer SSD verkürzen? Vietnam.vn",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "8ffbc26251d25235",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr - The Decoder",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONk5xT0lpX0xIU1JYVVlyVGFQRTBSWTZiS0xhTFVkRnA4ZVBOTE41SDBIdWxMREJBVndDcHJFN3FEWVp1QnRhVzFMUHE1cjl2cTZKbFlpZm5ZWkEtc0tWenAyNm1EQ25Bdzltd2NYMC1heEpPZlRCZElMOHRiMUI2RjZVWXE4MXR4c29JMGJjWkF6amozcEd5eTh3c1RxdG5jb256OHhsSDFGc1hJckJkUA?oc=5",
+    "published": "Thu, 24 Dec 2026 11:37:27 GMT",
+    "summary": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr The Decoder",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "4150b84ae663bfe7",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 - gHacks",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WWxfaEFqdURIM1JVc3k3TmZSRXVmUVBuOUdnbThtdEJsbndVNXVyZFcxbUFiZEltdWI5WlBnNWdYVjBOVnlmNG1tcEUtdE9JR0RnYTl5Z3FJWUlwVDFXQ3RQbHlUUGUzcUJiRVVlaw?oc=5",
+    "published": "Tue, 22 Dec 2026 06:00:07 GMT",
+    "summary": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 gHacks",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": false
+  },
+  {
+    "id": "97a93a11da8bc335",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar - t3n",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
+    "published": "Tue, 22 Dec 2026 12:30:19 GMT",
+    "summary": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar t3n",
+    "matched_keywords": [
+      "KI",
+      "Google",
+      "Agent"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": false
+  },
+  {
+    "id": "9acffe3e38c47b29",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Antigravity startet als App für Android und iOS - remio",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56U2xFcndpNFUzMG1iRGlacnMyMVl1cmpocTZ0cHZOZlZ5NzdSdHVpakoxUUotVFY5OFpNS1RmdzhQTWVsUnl2SjhQZFNPQm83NmhLVUV5VGlzUEtyUE01MDF3Snh5ZmRnMGpMbTJyV1d1NkN4M0FIaUhlMnA?oc=5",
+    "published": "Wed, 23 Dec 2026 18:55:36 GMT",
+    "summary": "Google Antigravity startet als App für Android und iOS remio",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "b6c2652415baec1c",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
+    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
+    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": false
+  },
+  {
+    "id": "4e2797ff669f1975",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google enthüllt den gesamten Entwicklungsprozess von Gemini bis zur offiziellen Markteinführung: Welche Maßnahmen führten zum erfolgreichen Top-Ergebnis? - 36Kr",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQU01ndkM1YVhDdjVDa3hkNTN4bUJrcDEtRTdiUWl1YlliTHhiSHY2SV9aMWxNQ0R5ZHl6Z2JfQ3lPMkxwd2N2d043NjZ5NjJpbHVN?oc=5",
+    "published": "Wed, 23 Dec 2026 15:47:00 GMT",
+    "summary": "Google enthüllt den gesamten Entwicklungsprozess von Gemini bis zur offiziellen Markteinführung: Welche Maßnahmen führten zum erfolgreichen Top-Ergebnis? 36Kr",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "6baab59b2a27a15d",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini: KI-Agent für Gmail und digitale Aufgaben - KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUkFtNjRwMDRVTUlaeW53LTk5TjhrcnZpNUVLNmhsM3U0Qmh4dGtUalZpdF9zMVdRLWFwNDJEQ3NqbzJ4QVlGQnQyRlFtV1dhb2pyNEdKSHcteUxCTEhXRWxTcDhIbG9oVDdKZHJhbURNb2x2dFNEeUlzT1dLRjRvaXN2WmZYUEQ1YTVvdzVrLUtjc0xwdF84WjRYUzZIUkU0eENBVkRxZVRTU0NNXzdtR1ZfSDhQd0pOVHc?oc=5",
+    "published": "Thu, 24 Dec 2026 10:33:29 GMT",
+    "summary": "Google Gemini: KI-Agent für Gmail und digitale Aufgaben KarloBag.eu",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google",
+      "Agent"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "6694cfe18065929d",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
+    "link": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-24T16:58:00+01:00",
+    "summary": "Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern.",
+    "matched_keywords": [
+      "Cloud"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "31cde5ca3c2ac752",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
+    "link": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-24T15:36:00+01:00",
+    "summary": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
+    "id": "58ba1e5dd6e0952c",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+    "link": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-24T13:35:00+01:00",
+    "summary": "Warnungen vor unkontrollierbarer KI häufen sich. OpenAI fordert nun eine US-Behörde, die Entwicklern Grenzen setzt.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T16:13:52+00:00",
+    "is_new": true
+  },
+  {
     "id": "02d4b1b44de6b162",
     "source_id": "heise-news",
     "source_name": "Heise Online Ticker",
@@ -10,7 +203,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-24T07:11:17+00:00",
+    "collected_at": "2026-12-24T16:13:52+00:00",
     "is_new": false
   },
   {
@@ -24,7 +217,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-24T07:11:17+00:00",
+    "collected_at": "2026-12-24T16:13:52+00:00",
     "is_new": false
   },
   {
@@ -38,7 +231,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-24T07:11:17+00:00",
+    "collected_at": "2026-12-24T16:13:52+00:00",
     "is_new": false
   },
   {
@@ -52,7 +245,7 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-24T07:11:17+00:00",
+    "collected_at": "2026-12-24T16:13:52+00:00",
     "is_new": false
   },
   {
@@ -66,7 +259,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-24T07:11:17+00:00",
+    "collected_at": "2026-12-24T16:13:52+00:00",
     "is_new": false
   },
   {
@@ -81,7 +274,7 @@
       "KI",
       "Cloud"
     ],
-    "collected_at": "2026-12-24T07:11:17+00:00",
+    "collected_at": "2026-12-24T16:13:52+00:00",
     "is_new": false
   },
   {
@@ -96,7 +289,7 @@
       "KI",
       "Sicherheit"
     ],
-    "collected_at": "2026-12-24T07:11:17+00:00",
+    "collected_at": "2026-12-24T16:13:52+00:00",
     "is_new": false
   },
   {
@@ -172,20 +365,6 @@
     "is_new": false
   },
   {
-    "id": "b6c2652415baec1c",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
-    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
-    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
-    "matched_keywords": [
-      "Google"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
     "id": "ad13f575052216ae",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -211,37 +390,6 @@
     "matched_keywords": [
       "Gemini",
       "Google"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "4150b84ae663bfe7",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 - gHacks",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WWxfaEFqdURIM1JVc3k3TmZSRXVmUVBuOUdnbThtdEJsbndVNXVyZFcxbUFiZEltdWI5WlBnNWdYVjBOVnlmNG1tcEUtdE9JR0RnYTl5Z3FJWUlwVDFXQ3RQbHlUUGUzcUJiRVVlaw?oc=5",
-    "published": "Tue, 22 Dec 2026 06:00:07 GMT",
-    "summary": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 gHacks",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "97a93a11da8bc335",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar - t3n",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
-    "published": "Tue, 22 Dec 2026 12:30:19 GMT",
-    "summary": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar t3n",
-    "matched_keywords": [
-      "KI",
-      "Google",
-      "Agent"
     ],
     "collected_at": "2026-12-23T21:52:15+00:00",
     "is_new": false
