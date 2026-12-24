@@ -1,16 +1,10 @@
 # Pro Automation Hub – Laufbericht
-- **Zeitpunkt (UTC):** 2026-12-24T16:14:03+00:00
+- **Zeitpunkt (UTC):** 2026-12-24T21:52:59+00:00
 - **Modus:** `live`
 - **Preise geprüft:** 3 (Alarme: 0)
-- **Neue News:** 10 (Gesamt gespeichert: 90)
+- **Neue News:** 2 (Gesamt gespeichert: 92)
 - **Webseiten geprüft:** 2 (Änderungen: 0)
 
 ## Neue News-Highlights
-- [Gemini-Import: Google erlaubt ZIP-Dateien bis 5 GB für Chatverläufe - BornCity](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVGNCTmR1b1lQTHBONnUwLU1RclNLOWx4WGV2LXpDcmdZdEViTHdMUHEwMHplX1FlczlycEVRTGFzYlc1R3ZyWDAydlNVSnRDdWhpWGVubGswVmlKZjAtSmtEX2htTzR5VWUyUXJJUzdsNkJPNkFDbU12dUN5ZXJabGM1R2dLWXEtSmJNTElsMWttZzRPUkU5SWk4SQ?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Google Home bringt kurze Gemini-Antworten und Automationen per Chat - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1l4Si1oQmdUM1Bkcnk3NlEtbWZLbE02T0pTVVFEMWZxbGlwbWRkdEZkWEtYSzlqVmVvaUpLXzc3M0VzQ3JkMHAxMXVnWEN6Y3NxblJpRjlEeU1nQnJhSlp2c1pnaERnZW0ySTE5TGtsS3BEVkt5cXlPckt0Wkg1R3RybDBjcVppbGZVeUQ2N2tmanA3b1Y0TEdTVkw?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Warum könnte Google Antigravitation die Lebensdauer einer SSD verkürzen? - Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5tM0loS2ZLQktwWk5KRHNwYVlURzJLZVVhbTdua1dNNjVOUkQyanEwTmhOTGdYYnZNaFBwTUpNSWZWZl93Y2tuck1KQ1hPUzJmM2JQWk1IZEhCa0dwTXFoTGZfV1NfOHd6UmRGVFJRY2tVZTViVy1EUXlrT2ZLWk4weXVRWjlxdVE?oc=5) (KI & Google Updates (DE)) `[Google]`
-- [Google veröffentlicht "Gemini Helium for cyber" als neues KI-Modell für die Cyberabwehr - The Decoder](https://news.google.com/rss/articles/CBMisAFBVV95cUxONk5xT0lpX0xIU1JYVVlyVGFQRTBSWTZiS0xhTFVkRnA4ZVBOTE41SDBIdWxMREJBVndDcHJFN3FEWVp1QnRhVzFMUHE1cjl2cTZKbFlpZm5ZWkEtc0tWenAyNm1EQ25Bdzltd2NYMC1heEpPZlRCZElMOHRiMUI2RjZVWXE4MXR4c29JMGJjWkF6amozcEd5eTh3c1RxdG5jb256OHhsSDFGc1hJckJkUA?oc=5) (KI & Google Updates (DE)) `[Gemini, KI, Google]`
-- [Google Antigravity startet als App für Android und iOS - remio](https://news.google.com/rss/articles/CBMifEFVX3lxTE56U2xFcndpNFUzMG1iRGlacnMyMVl1cmpocTZ0cHZOZlZ5NzdSdHVpakoxUUotVFY5OFpNS1RmdzhQTWVsUnl2SjhQZFNPQm83NmhLVUV5VGlzUEtyUE01MDF3Snh5ZmRnMGpMbTJyV1d1NkN4M0FIaUhlMnA?oc=5) (KI & Google Updates (DE)) `[Google]`
-- [Google enthüllt den gesamten Entwicklungsprozess von Gemini bis zur offiziellen Markteinführung: Welche Maßnahmen führten zum erfolgreichen Top-Ergebnis? - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQU01ndkM1YVhDdjVDa3hkNTN4bUJrcDEtRTdiUWl1YlliTHhiSHY2SV9aMWxNQ0R5ZHl6Z2JfQ3lPMkxwd2N2d043NjZ5NjJpbHVN?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Google Gemini: KI-Agent für Gmail und digitale Aufgaben - KarloBag.eu](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUkFtNjRwMDRVTUlaeW53LTk5TjhrcnZpNUVLNmhsM3U0Qmh4dGtUalZpdF9zMVdRLWFwNDJEQ3NqbzJ4QVlGQnQyRlFtV1dhb2pyNEdKSHcteUxCTEhXRWxTcDhIbG9oVDdKZHJhbURNb2x2dFNEeUlzT1dLRjRvaXN2WmZYUEQ1YTVvdzVrLUtjc0xwdF84WjRYUzZIUkU0eENBVkRxZVRTU0NNXzdtR1ZfSDhQd0pOVHc?oc=5) (KI & Google Updates (DE)) `[Gemini, KI, Google, Agent]`
-- [Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar](https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) (Heise Online Ticker) `[Cloud]`
+- [Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro - OrcaRouter](https://news.google.com/rss/articles/CBMic0FVX3lxTE1LNHRWZENBMC01UTl5cXd2SlBrdXhYMWxmcTdaUVR4RmhacTV4a29sU1pnT2FCYXZtZGduZVpIeXhQZ3B0QlI2NzRhbTctM0xaeDE5enNhM0ZWbzQwajI5YVhsbktua19SaExVUmc5TkZFVkE?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
+- [Google Antigravity erhält endlich native Unterstützung für Chinesisch – Optimiert für deutsche Nutzer - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE53UWl0VFFwTlR3d0tyR19TX2VfYzlkZURqUnJfMVgzZ1FFazVHMl9qS3pzMk9mNjYyRnplSnZpNFVaZXJjd0NlTmRDbnVFVUtrOE1F?oc=5) (KI & Google Updates (DE)) `[Google]`
