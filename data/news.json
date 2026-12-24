@@ -1,5 +1,147 @@
 [
   {
+    "id": "02d4b1b44de6b162",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
+    "link": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T17:50:00+01:00",
+    "summary": "Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, da ein KI-Agent die Beschwerde selbst führte. Die reine Textgenerierung bleibt aber zulässig.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "8778063e41acf5be",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
+    "link": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T15:00:00+01:00",
+    "summary": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "70ff0a46c210a57e",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: Agentic AI mit Spring: Online-Konferenz betterCode() Spring 2027 am 22. April",
+    "link": "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T14:00:00+01:00",
+    "summary": "Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "175fb119e5b6a1fa",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
+    "link": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T12:48:00+01:00",
+    "summary": "Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "6847d0d4daa95616",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+    "link": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T11:22:00+01:00",
+    "summary": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "45988504f1554f91",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: c’t-Sonderheft: Lokale KI statt Token aus der Cloud",
+    "link": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T10:00:00+01:00",
+    "summary": "KI muss nicht zwangsläufig bei Anthropic oder OpenAI laufen. Mit der richtigen Ausstattung erzeugt auch der eigene Rechner Token – ohne monatliche Kosten.",
+    "matched_keywords": [
+      "KI",
+      "Cloud"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "3e3c27c8a18a111a",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "openHAB 5.3 erweitert die Sprachsteuerung und schließt 27 Sicherheitslücken",
+    "link": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T09:43:00+01:00",
+    "summary": "Die quelloffene Smart-Home-Plattform openHAB erweitert in Version 5.3 die KI-Funktionen mit Sprachsteuerung im Browser und dem Anbinden lokaler LLMs.",
+    "matched_keywords": [
+      "KI",
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "768f85ab0106556a",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
+    "link": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T09:00:00+01:00",
+    "summary": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "249c6dcd85211820",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+    "link": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T08:23:00+01:00",
+    "summary": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
+    "id": "9199599d739f5d7d",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Was die überarbeitete Suzuki SV-7S jetzt kann",
+    "link": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-23T07:59:00+01:00",
+    "summary": "Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-24T07:11:17+00:00",
+    "is_new": false
+  },
+  {
     "id": "5e6c04ae6158d9bb",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -133,7 +275,7 @@
       "Google"
     ],
     "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "14ed56d47834da83",
@@ -145,148 +287,6 @@
     "summary": "Gemini Helium: Was Gratis-Nutzer und das 5-Euro-Abo jetzt bekommen Notebookcheck",
     "matched_keywords": [
       "Gemini"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "02d4b1b44de6b162",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
-    "link": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T17:50:00+01:00",
-    "summary": "Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, da ein KI-Agent die Beschwerde selbst führte. Die reine Textgenerierung bleibt aber zulässig.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": true
-  },
-  {
-    "id": "8778063e41acf5be",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
-    "link": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T15:00:00+01:00",
-    "summary": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "70ff0a46c210a57e",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: Agentic AI mit Spring: Online-Konferenz betterCode() Spring 2027 am 22. April",
-    "link": "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T14:00:00+01:00",
-    "summary": "Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "175fb119e5b6a1fa",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
-    "link": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T12:48:00+01:00",
-    "summary": "Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "6847d0d4daa95616",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
-    "link": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T11:22:00+01:00",
-    "summary": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "45988504f1554f91",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: c’t-Sonderheft: Lokale KI statt Token aus der Cloud",
-    "link": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T10:00:00+01:00",
-    "summary": "KI muss nicht zwangsläufig bei Anthropic oder OpenAI laufen. Mit der richtigen Ausstattung erzeugt auch der eigene Rechner Token – ohne monatliche Kosten.",
-    "matched_keywords": [
-      "KI",
-      "Cloud"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "3e3c27c8a18a111a",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "openHAB 5.3 erweitert die Sprachsteuerung und schließt 27 Sicherheitslücken",
-    "link": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T09:43:00+01:00",
-    "summary": "Die quelloffene Smart-Home-Plattform openHAB erweitert in Version 5.3 die KI-Funktionen mit Sprachsteuerung im Browser und dem Anbinden lokaler LLMs.",
-    "matched_keywords": [
-      "KI",
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "768f85ab0106556a",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
-    "link": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T09:00:00+01:00",
-    "summary": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "249c6dcd85211820",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
-    "link": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T08:23:00+01:00",
-    "summary": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-23T21:52:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "9199599d739f5d7d",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Was die überarbeitete Suzuki SV-7S jetzt kann",
-    "link": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-23T07:59:00+01:00",
-    "summary": "Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.",
-    "matched_keywords": [
-      "KI"
     ],
     "collected_at": "2026-12-23T21:52:15+00:00",
     "is_new": false

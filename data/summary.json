@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-23T21:52:25+00:00",
+  "run_at": "2026-12-24T07:11:53+00:00",
   "mode": "live",
   "prices_checked": 3,
   "price_alerts": [],
-  "news_new_count": 2,
+  "news_new_count": 0,
   "news_total_count": 80,
   "pages_checked": 2,
   "pages_changed": [],
@@ -11,6 +11,7 @@
     "Preis-Tracker 'Sony WH-1000XM5 Kopfhörer': Abruf fehlgeschlagen für https://example.com/shop/sony-wh1000xm5: 404 Client Error: Not Found for url: https://example.com/shop/sony-wh1000xm5",
     "Preis-Tracker 'Kindle Paperwhite (16 GB)': Abruf fehlgeschlagen für https://example.com/shop/kindle-paperwhite: 404 Client Error: Not Found for url: https://example.com/shop/kindle-paperwhite",
     "Preis-Tracker 'Samsung 990 PRO 2TB NVMe SSD': Abruf fehlgeschlagen für https://example.com/shop/samsung-990-pro-2tb: 404 Client Error: Not Found for url: https://example.com/shop/samsung-990-pro-2tb",
+    "News-Tracker 'KI & Google Updates (DE)': Abruf fehlgeschlagen für https://news.google.com/rss/search?q=Google%20AI%20OR%20Gemini%20OR%20Antigravity&hl=de-AT&gl=AT&ceid=AT:de: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Google%20AI%20OR%20Gemini%20OR%20Antigravity&hl=de-AT&gl=AT&ceid=AT:de",
     "Web-Monitor 'Produkt-Changelog & Releases': Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog",
     "Web-Monitor 'Förderungen & Fristen': Abruf fehlgeschlagen für https://example.com/foerderungen: 404 Client Error: Not Found for url: https://example.com/foerderungen"
   ]
