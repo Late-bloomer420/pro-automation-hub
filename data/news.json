@@ -12,7 +12,7 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
+    "collected_at": "2026-12-26T20:41:05+00:00",
     "is_new": false
   },
   {
@@ -26,8 +26,8 @@
     "matched_keywords": [
       "Google"
     ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": true
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
   },
   {
     "id": "9049df04586f7ad8",
@@ -40,8 +40,37 @@
     "matched_keywords": [
       "Gemini"
     ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "fe2a78c264463c61",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra - GoogleWatchBlog",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WeUVuUEtMUHFWb1Nxb1ZCdzVZYUNQNUYtY3JiSndiV1JGdlMzejBFMXdyaHFZRkNDUmdwZ2dpNnk4bmU4T2lKcWdudDV1SkdobVHSAeQBQVVfeXFMUFNMbjl0UDU2ejJBOGFpd1prTW9jTGJWTTdZeG9nU3VHTVhmLUhfN0o3cWJTMlo5U0l0TXVNSmFaNWRBMEs3c2RVLTBQeGhRYUdBR0t0cmpWcVZvS292RTdKOTZzTmRvY0lXTGJEcVRTalAxUDNsRi1SeXg3WnlLeXZRQXpmQTVhckNwSUVyQW5JQ050M2ZHeTJ3SU55NXV3SUNtdXkwOWRsN0lTQkw3QlFET2s3c2pNcDdmZXhmOVVjYlF0WUhqVGtibElPQjhhSkttdkM5ekZxNzkzZDJXYS1tVWxX?oc=5",
+    "published": "Sat, 26 Dec 2026 18:00:13 GMT",
+    "summary": "Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra GoogleWatchBlog",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
     "is_new": true
+  },
+  {
+    "id": "054fe362c1e14708",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro - OrcaRouter",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LNHRWZENBMC01UTl5cXd2SlBrdXhYMWxmcTdaUVR4RmhacTV4a29sU1pnT2FCYXZtZGduZVpIeXhQZ3B0QlI2NzRhbTctM0xaeDE5enNhM0ZWbzQwajI5YVhsbktua19SaExVUmc5TkZFVkE?oc=5",
+    "published": "Thu, 24 Dec 2026 17:21:25 GMT",
+    "summary": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro OrcaRouter",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
   },
   {
     "id": "4150b84ae663bfe7",
@@ -55,23 +84,8 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
+    "collected_at": "2026-12-26T20:41:05+00:00",
     "is_new": false
-  },
-  {
-    "id": "71d629e9a777690c",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Antigravity: Gemini Nutzungskontingent kostenlos zurückgesetzt, Wochen Reset bleibt unverändert - mydealz",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm9tRUZ1RE5FeWxseGxQQlk5bkc1NDdjdTlrQVFhMHFrb2ZRVEVZRnctMVk1WFVQYVdsQUpRWThqVEFDLWZCTW5sd3hwbm1YdFl1VExMOGUtV0tLc001T0kwRDA2QnB4MjZWbXRMN3hzN0dYYjNlVFRkV09LenkyMVd1Y0h0Tm55anZRRjlXakMxVnhRaHNpaWRHQ0RZY3J3Z1lIY1ZqUE13aWhsd0tVVXc2T2h4b2s2cmtRdkJvd1dDS05pT2tqNGxybGRTWE8zcjc4?oc=5",
-    "published": "Sat, 26 Dec 2026 07:40:50 GMT",
-    "summary": "Google Antigravity: Gemini Nutzungskontingent kostenlos zurückgesetzt, Wochen Reset bleibt unverändert mydealz",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": true
   },
   {
     "id": "97a93a11da8bc335",
@@ -86,7 +100,7 @@
       "Google",
       "Agent"
     ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
+    "collected_at": "2026-12-26T20:41:05+00:00",
     "is_new": false
   },
   {
@@ -101,7 +115,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
+    "collected_at": "2026-12-26T20:41:05+00:00",
     "is_new": false
   },
   {
@@ -115,7 +129,162 @@
     "matched_keywords": [
       "Google"
     ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "71d629e9a777690c",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Antigravity: Gemini Nutzungskontingent kostenlos zurückgesetzt, Wochen Reset bleibt unverändert - mydealz",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm9tRUZ1RE5FeWxseGxQQlk5bkc1NDdjdTlrQVFhMHFrb2ZRVEVZRnctMVk1WFVQYVdsQUpRWThqVEFDLWZCTW5sd3hwbm1YdFl1VExMOGUtV0tLc001T0kwRDA2QnB4MjZWbXRMN3hzN0dYYjNlVFRkV09LenkyMVd1Y0h0Tm55anZRRjlXakMxVnhRaHNpaWRHQ0RZY3J3Z1lIY1ZqUE13aWhsd0tVVXc2T2h4b2s2cmtRdkJvd1dDS05pT2tqNGxybGRTWE8zcjc4?oc=5",
+    "published": "Sat, 26 Dec 2026 07:40:50 GMT",
+    "summary": "Google Antigravity: Gemini Nutzungskontingent kostenlos zurückgesetzt, Wochen Reset bleibt unverändert mydealz",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f4e87929e1f89749",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+    "link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T16:07:00+01:00",
+    "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": true
+  },
+  {
+    "id": "9460c175cd5c10ff",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+    "link": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T16:02:00+01:00",
+    "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": true
+  },
+  {
+    "id": "588baf46e063e4a9",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "2402d269805d0da8",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "84866e71119e3c58",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T06:30:00+01:00",
+    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "4fcada104ed622d6",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
+    "link": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T16:00:00+01:00",
+    "summary": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "95bd9394d20e9260",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
+    "link": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T15:54:00+01:00",
+    "summary": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "36ef6b27e5531e54",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
+    "link": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T10:00:00+01:00",
+    "summary": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "c8b6b9dcdd3d7874",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
+    "link": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+    "published": "2026-12-25T06:02:00+01:00",
+    "summary": "Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
+    "is_new": false
+  },
+  {
+    "id": "92c5fa36c29060ff",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
+    "link": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T00:00:00+01:00",
+    "summary": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T20:41:05+00:00",
     "is_new": false
   },
   {
@@ -154,118 +323,6 @@
     "link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
     "published": "2026-12-26T16:07:00+01:00",
     "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": true
-  },
-  {
-    "id": "588baf46e063e4a9",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
-    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T10:00:00+01:00",
-    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": true
-  },
-  {
-    "id": "2402d269805d0da8",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
-    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T10:00:00+01:00",
-    "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": true
-  },
-  {
-    "id": "84866e71119e3c58",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
-    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T06:30:00+01:00",
-    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": false
-  },
-  {
-    "id": "4fcada104ed622d6",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
-    "link": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T16:00:00+01:00",
-    "summary": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": false
-  },
-  {
-    "id": "95bd9394d20e9260",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
-    "link": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T15:54:00+01:00",
-    "summary": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": false
-  },
-  {
-    "id": "36ef6b27e5531e54",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
-    "link": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T10:00:00+01:00",
-    "summary": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": false
-  },
-  {
-    "id": "c8b6b9dcdd3d7874",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
-    "link": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-    "published": "2026-12-25T06:02:00+01:00",
-    "summary": "Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
-    "is_new": false
-  },
-  {
-    "id": "92c5fa36c29060ff",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
-    "link": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T00:00:00+01:00",
-    "summary": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
     "matched_keywords": [
       "KI"
     ],
@@ -459,21 +516,6 @@
       "Google"
     ],
     "collected_at": "2026-12-25T16:22:32+00:00",
-    "is_new": false
-  },
-  {
-    "id": "054fe362c1e14708",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro - OrcaRouter",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LNHRWZENBMC01UTl5cXd2SlBrdXhYMWxmcTdaUVR4RmhacTV4a29sU1pnT2FCYXZtZGduZVpIeXhQZ3B0QlI2NzRhbTctM0xaeDE5enNhM0ZWbzQwajI5YVhsbktua19SaExVUmc5TkZFVkE?oc=5",
-    "published": "Thu, 24 Dec 2026 17:21:25 GMT",
-    "summary": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro OrcaRouter",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-25T07:30:29+00:00",
     "is_new": false
   },
   {
