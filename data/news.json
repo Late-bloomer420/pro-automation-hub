@@ -12,8 +12,36 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
+    "collected_at": "2026-12-26T15:35:50+00:00",
     "is_new": false
+  },
+  {
+    "id": "e710c01875fad227",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Angst um Gmail: Google reagiert auf Ärger um Kontosperren - it-daily.net",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VQy1OQUpRTmpZUlktMXFSb1hlVDI0SXN3UjFIaXRxVjVHUUNuZmxqNjl2YmlSUHNJaU1uZWN0cy1SZ2FDSUxublgxV1A4cHNRTU9IclFsRjB4TnFIZUE?oc=5",
+    "published": "Sat, 26 Dec 2026 13:19:07 GMT",
+    "summary": "Angst um Gmail: Google reagiert auf Ärger um Kontosperren it-daily.net",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": true
+  },
+  {
+    "id": "9049df04586f7ad8",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern - Notebookcheck",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhpWWJ3NHBNal9xN0tzT3NwVi1WbGNvNHpmQnJ1TlU1N2pNTXZvMTNJbzNQRTFJZ29jYkpPOU4zdVVHTXNOamZtWmQwN01takprZWpheHdkVGtmaVQyX200eHJGcFdqQXN4dVRzejkzcFdQakJ6SmZjYzU1VkF3N0lsY2ZyQVFld216bkVJbGU2Y3U5ZWRiTDNvTXcyT2xlYmpaaUtlV0ZrZw?oc=5",
+    "published": "Sat, 26 Dec 2026 07:32:00 GMT",
+    "summary": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern Notebookcheck",
+    "matched_keywords": [
+      "Gemini"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": true
   },
   {
     "id": "4150b84ae663bfe7",
@@ -27,8 +55,23 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
+    "collected_at": "2026-12-26T15:35:50+00:00",
     "is_new": false
+  },
+  {
+    "id": "71d629e9a777690c",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Antigravity: Gemini Nutzungskontingent kostenlos zurückgesetzt, Wochen Reset bleibt unverändert - mydealz",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm9tRUZ1RE5FeWxseGxQQlk5bkc1NDdjdTlrQVFhMHFrb2ZRVEVZRnctMVk1WFVQYVdsQUpRWThqVEFDLWZCTW5sd3hwbm1YdFl1VExMOGUtV0tLc001T0kwRDA2QnB4MjZWbXRMN3hzN0dYYjNlVFRkV09LenkyMVd1Y0h0Tm55anZRRjlXakMxVnhRaHNpaWRHQ0RZY3J3Z1lIY1ZqUE13aWhsd0tVVXc2T2h4b2s2cmtRdkJvd1dDS05pT2tqNGxybGRTWE8zcjc4?oc=5",
+    "published": "Sat, 26 Dec 2026 07:40:50 GMT",
+    "summary": "Google Antigravity: Gemini Nutzungskontingent kostenlos zurückgesetzt, Wochen Reset bleibt unverändert mydealz",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": true
   },
   {
     "id": "97a93a11da8bc335",
@@ -43,7 +86,204 @@
       "Google",
       "Agent"
     ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "7cd23e4f90839b3d",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini, der komplette Leitfaden für Modelle, Tarife und Apps - Pasquale Pillitteri",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHJIbUNRbTgxTzN4Wm0tb05xZjU3RnU2a3pYOUZzQ2x4R0ctMWJxMWUyUFAzZlppN3UyaVlmMWlWSmdHOG80Sjc4Rl94ZVhzN0F1N0JmOU9iNTcwdWY2eDFpMkJ1Wk9oalpWVmhEUWVzTk1RYTM4UW45OFJlLWlTbUppMFZtdE5DX2pIR1RFbHQ?oc=5",
+    "published": "Wed, 23 Dec 2026 14:16:42 GMT",
+    "summary": "Google Gemini, der komplette Leitfaden für Modelle, Tarife und Apps Pasquale Pillitteri",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "b6c2652415baec1c",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
+    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
+    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f57aca46c347182d",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund - ComputerBase",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHZWam9ka2x3aUhHdVhJTmtZSV9UOUphRWJUWGxqQ0xSNy1jTVFOSTlyVU1lU3NLUEJiREtnc0dxVmdJbXVQcWlWa1NpVEZyVFl0YnZXU0hSZGhtNkxxZHA1cnM0Rk5ZQmJHN1RSbnMwT0VvM2hCd21jdUVrOWw0eldrTU5ISjJHYUdWV1BHMDh6TW84UW14ZHYtVEc1U2dNOFdUWlQxbFlsaWhXX2Y0?oc=5",
+    "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "summary": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund ComputerBase",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "31588a97227a9bc0",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Antigravity erhält endlich native Unterstützung für Chinesisch – Optimiert für deutsche Nutzer - 36Kr",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53UWl0VFFwTlR3d0tyR19TX2VfYzlkZURqUnJfMVgzZ1FFazVHMl9qS3pzMk9mNjYyRnplSnZpNFVaZXJjd0NlTmRDbnVFVUtrOE1F?oc=5",
+    "published": "Thu, 24 Dec 2026 03:38:00 GMT",
+    "summary": "Google Antigravity erhält endlich native Unterstützung für Chinesisch – Optimiert für deutsche Nutzer 36Kr",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "cb05e016e31e60bf",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Industrie: Produktion geht zurück, Chancen durch KI",
+    "link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T16:07:00+01:00",
+    "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": true
+  },
+  {
+    "id": "588baf46e063e4a9",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": true
+  },
+  {
+    "id": "2402d269805d0da8",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": true
+  },
+  {
+    "id": "84866e71119e3c58",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T06:30:00+01:00",
+    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "4fcada104ed622d6",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
+    "link": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T16:00:00+01:00",
+    "summary": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "95bd9394d20e9260",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
+    "link": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T15:54:00+01:00",
+    "summary": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "36ef6b27e5531e54",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
+    "link": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T10:00:00+01:00",
+    "summary": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "c8b6b9dcdd3d7874",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
+    "link": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+    "published": "2026-12-25T06:02:00+01:00",
+    "summary": "Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "92c5fa36c29060ff",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
+    "link": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T00:00:00+01:00",
+    "summary": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
+    "is_new": false
+  },
+  {
+    "id": "6694cfe18065929d",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
+    "link": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-24T16:58:00+01:00",
+    "summary": "Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern.",
+    "matched_keywords": [
+      "Cloud"
+    ],
+    "collected_at": "2026-12-26T15:35:50+00:00",
     "is_new": false
   },
   {
@@ -60,7 +300,7 @@
       "Cloud"
     ],
     "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "a903ea255b19ab33",
@@ -77,35 +317,6 @@
     "is_new": false
   },
   {
-    "id": "7cd23e4f90839b3d",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini, der komplette Leitfaden für Modelle, Tarife und Apps - Pasquale Pillitteri",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHJIbUNRbTgxTzN4Wm0tb05xZjU3RnU2a3pYOUZzQ2x4R0ctMWJxMWUyUFAzZlppN3UyaVlmMWlWSmdHOG80Sjc4Rl94ZVhzN0F1N0JmOU9iNTcwdWY2eDFpMkJ1Wk9oalpWVmhEUWVzTk1RYTM4UW45OFJlLWlTbUppMFZtdE5DX2pIR1RFbHQ?oc=5",
-    "published": "Wed, 23 Dec 2026 14:16:42 GMT",
-    "summary": "Google Gemini, der komplette Leitfaden für Modelle, Tarife und Apps Pasquale Pillitteri",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "b6c2652415baec1c",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
-    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
-    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
-    "matched_keywords": [
-      "Google"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
     "id": "32533d91077ff041",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -116,132 +327,6 @@
     "matched_keywords": [
       "Gemini",
       "KI"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": true
-  },
-  {
-    "id": "31588a97227a9bc0",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Antigravity erhält endlich native Unterstützung für Chinesisch – Optimiert für deutsche Nutzer - 36Kr",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53UWl0VFFwTlR3d0tyR19TX2VfYzlkZURqUnJfMVgzZ1FFazVHMl9qS3pzMk9mNjYyRnplSnZpNFVaZXJjd0NlTmRDbnVFVUtrOE1F?oc=5",
-    "published": "Thu, 24 Dec 2026 03:38:00 GMT",
-    "summary": "Google Antigravity erhält endlich native Unterstützung für Chinesisch – Optimiert für deutsche Nutzer 36Kr",
-    "matched_keywords": [
-      "Google"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "f57aca46c347182d",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund - ComputerBase",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHZWam9ka2x3aUhHdVhJTmtZSV9UOUphRWJUWGxqQ0xSNy1jTVFOSTlyVU1lU3NLUEJiREtnc0dxVmdJbXVQcWlWa1NpVEZyVFl0YnZXU0hSZGhtNkxxZHA1cnM0Rk5ZQmJHN1RSbnMwT0VvM2hCd21jdUVrOWw0eldrTU5ISjJHYUdWV1BHMDh6TW84UW14ZHYtVEc1U2dNOFdUWlQxbFlsaWhXX2Y0?oc=5",
-    "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-    "summary": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund ComputerBase",
-    "matched_keywords": [
-      "Google"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "84866e71119e3c58",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
-    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T06:30:00+01:00",
-    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": true
-  },
-  {
-    "id": "4fcada104ed622d6",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
-    "link": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T16:00:00+01:00",
-    "summary": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "95bd9394d20e9260",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
-    "link": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T15:54:00+01:00",
-    "summary": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "36ef6b27e5531e54",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
-    "link": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T10:00:00+01:00",
-    "summary": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "c8b6b9dcdd3d7874",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
-    "link": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-    "published": "2026-12-25T06:02:00+01:00",
-    "summary": "Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "92c5fa36c29060ff",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
-    "link": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T00:00:00+01:00",
-    "summary": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-26T07:04:04+00:00",
-    "is_new": false
-  },
-  {
-    "id": "6694cfe18065929d",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
-    "link": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-24T16:58:00+01:00",
-    "summary": "Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern.",
-    "matched_keywords": [
-      "Cloud"
     ],
     "collected_at": "2026-12-26T07:04:04+00:00",
     "is_new": false
