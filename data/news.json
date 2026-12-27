@@ -12,8 +12,24 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
+    "collected_at": "2026-12-27T15:57:34+00:00",
     "is_new": false
+  },
+  {
+    "id": "ad033697a9cde8cc",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini: Google verwirrt die Nutzer - neue KI-Modelle starten viel zu schnell und sind nicht mehr überschaubar - GoogleWatchBlog",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMWFaRUpSWDc3bFUyemg3d3B2WjhUaHc3ZFhRSjJMQTc3S3prYlpVWjVzV1FZYml0amRXVVVReE9rdUlITXBIUkJKLWJEM0xqOGppR21zVkE2WlF5cjk4SXdETFA4Nng2R0tNbXprM1pBZy1rLUo2R3hVQTdsbWMzWmJQVnExc2doamdkQUlscm5VQzRwQjJFZUhhZURUVkg3Q2FxbzZoRVFoU1loeGl3eXpBcnlVNUNucklRRnZvckJMZkwzQ3dKcXVQaXROb0hRS1Q0VWxyM3o0by1BMUdSR9IB5gFBVV95cUxNRWZSem5iNWR1dU1ZN0xzd284V0xlN2lDaHRoN29iUlZ0MUhtZXhqMGYxRGZWYl9SVFpwV0NMOGR4TXhGOVlONEI3ZjdDMm16OVBGNWJnOG9ZaXFmTnVNUUFzZ0RVNjdWVkNfUlB6bEpHMmt3QVVTM0JBWWgyNUdMY19ta0U2c2h6OFA5M2lrNXl5YVdFckdWWTdNS3FGVU9NZnU0NGhrTVRPWndxUkx3VUV0VjQyNVVnLUN1NVozT1lFVFdUMV9oOGlOYXBDREtLU2RsMExQU1ZfV3BtWEg1TC1GUTU3Zw?oc=5",
+    "published": "Sat, 26 Dec 2026 16:00:58 GMT",
+    "summary": "Gemini: Google verwirrt die Nutzer - neue KI-Modelle starten viel zu schnell und sind nicht mehr überschaubar GoogleWatchBlog",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": true
   },
   {
     "id": "3deb6d432c6e78ea",
@@ -26,8 +42,38 @@
     "matched_keywords": [
       "Google"
     ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
+    "collected_at": "2026-12-27T15:57:34+00:00",
     "is_new": false
+  },
+  {
+    "id": "0154b9105fb80000",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google DeepMind schränkt Gemini-Hilfe bei kryptografischen Angriffen ein - Unite.AI",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSnlhZUJSZThOams0QjU0WFdZeVRMNkhwU1JEdjFwWE5wUExGS2V0dV96UkJFaExRaS1mX2V3Sjh1aUVwbndBYXlUTm5HMnJURFBfUWxSTTRVM1dTM3VpTzUtRno0Zmk4RkVzVTZ5amt1RGVkOUlqamtTSVk4MFZGMjNpZDVXWmRjd0xDLThZZFBVNDdWdkRrV0Zn?oc=5",
+    "published": "Sun, 27 Dec 2026 15:08:03 GMT",
+    "summary": "Google DeepMind schränkt Gemini-Hilfe bei kryptografischen Angriffen ein Unite.AI",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": true
+  },
+  {
+    "id": "000254e10c3d0cbb",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini gratis oder Pro, was sich bei den Tarifen ändert und welcher passt - Meteora Web",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZ3VktTd0dZRDRMWWNvUzAzbU1nQ3RYd2h5dWlyelk1UzB2VmxqdG9ncV9GaDh2S3FaMDdVZl82cjFORWVla2ZpVXY3bzBDMGt4Y2tFNnp6VnZtcE1lQlNKNy15ek04NEpBWWNZVHJ1dW1vRHZGSHhJTzNoTWRGckhXMUp4c0gyTmp5aHdmSXByRmZ1bVlvZlgxeW9QTkRFdGxsdXJ1c1FYLXpnYXpqT1UxMnd3SDNvV1FxS2l5d2hYbDR4elB3?oc=5",
+    "published": "Sun, 27 Dec 2026 10:12:52 GMT",
+    "summary": "Google Gemini gratis oder Pro, was sich bei den Tarifen ändert und welcher passt Meteora Web",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": true
   },
   {
     "id": "e710c01875fad227",
@@ -40,7 +86,208 @@
     "matched_keywords": [
       "Google"
     ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "054fe362c1e14708",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro - OrcaRouter",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LNHRWZENBMC01UTl5cXd2SlBrdXhYMWxmcTdaUVR4RmhacTV4a29sU1pnT2FCYXZtZGduZVpIeXhQZ3B0QlI2NzRhbTctM0xaeDE5enNhM0ZWbzQwajI5YVhsbktua19SaExVUmc5TkZFVkE?oc=5",
+    "published": "Thu, 24 Dec 2026 17:21:25 GMT",
+    "summary": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro OrcaRouter",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "4150b84ae663bfe7",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 - gHacks",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WWxfaEFqdURIM1JVc3k3TmZSRXVmUVBuOUdnbThtdEJsbndVNXVyZFcxbUFiZEltdWI5WlBnNWdYVjBOVnlmNG1tcEUtdE9JR0RnYTl5Z3FJWUlwVDFXQ3RQbHlUUGUzcUJiRVVlaw?oc=5",
+    "published": "Tue, 22 Dec 2026 06:00:07 GMT",
+    "summary": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 gHacks",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "97a93a11da8bc335",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar - t3n",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
+    "published": "Tue, 22 Dec 2026 12:30:19 GMT",
+    "summary": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar t3n",
+    "matched_keywords": [
+      "KI",
+      "Google",
+      "Agent"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "b652205dac674c1d",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Pixel: Darum setze ich beim Diktieren auf Klartext und bei Fotos lieber auf Gemini - SmartDroid",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHZ3WWlxTW9Gd3BQZDF1MGZLWXpfU2Z1X3U4Q3ZHRFRpaEZnSTFfRHlQRXhZTEd2M2F5SG13SXhoMmRFWEphcHg0VHpwdFlzVUl3aGxiczVPaXA1c2R5dEdDNmxQQm12SEg5TjYxVVBwSk9sei15RTZqUEtVSTRrN1BpMEpkMGNUb3djVlR5ZExOQk1yNjBnaU5pUlg1a0o5OERUS0lvYzdXc1hz?oc=5",
+    "published": "Sun, 27 Dec 2026 06:00:00 GMT",
+    "summary": "Google Pixel: Darum setze ich beim Diktieren auf Klartext und bei Fotos lieber auf Gemini SmartDroid",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "634bcf04483f0a65",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+    "link": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T16:04:00+01:00",
+    "summary": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": true
+  },
+  {
+    "id": "cec313a9cc885c7e",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "KI schickt immer mehr Menschen zum Giftnotruf",
+    "link": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T11:42:00+01:00",
+    "summary": "Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": true
+  },
+  {
+    "id": "f77e80d9d119a9b1",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
+    "link": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T10:48:00+01:00",
+    "summary": "Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": true
+  },
+  {
+    "id": "6359eca776772b63",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
+    "link": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T10:00:00+01:00",
+    "summary": "Lernen in einer Übungsumgebung: Sicherheitsrisiken in der Windows-Active-Directory-Infrastruktur erkennen und beheben, um die IT vor Cyberangriffen zu schützen.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": true
+  },
+  {
+    "id": "f4e87929e1f89749",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+    "link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T16:07:00+01:00",
+    "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "9460c175cd5c10ff",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+    "link": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T16:02:00+01:00",
+    "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "2402d269805d0da8",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "588baf46e063e4a9",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "84866e71119e3c58",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T06:30:00+01:00",
+    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
+    "is_new": false
+  },
+  {
+    "id": "4fcada104ed622d6",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
+    "link": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-25T16:00:00+01:00",
+    "summary": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T15:57:34+00:00",
     "is_new": false
   },
   {
@@ -74,36 +321,6 @@
     "is_new": false
   },
   {
-    "id": "054fe362c1e14708",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro - OrcaRouter",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LNHRWZENBMC01UTl5cXd2SlBrdXhYMWxmcTdaUVR4RmhacTV4a29sU1pnT2FCYXZtZGduZVpIeXhQZ3B0QlI2NzRhbTctM0xaeDE5enNhM0ZWbzQwajI5YVhsbktua19SaExVUmc5TkZFVkE?oc=5",
-    "published": "Thu, 24 Dec 2026 17:21:25 GMT",
-    "summary": "Claude Opus 5.6 vs. Gemini 4 Pro: Google hat kein Pro OrcaRouter",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "b652205dac674c1d",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Pixel: Darum setze ich beim Diktieren auf Klartext und bei Fotos lieber auf Gemini - SmartDroid",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHZ3WWlxTW9Gd3BQZDF1MGZLWXpfU2Z1X3U4Q3ZHRFRpaEZnSTFfRHlQRXhZTEd2M2F5SG13SXhoMmRFWEphcHg0VHpwdFlzVUl3aGxiczVPaXA1c2R5dEdDNmxQQm12SEg5TjYxVVBwSk9sei15RTZqUEtVSTRrN1BpMEpkMGNUb3djVlR5ZExOQk1yNjBnaU5pUlg1a0o5OERUS0lvYzdXc1hz?oc=5",
-    "published": "Sun, 27 Dec 2026 06:00:00 GMT",
-    "summary": "Google Pixel: Darum setze ich beim Diktieren auf Klartext und bei Fotos lieber auf Gemini SmartDroid",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": true
-  },
-  {
     "id": "9049df04586f7ad8",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -113,121 +330,6 @@
     "summary": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern Notebookcheck",
     "matched_keywords": [
       "Gemini"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "4150b84ae663bfe7",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 - gHacks",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WWxfaEFqdURIM1JVc3k3TmZSRXVmUVBuOUdnbThtdEJsbndVNXVyZFcxbUFiZEltdWI5WlBnNWdYVjBOVnlmNG1tcEUtdE9JR0RnYTl5Z3FJWUlwVDFXQ3RQbHlUUGUzcUJiRVVlaw?oc=5",
-    "published": "Tue, 22 Dec 2026 06:00:07 GMT",
-    "summary": "LG und Google: Gemini und neue 3D-Funktionen für Autos kommen zur CES 2027 gHacks",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "97a93a11da8bc335",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar - t3n",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
-    "published": "Tue, 22 Dec 2026 12:30:19 GMT",
-    "summary": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar t3n",
-    "matched_keywords": [
-      "KI",
-      "Google",
-      "Agent"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "f4e87929e1f89749",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
-    "link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T16:07:00+01:00",
-    "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "9460c175cd5c10ff",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
-    "link": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T16:02:00+01:00",
-    "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "2402d269805d0da8",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
-    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T10:00:00+01:00",
-    "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "588baf46e063e4a9",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
-    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T10:00:00+01:00",
-    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "84866e71119e3c58",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
-    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T06:30:00+01:00",
-    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T06:56:09+00:00",
-    "is_new": false
-  },
-  {
-    "id": "4fcada104ed622d6",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
-    "link": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-25T16:00:00+01:00",
-    "summary": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
-    "matched_keywords": [
-      "KI"
     ],
     "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
