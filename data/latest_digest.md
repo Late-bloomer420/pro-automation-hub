@@ -1,11 +1,10 @@
 # Pro Automation Hub – Laufbericht
-- **Zeitpunkt (UTC):** 2026-12-26T20:41:16+00:00
+- **Zeitpunkt (UTC):** 2026-12-27T00:27:05+00:00
 - **Modus:** `live`
 - **Preise geprüft:** 3 (Alarme: 0)
-- **Neue News:** 3 (Gesamt gespeichert: 117)
+- **Neue News:** 2 (Gesamt gespeichert: 119)
 - **Webseiten geprüft:** 2 (Änderungen: 0)
 
 ## Neue News-Highlights
-- [Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra - GoogleWatchBlog](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WeUVuUEtMUHFWb1Nxb1ZCdzVZYUNQNUYtY3JiSndiV1JGdlMzejBFMXdyaHFZRkNDUmdwZ2dpNnk4bmU4T2lKcWdudDV1SkdobVHSAeQBQVVfeXFMUFNMbjl0UDU2ejJBOGFpd1prTW9jTGJWTTdZeG9nU3VHTVhmLUhfN0o3cWJTMlo5U0l0TXVNSmFaNWRBMEs3c2RVLTBQeGhRYUdBR0t0cmpWcVZvS292RTdKOTZzTmRvY0lXTGJEcVRTalAxUDNsRi1SeXg3WnlLeXZRQXpmQTVhckNwSUVyQW5JQ050M2ZHeTJ3SU55NXV3SUNtdXkwOWRsN0lTQkw3QlFET2s3c2pNcDdmZXhmOVVjYlF0WUhqVGtibElPQjhhSkttdkM5ekZxNzkzZDJXYS1tVWxX?oc=5) (KI & Google Updates (DE)) `[Google]`
-- [Industrie: Lage spitzt sich zu, KI ist eine Chance](https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) (Heise Online Ticker) `[KI]`
-- [Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit](https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag) (Heise Online Ticker) `[Sicherheit]`
+- [Google Gemini: Gems werden zu Skills – Workspace folgt im März 2027 - BornCity](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWYwclVaVmlFVkZRaU1UX20yQzI4ZDZlU1RxUkM1Z1Nic0pieUVVU2xIQjNROEFaMU1BYUI4MUNoakFmV2NBNGRvbXB6NWRLX1ZDOXhadzByLW52MHBIaHlyLXpLbmR1T29KSGhFNG85SlFZRGxYSWhXYkJUUXY1QmFMdHA1Q2FNVG9md0NjR0xOZ2pEUGVr?oc=5) (KI & Google Updates (DE)) `[Gemini, KI, Google]`
+- [Google AI Pro vs ChatGPT Plus vs Claude Pro, Preise für 2027 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1JqRXNXeHA4VEdteWNlUGdZNUFQaElUTl92YXVrM1JrSUt0NDZHTnlMa0M4T0w5WXRrTmxTd3ljblNQcUpyeDE2N0FEa0daYmsxTDVPaks2Y01EckliTXJqR1JMNHFVRDBWcVBxcldBM3dRMm9TNTc2MG5VU2pRVG5TeHRiMm9DRmVnWGxGRW1VbmEzYjhnQnpjTTVQOHpZ?oc=5) (KI & Google Updates (DE)) `[Google]`
