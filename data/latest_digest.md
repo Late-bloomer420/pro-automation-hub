@@ -1,10 +1,9 @@
 # Pro Automation Hub – Laufbericht
-- **Zeitpunkt (UTC):** 2026-12-27T00:27:05+00:00
+- **Zeitpunkt (UTC):** 2026-12-27T06:56:19+00:00
 - **Modus:** `live`
 - **Preise geprüft:** 3 (Alarme: 0)
-- **Neue News:** 2 (Gesamt gespeichert: 119)
+- **Neue News:** 1 (Gesamt gespeichert: 120)
 - **Webseiten geprüft:** 2 (Änderungen: 0)
 
 ## Neue News-Highlights
-- [Google Gemini: Gems werden zu Skills – Workspace folgt im März 2027 - BornCity](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWYwclVaVmlFVkZRaU1UX20yQzI4ZDZlU1RxUkM1Z1Nic0pieUVVU2xIQjNROEFaMU1BYUI4MUNoakFmV2NBNGRvbXB6NWRLX1ZDOXhadzByLW52MHBIaHlyLXpLbmR1T29KSGhFNG85SlFZRGxYSWhXYkJUUXY1QmFMdHA1Q2FNVG9md0NjR0xOZ2pEUGVr?oc=5) (KI & Google Updates (DE)) `[Gemini, KI, Google]`
-- [Google AI Pro vs ChatGPT Plus vs Claude Pro, Preise für 2027 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1JqRXNXeHA4VEdteWNlUGdZNUFQaElUTl92YXVrM1JrSUt0NDZHTnlMa0M4T0w5WXRrTmxTd3ljblNQcUpyeDE2N0FEa0daYmsxTDVPaks2Y01EckliTXJqR1JMNHFVRDBWcVBxcldBM3dRMm9TNTc2MG5VU2pRVG5TeHRiMm9DRmVnWGxGRW1VbmEzYjhnQnpjTTVQOHpZ?oc=5) (KI & Google Updates (DE)) `[Google]`
+- [Google Pixel: Darum setze ich beim Diktieren auf Klartext und bei Fotos lieber auf Gemini - SmartDroid](https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHZ3WWlxTW9Gd3BQZDF1MGZLWXpfU2Z1X3U4Q3ZHRFRpaEZnSTFfRHlQRXhZTEd2M2F5SG13SXhoMmRFWEphcHg0VHpwdFlzVUl3aGxiczVPaXA1c2R5dEdDNmxQQm12SEg5TjYxVVBwSk9sei15RTZqUEtVSTRrN1BpMEpkMGNUb3djVlR5ZExOQk1yNjBnaU5pUlg1a0o5OERUS0lvYzdXc1hz?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`

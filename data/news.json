@@ -1,19 +1,19 @@
 [
   {
-    "id": "94842d12c39c73a4",
+    "id": "d93273c8273c5cab",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini: Gems werden zu Skills – Workspace folgt im März 2027 - BornCity",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWYwclVaVmlFVkZRaU1UX20yQzI4ZDZlU1RxUkM1Z1Nic0pieUVVU2xIQjNROEFaMU1BYUI4MUNoakFmV2NBNGRvbXB6NWRLX1ZDOXhadzByLW52MHBIaHlyLXpLbmR1T29KSGhFNG85SlFZRGxYSWhXYkJUUXY1QmFMdHA1Q2FNVG9md0NjR0xOZ2pEUGVr?oc=5",
-    "published": "Sat, 26 Dec 2026 22:13:06 GMT",
-    "summary": "Google Gemini: Gems werden zu Skills – Workspace folgt im März 2027 BornCity",
+    "title": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit - BornCity",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWJIVUdNN2NxMnR4b1pzX3dQazN1VVA3YUtlT1l1LTNzMUlmbDBKUFJXbmE0Rk9zNHdCS0VOX3hBNGlsZTdRdUQ0ZGN6b1lRU3l1N2dtemg0LXdHY3hmdUFlSXlYbnhnQjlRaF9DWkZsbldOU294QjZMYjBTWnpVRkV3bl9kTTdhNFBXSk1TYVE3ZmxJRTU2YkRtR3RCbldB?oc=5",
+    "published": "Fri, 25 Dec 2026 19:49:06 GMT",
+    "summary": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit BornCity",
     "matched_keywords": [
       "Gemini",
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
-    "is_new": true
+    "collected_at": "2026-12-27T06:56:09+00:00",
+    "is_new": false
   },
   {
     "id": "3deb6d432c6e78ea",
@@ -26,8 +26,8 @@
     "matched_keywords": [
       "Google"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
-    "is_new": true
+    "collected_at": "2026-12-27T06:56:09+00:00",
+    "is_new": false
   },
   {
     "id": "e710c01875fad227",
@@ -40,7 +40,7 @@
     "matched_keywords": [
       "Google"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -54,37 +54,23 @@
     "matched_keywords": [
       "Google"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
-    "id": "9049df04586f7ad8",
+    "id": "94842d12c39c73a4",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
-    "title": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern - Notebookcheck",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhpWWJ3NHBNal9xN0tzT3NwVi1WbGNvNHpmQnJ1TlU1N2pNTXZvMTNJbzNQRTFJZ29jYkpPOU4zdVVHTXNOamZtWmQwN01takprZWpheHdkVGtmaVQyX200eHJGcFdqQXN4dVRzejkzcFdQakJ6SmZjYzU1VkF3N0lsY2ZyQVFld216bkVJbGU2Y3U5ZWRiTDNvTXcyT2xlYmpaaUtlV0ZrZw?oc=5",
-    "published": "Sat, 26 Dec 2026 07:32:00 GMT",
-    "summary": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern Notebookcheck",
-    "matched_keywords": [
-      "Gemini"
-    ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
-    "is_new": false
-  },
-  {
-    "id": "d93273c8273c5cab",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit - BornCity",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWJIVUdNN2NxMnR4b1pzX3dQazN1VVA3YUtlT1l1LTNzMUlmbDBKUFJXbmE0Rk9zNHdCS0VOX3hBNGlsZTdRdUQ0ZGN6b1lRU3l1N2dtemg0LXdHY3hmdUFlSXlYbnhnQjlRaF9DWkZsbldOU294QjZMYjBTWnpVRkV3bl9kTTdhNFBXSk1TYVE3ZmxJRTU2YkRtR3RCbldB?oc=5",
-    "published": "Fri, 25 Dec 2026 19:49:06 GMT",
-    "summary": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit BornCity",
+    "title": "Google Gemini: Gems werden zu Skills – Workspace folgt im März 2027 - BornCity",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWYwclVaVmlFVkZRaU1UX20yQzI4ZDZlU1RxUkM1Z1Nic0pieUVVU2xIQjNROEFaMU1BYUI4MUNoakFmV2NBNGRvbXB6NWRLX1ZDOXhadzByLW52MHBIaHlyLXpLbmR1T29KSGhFNG85SlFZRGxYSWhXYkJUUXY1QmFMdHA1Q2FNVG9md0NjR0xOZ2pEUGVr?oc=5",
+    "published": "Sat, 26 Dec 2026 22:13:06 GMT",
+    "summary": "Google Gemini: Gems werden zu Skills – Workspace folgt im März 2027 BornCity",
     "matched_keywords": [
       "Gemini",
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -99,7 +85,36 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
+    "is_new": false
+  },
+  {
+    "id": "b652205dac674c1d",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Pixel: Darum setze ich beim Diktieren auf Klartext und bei Fotos lieber auf Gemini - SmartDroid",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHZ3WWlxTW9Gd3BQZDF1MGZLWXpfU2Z1X3U4Q3ZHRFRpaEZnSTFfRHlQRXhZTEd2M2F5SG13SXhoMmRFWEphcHg0VHpwdFlzVUl3aGxiczVPaXA1c2R5dEdDNmxQQm12SEg5TjYxVVBwSk9sei15RTZqUEtVSTRrN1BpMEpkMGNUb3djVlR5ZExOQk1yNjBnaU5pUlg1a0o5OERUS0lvYzdXc1hz?oc=5",
+    "published": "Sun, 27 Dec 2026 06:00:00 GMT",
+    "summary": "Google Pixel: Darum setze ich beim Diktieren auf Klartext und bei Fotos lieber auf Gemini SmartDroid",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-27T06:56:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "9049df04586f7ad8",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern - Notebookcheck",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhpWWJ3NHBNal9xN0tzT3NwVi1WbGNvNHpmQnJ1TlU1N2pNTXZvMTNJbzNQRTFJZ29jYkpPOU4zdVVHTXNOamZtWmQwN01takprZWpheHdkVGtmaVQyX200eHJGcFdqQXN4dVRzejkzcFdQakJ6SmZjYzU1VkF3N0lsY2ZyQVFld216bkVJbGU2Y3U5ZWRiTDNvTXcyT2xlYmpaaUtlV0ZrZw?oc=5",
+    "published": "Sat, 26 Dec 2026 07:32:00 GMT",
+    "summary": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern Notebookcheck",
+    "matched_keywords": [
+      "Gemini"
+    ],
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -114,7 +129,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -130,21 +145,7 @@
       "Google",
       "Agent"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
-    "is_new": false
-  },
-  {
-    "id": "b6c2652415baec1c",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
-    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
-    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
-    "matched_keywords": [
-      "Google"
-    ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -158,7 +159,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -172,7 +173,7 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -186,7 +187,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -200,7 +201,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -214,7 +215,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -228,7 +229,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -242,7 +243,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -256,7 +257,7 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -270,7 +271,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T00:26:54+00:00",
+    "collected_at": "2026-12-27T06:56:09+00:00",
     "is_new": false
   },
   {
@@ -283,6 +284,20 @@
     "summary": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
     "matched_keywords": [
       "KI"
+    ],
+    "collected_at": "2026-12-27T06:56:09+00:00",
+    "is_new": false
+  },
+  {
+    "id": "b6c2652415baec1c",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
+    "published": "Wed, 23 Dec 2026 13:52:01 GMT",
+    "summary": "Google AI Mode bringt bislang weniger Werbegeld ein Golem.de",
+    "matched_keywords": [
+      "Google"
     ],
     "collected_at": "2026-12-27T00:26:54+00:00",
     "is_new": false
