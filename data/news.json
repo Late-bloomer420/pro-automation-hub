@@ -1,5 +1,145 @@
 [
   {
+    "id": "f5230ca8cf7904d5",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+    "link": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T18:15:00+01:00",
+    "summary": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": true
+  },
+  {
+    "id": "634bcf04483f0a65",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+    "link": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T16:04:00+01:00",
+    "summary": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "cec313a9cc885c7e",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "KI schickt immer mehr Menschen zum Giftnotruf",
+    "link": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T11:42:00+01:00",
+    "summary": "Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f77e80d9d119a9b1",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
+    "link": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T10:48:00+01:00",
+    "summary": "Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "6359eca776772b63",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
+    "link": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-27T10:00:00+01:00",
+    "summary": "Lernen in einer Übungsumgebung: Sicherheitsrisiken in der Windows-Active-Directory-Infrastruktur erkennen und beheben, um die IT vor Cyberangriffen zu schützen.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f4e87929e1f89749",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+    "link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T16:07:00+01:00",
+    "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "9460c175cd5c10ff",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+    "link": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T16:02:00+01:00",
+    "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "588baf46e063e4a9",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "2402d269805d0da8",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
+    "id": "84866e71119e3c58",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T06:30:00+01:00",
+    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-27T21:18:54+00:00",
+    "is_new": false
+  },
+  {
     "id": "d93273c8273c5cab",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -29,7 +169,7 @@
       "Google"
     ],
     "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3deb6d432c6e78ea",
@@ -58,7 +198,7 @@
       "Google"
     ],
     "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "000254e10c3d0cbb",
@@ -73,7 +213,7 @@
       "Google"
     ],
     "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "e710c01875fad227",
@@ -146,132 +286,6 @@
     "matched_keywords": [
       "Gemini",
       "Google"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": false
-  },
-  {
-    "id": "634bcf04483f0a65",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
-    "link": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-27T16:04:00+01:00",
-    "summary": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": true
-  },
-  {
-    "id": "cec313a9cc885c7e",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "KI schickt immer mehr Menschen zum Giftnotruf",
-    "link": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-27T11:42:00+01:00",
-    "summary": "Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": true
-  },
-  {
-    "id": "f77e80d9d119a9b1",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
-    "link": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-27T10:48:00+01:00",
-    "summary": "Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": true
-  },
-  {
-    "id": "6359eca776772b63",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
-    "link": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-27T10:00:00+01:00",
-    "summary": "Lernen in einer Übungsumgebung: Sicherheitsrisiken in der Windows-Active-Directory-Infrastruktur erkennen und beheben, um die IT vor Cyberangriffen zu schützen.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": true
-  },
-  {
-    "id": "f4e87929e1f89749",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
-    "link": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T16:07:00+01:00",
-    "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": false
-  },
-  {
-    "id": "9460c175cd5c10ff",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
-    "link": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T16:02:00+01:00",
-    "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": false
-  },
-  {
-    "id": "2402d269805d0da8",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
-    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T10:00:00+01:00",
-    "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": false
-  },
-  {
-    "id": "588baf46e063e4a9",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
-    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T10:00:00+01:00",
-    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": false
-  },
-  {
-    "id": "84866e71119e3c58",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
-    "link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T06:30:00+01:00",
-    "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
-    "matched_keywords": [
-      "KI"
     ],
     "collected_at": "2026-12-27T15:57:34+00:00",
     "is_new": false
