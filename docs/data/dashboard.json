@@ -3,12 +3,12 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2026-12-28T07:52:19+00:00",
+    "run_at": "2026-12-28T19:53:51+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
-    "news_new_count": 10,
-    "news_total_count": 138,
+    "news_new_count": 16,
+    "news_total_count": 154,
     "pages_checked": 2,
     "pages_changed": [],
     "errors": [
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2026-12-28T07:51:55+00:00",
+      "timestamp": "2026-12-28T19:53:27+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-28T07:51:55+00:00",
+      "timestamp": "2026-12-28T19:53:27+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-28T07:51:55+00:00",
+      "timestamp": "2026-12-28T19:53:27+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -221,6 +221,36 @@
   ],
   "news": [
     {
+      "id": "416eb6a7af81e609",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker - 3Druck.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMC1UUEttcE15ZU9FRnhieGJPd0Zkak91Q0VBbTlPR0hJVWFUaUJWTVdyRlp0NmxEWXZNOXpLN0Y0SXNqMW44NEhlbmdUbUVnY0lOSG4tLWc0YU5zV2ZhY0dWN2kydmxxNHF4UnRWQkgxYjVGUkNfRlFrS2xPVThtQlNuc0NGZ1NlMzRXUGhCVnVXeER5aHBjOWQzRHBWeHVuQ0pENk5BVktDTWc1ajVOM3h0SkJvZTQ1eUxWVGF2aTFiQQ?oc=5",
+      "published": "Mon, 28 Dec 2026 16:07:19 GMT",
+      "summary": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker 3Druck.com",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "fa7f1fcc6d5d0e17",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google verbietet Gemini das Knacken von Verschlüsselung - it-daily.net",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQWQ2QXhDc0tSZXlhQ0MtOEIyQ3g3bzc5b1NYcnFtNEhhVm5IQ09tWjBYLVlKWDVWVVJleXVYNGQ5d05QclNWSWJjRnhQYVQ3eHJ0X0UxY19IenZMOXpjcUVyZm9JcWdNcEYyR1QxZ0FHYlVF?oc=5",
+      "published": "Mon, 28 Dec 2026 12:11:30 GMT",
+      "summary": "Google verbietet Gemini das Knacken von Verschlüsselung it-daily.net",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
       "id": "d93273c8273c5cab",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -233,7 +263,257 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2026-12-28T07:52:09+00:00",
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "8a1c52644b91173c",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5",
+      "published": "Mon, 28 Dec 2026 14:00:00 GMT",
+      "summary": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle Notebookcheck",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "e0f11c09cf4cd0cb",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern - heise online",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnRaclRmUmxmV0cxWURNbzg2eVJNTmhScVlncVhMa1AzN3ZhMXluQ2Z0eTVuNUJ4SGg2LU5JNTFLVE5lYVQ5UHBHWkE4YXdRT2RJdUY3c2xhUFJmNFlBTXlWMmVBV2ttMzNLdE9GR25CT2oza25xNjRnUDJZWlJ4a3Yyc3Z2QmdnQndSdVFvbksyQjh1SFliVm5yVFRheFo1UlBmLV9TSjVuWUpsU3lEVFpOazBZMHNmTExj?oc=5",
+      "published": "Mon, 28 Dec 2026 16:49:00 GMT",
+      "summary": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern heise online",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "f4dbb65d37cb2370",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails - t3n",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1teU5IQUthSFowZjdPUmRZMTVYdVZGYVp5LUNuS3NaUzBmSUZqTW9xbGR2Sk9PTlFrXzM5MUlEQ09DVkhsWGNEZkJqZUlhSmlwMXhoa0V1UzJlUFlVcDNfeVNocU50ZDQ?oc=5",
+      "published": "Mon, 28 Dec 2026 11:30:53 GMT",
+      "summary": "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails t3n",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "93bd9badc4b066d3",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş - LIGABlatt",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0xJaDVnZ1RFdzZpX1c3OU1lbkd4bnVTZjJsSTc5NEFaaFF5YVVveWpVVnVjLXhkUmFZdk5oNkRGSjJlTEFoSUhYT011OUlRaUJNT0lYTnh6QWlfdmlyb3BfY2NoQVBGUjdqUUtXdjlWdmMwc3F2S2RLREpUS2dmMnlPSVpPZE1nSUtQazYxRFdnVmh4Qkl2Tm0tcW55NEF5WWVHaVQ3a2Q2VXZWeDdTNmVwYktRSlU?oc=5",
+      "published": "Mon, 28 Dec 2026 12:39:14 GMT",
+      "summary": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş LIGABlatt",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "2bf30be6fef186de",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google kehrt überraschend mit Gemini ins KI-Rennen zurück - aktien.news",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjBWaDczdFktU2hadXl1VUJmc2RPb3pZTXJLdmNMcWZtNDJBRlBoUlFqdVN0a3FtRm9tVWh6V2RQOWdpZm1MNnBfNFliMEJSd3FtenVjUXBxcjRpbDBiaTlyXzBXS1lBNU82VnNhTGZwMnpfdEwxOGRQMjNyZDBlQTZGUkdjVGtt?oc=5",
+      "published": "Mon, 28 Dec 2026 19:06:39 GMT",
+      "summary": "Google kehrt überraschend mit Gemini ins KI-Rennen zurück aktien.news",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "646af840027a693e",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini: Google schützt Verschlüsselung mit neuen Sperren - All About SECURITY",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHNFU3VYTmZDNl95R1hfODNrVXhwcWVoaDNIM1RiYVp0YW9SMHRHQnE2aHNsUjhsckdiMVNIWFRiRTAyU0JXVGg4QkQ3VlFTZzVCYmFhcDhlRFhWdnN4SDVpVUJsMk5rRmhlRi1YU1hyaUxkQlFCcmxFTFlhYlRJZkVZb0VGZTA1WDNnOVZmbVEzYmItTGxr?oc=5",
+      "published": "Mon, 28 Dec 2026 11:39:50 GMT",
+      "summary": "Gemini: Google schützt Verschlüsselung mit neuen Sperren All About SECURITY",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "6ba5194cf22df862",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten - gigantisches Trainingslager für die... - GoogleWatchBlog",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlFrdWdMR3UxbTROUGo3SmJTckE1U2JsU09XT3ktcFhBMTgweDJGVlJrdHJ5TnVOY3p1amNtMnRmdXFiZGxkaFhmcDNxRVNsRVluM2FOamtHUXQ2YmM4QTZOUm5vNGJlMk1SQ3hKd3lYa19KWDFQZF85Mm1KTG90c3dvaFBoRHUwWl95SGpOZ3B2S2VhaGpLWUp3VWhpRlFWX1dDTmxOZElvSkpEVE1kckV3SE5LOENVQm5IRmVGZVhJdDJ1alZEZTBqTXB6SHZIRUp0S3k1bXNQUnVhajBUaUdzNnA3QVnSAewBQVVfeXFMTzM4UVpNUmFDRzdDTWx1c3lYU2VseHNKa09OUmkxS3drVWlBMS16ckxKQmRzcjEwX2U3QkN6UVpOaG10ckE5ODVPTFJZSkNnclJsLUJmVmNYWXdvbXlYMXU4eGV4Z1pLVlNjOVludnoyWTRPUDBGbUg1b2E0TFZQQ1phTkJzU1FfU3YzZlBLOUJWM0FrSnZ4dFgydHZoZG5NX1Q1UVVjWnhuaGNFOXg5TktBM2NzSXJkckFZZTVaZmY4SU1BTEtxY2lQeG11SlVmSTBmb0NxSnVoejM4VEQyWnZGZzBYMnhIZE90R0s?oc=5",
+      "published": "Mon, 28 Dec 2026 14:23:32 GMT",
+      "summary": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten - gigantisches Trainingslager für die... GoogleWatchBlog",
+      "matched_keywords": [
+        "KI",
+        "Google",
+        "Agent"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "6642b0fd2de6ad52",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
+      "link": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T20:42:00+01:00",
+      "summary": "Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "35bdfd467bb6c9f4",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
+      "link": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T19:39:00+01:00",
+      "summary": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "1c8e484f458e9186",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
+      "link": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T17:49:00+01:00",
+      "summary": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "7897ecaaaa62aad1",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+      "link": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T16:38:00+01:00",
+      "summary": "Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse benachteiligen Anwender laut Verbraucherschützern unangemessen. Auch beim Datenschutz hapere es.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3314e71ba0e8c392",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
+      "link": "https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T13:38:00+01:00",
+      "summary": "Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht. Der Port läuft ohne VM, aber mit deutlichen Einschränkungen.",
+      "matched_keywords": [
+        "GitHub"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3a776d99778b4624",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
+      "link": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T12:40:00+01:00",
+      "summary": "Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "ad76e42e0b7fa456",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen",
+      "link": "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T11:02:00+01:00",
+      "summary": "Der Kongress will Peking von den besten KI-Chips abschneiden. Trump bangt um die Beziehung zu China und macht bei dem Gesetzespaket einen Rückzieher.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": true
+    },
+    {
+      "id": "7ca79342aebeba0b",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
+      "link": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T08:00:00+01:00",
+      "summary": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
+      "matched_keywords": [
+        "Sicherheit",
+        "Cloud"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "768b611b1386ceb6",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "China setzt Touchscreens im Auto Grenzen",
+      "link": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-28T07:08:00+01:00",
+      "summary": "Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen die Bedienung von Autos ins Visier.",
+      "matched_keywords": [
+        "KI",
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f5230ca8cf7904d5",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+      "link": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-27T18:15:00+01:00",
+      "summary": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-28T19:53:41+00:00",
       "is_new": false
     },
     {
@@ -250,7 +530,7 @@
         "Google"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "eaad1b10401ae936",
@@ -264,7 +544,7 @@
         "Gemini"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3badd17c2f04d033",
@@ -280,7 +560,7 @@
         "Google"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b71145d6002c5aaa",
@@ -296,7 +576,7 @@
         "Google"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9839dcdba5fbf61b",
@@ -312,7 +592,7 @@
         "Google"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e710c01875fad227",
@@ -342,7 +622,7 @@
         "Google"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "de2fed929a37aad0",
@@ -357,7 +637,7 @@
         "Google"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5a8370c16200eefe",
@@ -369,50 +649,6 @@
       "summary": "Gemini 4 Carbon und Neon erhalten Schutzmaßnahmen gegen Kryptanalyse OrcaRouter",
       "matched_keywords": [
         "Gemini"
-      ],
-      "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
-    },
-    {
-      "id": "7ca79342aebeba0b",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
-      "link": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-28T08:00:00+01:00",
-      "summary": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
-      "matched_keywords": [
-        "Sicherheit",
-        "Cloud"
-      ],
-      "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
-    },
-    {
-      "id": "768b611b1386ceb6",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "China setzt Touchscreens im Auto Grenzen",
-      "link": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-28T07:08:00+01:00",
-      "summary": "Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen die Bedienung von Autos ins Visier.",
-      "matched_keywords": [
-        "KI",
-        "Sicherheit"
-      ],
-      "collected_at": "2026-12-28T07:52:09+00:00",
-      "is_new": true
-    },
-    {
-      "id": "f5230ca8cf7904d5",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
-      "link": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-27T18:15:00+01:00",
-      "summary": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
-      "matched_keywords": [
-        "Sicherheit"
       ],
       "collected_at": "2026-12-28T07:52:09+00:00",
       "is_new": false
@@ -863,244 +1099,11 @@
       ],
       "collected_at": "2026-12-26T15:35:50+00:00",
       "is_new": false
-    },
-    {
-      "id": "6694cfe18065929d",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
-      "link": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-24T16:58:00+01:00",
-      "summary": "Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern.",
-      "matched_keywords": [
-        "Cloud"
-      ],
-      "collected_at": "2026-12-26T15:35:50+00:00",
-      "is_new": false
-    },
-    {
-      "id": "c2177852cffb127f",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google One / Google AI: Die besten Abos im Cloud- und KI-Bereich - darum bin ich sehr zufrieden (Kommentar) - GoogleWatchBlog",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPek9xTVVWeG1LQngxOHVqRnJBbkc1Yk5OMFdqMFJqbnktTUpjWUpIU291RFpPbU5YU1IyUmg3TjJrLXFNalhoYXUzdG5Ea21MVGtUa19BZ2ZwenJzZXlYWk9KTGVXSEFiV2phVXJIdXhENjBXRGs1LVNxcVRxdUxLem02dl9NRVFEQi1wZFUzT0ZQbng0elVJTG1IQXRiSXlGdTlPR2Zqdm16UDEwYmp4bW4zcVZMUk5nSmEtbWxhQ09HS0EyZTN6MFZ3ZWFOVm5Uek80cUtn0gHbAUFVX3lxTE1qeUV1SlhEel9fbldLTkhWdUFVcWVUQm1tYkt4OHNnQWNJcVhTSm5sZmpTaE9tcHFFT2s3dG5QQUZ3MVFLNVRkc1owZENoQmkyOHA2cGJ5cWJCZTNvclRnZnhYTk9ydDdhbFJjeDFDUDJHVHduNnBTTFFOdnpJNDZqSzBHcVpJUDE4Zlc3MGY0bkdJR1pwX0c1RmVxYlRkb1A0d3p3ck4tVkx2UlhmMG9RODM0bXNzNmVQUVI1YmFpYmluR3dMQTZPMERWMzlBaUl6cWxVWFpoZVJnUQ?oc=5",
-      "published": "Fri, 25 Dec 2026 10:00:46 GMT",
-      "summary": "Google One / Google AI: Die besten Abos im Cloud- und KI-Bereich - darum bin ich sehr zufrieden (Kommentar) GoogleWatchBlog",
-      "matched_keywords": [
-        "KI",
-        "Google",
-        "Cloud"
-      ],
-      "collected_at": "2026-12-26T07:04:04+00:00",
-      "is_new": false
-    },
-    {
-      "id": "a903ea255b19ab33",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Ling-3.3-flash vs. Gemini 3.8 Flash: Offene Gewichte vs. ein veralteter Flash - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83YTFOdWt0aXJFak9oN1o4bzg4TUYzd2JWR1pQaXg0TFZzZmlfbFNYaHAyU0pDN1p3eWpfRmVmbmZDRnR1WFdXQnUzRUpqY2xuTFdNNEZmbFhJbEY0dks1dktjdTJwdnpWTm9NXzdWeHYwdjgxcVM0?oc=5",
-      "published": "Fri, 25 Dec 2026 13:01:21 GMT",
-      "summary": "Ling-3.3-flash vs. Gemini 3.8 Flash: Offene Gewichte vs. ein veralteter Flash OrcaRouter",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "collected_at": "2026-12-26T07:04:04+00:00",
-      "is_new": false
-    },
-    {
-      "id": "32533d91077ff041",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gratis KI-Assistent: Gemini schlägt Siri & Alexa+ (0 €) - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2FNU2RSalVmRjNCcTdhQ1A3S0dnT0FRMGg3cUxsd1F0QUpPY3Z6b2hwaXZxTXFLMkRDUU9VUXl2V3FoWjBIUUJ1aHVVZTV5ejhFbFI4VGJPSmRyc2ZoRjJLSzctWmRCTjNUeGFoc0llVVJ3XzRWRDJTVDB3NUdleDdReFU1V1BfR2Q2aF8tVzJ3ejJOanRlVDc3VmFqSkR5Xy1TNC1SdW1Udw?oc=5",
-      "published": "Sat, 26 Dec 2026 04:24:57 GMT",
-      "summary": "Gratis KI-Assistent: Gemini schlägt Siri & Alexa+ (0 €) shattered.io",
-      "matched_keywords": [
-        "Gemini",
-        "KI"
-      ],
-      "collected_at": "2026-12-26T07:04:04+00:00",
-      "is_new": false
-    },
-    {
-      "id": "31cde5ca3c2ac752",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
-      "link": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-24T15:36:00+01:00",
-      "summary": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-26T07:04:04+00:00",
-      "is_new": false
-    },
-    {
-      "id": "58ba1e5dd6e0952c",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
-      "link": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-24T13:35:00+01:00",
-      "summary": "Warnungen vor unkontrollierbarer KI häufen sich. OpenAI fordert nun eine US-Behörde, die Entwicklern Grenzen setzt.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-26T07:04:04+00:00",
-      "is_new": false
-    },
-    {
-      "id": "02d4b1b44de6b162",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
-      "link": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-23T17:50:00+01:00",
-      "summary": "Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, da ein KI-Agent die Beschwerde selbst führte. Die reine Textgenerierung bleibt aber zulässig.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-26T07:04:04+00:00",
-      "is_new": false
-    },
-    {
-      "id": "3c7c225b1c57c8c8",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google One / Google AI: Die besten Abos im Cloud- und KI-Bereich - darum bin ich sehr zufrieden (Kommentar) - GoogleWatchBlog",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZ1N2Zmlfb2tkYXE0eHY3TjJWajc2NFM2eFNuZjh5QjU5eGFSVVlnaG1GdVFnMF9Wd013R2hCaXlNOGZtbVQ0bnI4MWdqa2pKaWfSAdsBQVVfeXFMTWp5RXVKWER6X19uV0tOSFZ1QVVxZVRCbW1iS3g4c2dBY0lxWFNKbmxmalNoT21wcUVPazd0blBBRncxUUs1VGRzWjBkQ2hCaTI4cDZwYnlxYkJlM29yVGdmeFhOT3J0N2FsUmN4MUNQMkdUd242cFNMUU52ekk0NmpLMEdxWklQMThmVzcwZjRuR0lHWnBfRzVGZXFiVGRvUDR3endyTi1WTHZSWGYwb1E4MzRtc3M2ZVBRUjViYWliaW5Hd0xBNk8wRFYzOUFpSXpxbFVYWmhlUmdR?oc=5",
-      "published": "Fri, 25 Dec 2026 10:00:46 GMT",
-      "summary": "Google One / Google AI: Die besten Abos im Cloud- und KI-Bereich - darum bin ich sehr zufrieden (Kommentar) GoogleWatchBlog",
-      "matched_keywords": [
-        "KI",
-        "Google",
-        "Cloud"
-      ],
-      "collected_at": "2026-12-25T21:52:21+00:00",
-      "is_new": false
-    },
-    {
-      "id": "9acffe3e38c47b29",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Antigravity startet als App für Android und iOS - remio",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56U2xFcndpNFUzMG1iRGlacnMyMVl1cmpocTZ0cHZOZlZ5NzdSdHVpakoxUUotVFY5OFpNS1RmdzhQTWVsUnl2SjhQZFNPQm83NmhLVUV5VGlzUEtyUE01MDF3Snh5ZmRnMGpMbTJyV1d1NkN4M0FIaUhlMnA?oc=5",
-      "published": "Wed, 23 Dec 2026 18:55:36 GMT",
-      "summary": "Google Antigravity startet als App für Android und iOS remio",
-      "matched_keywords": [
-        "Google"
-      ],
-      "collected_at": "2026-12-25T21:52:21+00:00",
-      "is_new": false
-    },
-    {
-      "id": "8778063e41acf5be",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
-      "link": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-23T15:00:00+01:00",
-      "summary": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-25T21:52:21+00:00",
-      "is_new": false
-    },
-    {
-      "id": "5e6c04ae6158d9bb",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google AI Overviews: Drei Wege führen zu Suchergebnissen ohne KI - BornCity",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmx6bnJSQlpFemZVaXVUdmMyNzNkSzlCY0haSTA3eDZURjkwTkU2V3RpeHV6bGhqTlA4MG0zakttOE5SdFlYeVpCbzY0TV80cWpoV1BzZUR6SjZIcmpuSnl6NDJVTUgxbXhwdVFYdHBFQVJrOGQ3ZTNuSXhFNnBBTW5QTm1rWDhvMFhZcm9QOEdGYlpsbUE?oc=5",
-      "published": "Wed, 23 Dec 2026 15:02:07 GMT",
-      "summary": "Google AI Overviews: Drei Wege führen zu Suchergebnissen ohne KI BornCity",
-      "matched_keywords": [
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-25T16:22:32+00:00",
-      "is_new": false
-    },
-    {
-      "id": "e70975555661ccad",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini Helium vs. Grok 4.8: Grok hat noch keine Modell-ID - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wZEoyemotRkV1NFlHRkliMGNGZW5ZaWJXZGRFS28xYllZRWFwWGFPZVVXVC1Jd1piWFQwanpWdFVBRXc1RWxUaGtwMzhncDV5ekpvaHBOalZlQ1d2Tnp6bjdLdXFlM2t1b0tv?oc=5",
-      "published": "Fri, 25 Dec 2026 09:21:54 GMT",
-      "summary": "Gemini Helium vs. Grok 4.8: Grok hat noch keine Modell-ID OrcaRouter",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "collected_at": "2026-12-25T16:22:32+00:00",
-      "is_new": false
-    },
-    {
-      "id": "8cc68bbdcdd0baeb",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Alphabet C Aktie: Gemini Helium senkt Codekosten laut Google um bis zu 30 Prozent - Goldesel.de",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX1M2dkl6OFF1Ui1aMDc2MGh5R3VnOE1peTJPNDcySURTdF9XbDA2M3Z3OFFISTBzaGZ1TGkwT3RaYmtYY0RYS2FVTzlrWk9YVEhzeVc1cm9LWWl0a2tQd0NISkZvTGZmLUFxRWMxR3ZWNktWMXNnaWJ0MG54cUthTnhUMC0tLUQ1My04QWoyZ21OUFpjNEVUQVNFTnpSQkhRNmRYamlEN3Via3BKaVUtQmFn?oc=5",
-      "published": "Fri, 25 Dec 2026 08:01:31 GMT",
-      "summary": "Alphabet C Aktie: Gemini Helium senkt Codekosten laut Google um bis zu 30 Prozent Goldesel.de",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-25T16:22:32+00:00",
-      "is_new": false
-    },
-    {
-      "id": "8e225158a9a52c2f",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Forschungs- und Entwicklungsleitfaden für Google AI-Mitarbeiter - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZTDVObG9HVWhhQXZzYVRlOHRlZFVDaVRMYVJXX2Q4LXVJY3ZEczQzeTB5SEJXcWNMNlN5ZTFXcEF0ajk1ek5UUlQ1SVZ0TktBUElv?oc=5",
-      "published": "Thu, 24 Dec 2026 16:30:00 GMT",
-      "summary": "Forschungs- und Entwicklungsleitfaden für Google AI-Mitarbeiter 36Kr",
-      "matched_keywords": [
-        "Google"
-      ],
-      "collected_at": "2026-12-25T07:30:29+00:00",
-      "is_new": false
-    },
-    {
-      "id": "a2e84f3ef4418239",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Antigravity: Gemini-Kontingent zu Weihnachten - KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHREc1NIaU9sTWFOTXVlWVpOSzBqVVBjMTlwMWlrZVRLMFBqQTVWb0NjTDBmbzdaTThFV2VFZE12R3JmQlVsTW1LekR2TVBtMF9ZR3pRR1pLcmk1UUZsNzFlbVd5QXl4ajI0VGstc0kwc1ZadHlBaWs4QVJrRENVWlpreDJtUkVGT3Q5b0lBd2xiaHNvajIxY2kwYUhRTUNaMEFRM05qenhJZDJJTW52Q2tjMExwRjBmUFE?oc=5",
-      "published": "Fri, 25 Dec 2026 03:23:15 GMT",
-      "summary": "Google Antigravity: Gemini-Kontingent zu Weihnachten KarloBag.eu",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-25T07:30:29+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ad13f575052216ae",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Schluss mit AI Overviews – Addon blockiert KI bei Google-Suche - Heute",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80dHJSYUNpRWlEZkhBbThXZVZTOUtiV2U5WEMzejdhajRFVW96eXEyaFpHb3EtT3Y5ZHhQZlk0VTE1RkZxWVVia2ZSNUxPS2F4SThGZGJZQmFDQ1pPUjhlbGhabFRTVDdhTVdPMExjOTQyTlJmcW9F?oc=5",
-      "published": "Wed, 23 Dec 2026 10:07:00 GMT",
-      "summary": "Schluss mit AI Overviews – Addon blockiert KI bei Google-Suche Heute",
-      "matched_keywords": [
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-25T07:30:29+00:00",
-      "is_new": false
     }
   ],
   "pages": [
     {
-      "timestamp": "2026-12-28T07:52:10+00:00",
+      "timestamp": "2026-12-28T19:53:42+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -1112,7 +1115,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2026-12-28T07:52:10+00:00",
+      "timestamp": "2026-12-28T19:53:42+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
