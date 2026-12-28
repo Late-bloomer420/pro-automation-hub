@@ -1,5 +1,188 @@
 [
   {
+    "id": "d93273c8273c5cab",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit - BornCity",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWJIVUdNN2NxMnR4b1pzX3dQazN1VVA3YUtlT1l1LTNzMUlmbDBKUFJXbmE0Rk9zNHdCS0VOX3hBNGlsZTdRdUQ0ZGN6b1lRU3l1N2dtemg0LXdHY3hmdUFlSXlYbnhnQjlRaF9DWkZsbldOU294QjZMYjBTWnpVRkV3bl9kTTdhNFBXSk1TYVE3ZmxJRTU2YkRtR3RCbldB?oc=5",
+    "published": "Fri, 25 Dec 2026 19:49:06 GMT",
+    "summary": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit BornCity",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": false
+  },
+  {
+    "id": "bf396df51be3516a",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google führt Sicherheitsmassnahmen zur Abwehr von KI-Angriffen für Gemini ein - Cash",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLXQyVDlZRTQ1Um1NSHBIZnY4S2ZuTEJ1M29KZG5Mb3JMRDN6ZVhmTlRIUUl5ZHlIaG05VjV2OHRaNjFDWWVYRUN6SFdiR3pNOVhVQlZxc0hycHp2VnpZRU9aM3pKVUF6bk9DQmtycEJEWVZWMFVXY0w0RGRIemJQQjNacGxnUDBmdmRVSk1NTWxrZHlwYXFsX3U5N1hPN3hzMC00dWk0OVd3UFdJc0k2THpYWHJiaHVnb1E?oc=5",
+    "published": "Mon, 28 Dec 2026 05:37:03 GMT",
+    "summary": "Google führt Sicherheitsmassnahmen zur Abwehr von KI-Angriffen für Gemini ein Cash",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "eaad1b10401ae936",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini CLI abgelöst: Antigravity 0 $, Claude Code 20 $ - shattered.io",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVGc3Q09jN1lQczZkSmVFZW5aeVZ1U0FTeHFhVmlhYWgxblZpWDJvc2c3QlVtenpwWjBreTZ1SUJJbzZNNkxraUF1TExNRmoyelA5XzB4OGt5YWhGV3h6YVdyc2FiVnRmMDBReDJZWGdVVks4V1VSTkFDTG9ydlUwY1dsc25QWHROLW1KYjBNcEVLLVFhSEV4WGdzZTY2dEpjbHd3?oc=5",
+    "published": "Mon, 28 Dec 2026 01:23:50 GMT",
+    "summary": "Gemini CLI abgelöst: Antigravity 0 $, Claude Code 20 $ shattered.io",
+    "matched_keywords": [
+      "Gemini"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "3badd17c2f04d033",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein - The Decoder",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY3NJMzRGaTExSlp2enozVTNVa3ZJdm5uRWhCUU45RkxGRHI5MDduV3l5SHdadFp0SGcxVllNQks0M05NQ2V4MzN4TU1yU25QWVYzRUdJWUR5VHA4SEVrcXd4bDhQLXZ3MzNlTnl0cldjWGNkVFVfMmZYUXhtTVBtS0N2c0hoeGtGa1ZESndhekJ2UmtnZEJ5TTRJVjl4TW5sZE5jenkyRmFyV21PUVBmWQ?oc=5",
+    "published": "Sun, 27 Dec 2026 18:12:03 GMT",
+    "summary": "KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein The Decoder",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "b71145d6002c5aaa",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google blockiert Kryptoanalyse für Gemini 4 Carbon und Neon - Pasquale Pillitteri",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjJmWXVyQ0ZjTkg0cmVmUFpQVjBvWFVVZ0xKSVZKLWNCWUUxUDRKb1ZWcHVvT0Q2VjQ5alNUbUpad1Vrckp5M1E1cmJWSHV2aWV0bHRqNUhtbFUzN0NISjljTDQ3ekxuVTRBbmtySUFHTXlwU0hSVmxObWRPcEI1dDhIYlVYa25GQkxrN1I0MWRDSzZTekNXeWwwRQ?oc=5",
+    "published": "Sun, 27 Dec 2026 18:27:56 GMT",
+    "summary": "Google blockiert Kryptoanalyse für Gemini 4 Carbon und Neon Pasquale Pillitteri",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "9839dcdba5fbf61b",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Android 18 & Gemini: Google bringt neuen KI-Schalter - proaktive KI-Assistenz zentral deaktivieren... - GoogleWatchBlog",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWNITlRER1BQaDFxUE9RZU94UjhzYlJmdjZxam94bVplVXRQSkU1VmVOcHV3VGZDUzZmUHNyTk1LaGVxRWd4a1F0S1VXZnA4aGZLN1NpTXR2U3FmbExGc3V2ZWtpNndvOFBlMmlIRHpaVHR5OUE3ZEdHN2tWM0U2dG5hUGxmWlU1aFI4SFFIWFdja0pTeVJZemN6eFdDWGtCdmJfb0wxdFVvTU1KdkFCZWVSd0drTFBoaHlBWmRMajloYl9SbE02SXNBdk5wTnctNUc2S01zckZOd3hJ0gHiAUFVX3lxTE5JX01xcFpGRXBLTHU3blY2TE5ieThCYzZSZ0EzQkRmV08yTzFPVWFVUUExcUF3NjdJVmtoWlhPSTNRRDA1SUtMY0lPQlRJV2ZrcGNxNWdSV0V2SGstWEJGeTU0UWFWVnhCQndlOVRXYlZsM2lTMnJoTU9ZaXA2Yjh2UlY5eUJFN192MlBPYWl5d2JFT3JTYThpN2d6MDJUenZudmFDRG1nUVF1WnpEQ0NUdDZiN3NzZXZSM2cwQzVwZEN0Wm1mN3IwOHJlLXo3WGpZQXo5akRWVnA0NmpGY2ZJVHc?oc=5",
+    "published": "Mon, 28 Dec 2026 06:00:30 GMT",
+    "summary": "Android 18 & Gemini: Google bringt neuen KI-Schalter - proaktive KI-Assistenz zentral deaktivieren... GoogleWatchBlog",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "e710c01875fad227",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Angst um Gmail: Google reagiert auf Ärger um Kontosperren - it-daily.net",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VQy1OQUpRTmpZUlktMXFSb1hlVDI0SXN3UjFIaXRxVjVHUUNuZmxqNjl2YmlSUHNJaU1uZWN0cy1SZ2FDSUxublgxV1A4cHNRTU9IclFsRjB4TnFIZUE?oc=5",
+    "published": "Sat, 26 Dec 2026 13:19:07 GMT",
+    "summary": "Angst um Gmail: Google reagiert auf Ärger um Kontosperren it-daily.net",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": false
+  },
+  {
+    "id": "9e32fa146776c8fe",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "KI-Gefahr für Verschlüsselung alarmiert Wall Street: Google führt Schutzmaßnahmen für Gemini ein - Investing.com Deutsch",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0l3dndVczNCYzdMcjRPMWY4WE1nVVEwQnFiZjJ2a1lRdmQxRDNuajB1LUxyYUN4dzk4Tk5oektUWEl0T3ItZ25INTZqLUllWVg2emN4RTJibnRCSWVsbGlPTDdyckZwaWZmZG9XbzVJYnh2N2thM244cGpKT3JwRWxRNk5GZ0Zpa3NqemRCUVlMRFdnM2hNVG51Nkd1Ym1OZjZUM013bFdKY0syS2paSm8tOXRQdGRRVzEyb01xUWl3SUFzNFI3a1lxYmlDNGJJQk53elhNOTFnenpCRzlXMzZRMTc?oc=5",
+    "published": "Sun, 27 Dec 2026 22:30:00 GMT",
+    "summary": "KI-Gefahr für Verschlüsselung alarmiert Wall Street: Google führt Schutzmaßnahmen für Gemini ein Investing.com Deutsch",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "de2fed929a37aad0",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google führt Gemini-Schutzvorkehrungen gegen Risiken für die Kryptografie ein - MarketScreener Deutschland",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlh6SDFXQVE5bzUyZzV2bEtRa1BoYXY0a2ZVYk01cUVzNDdfSVhCYUVqWUl2NzdJTm9nV2tPdkhoelZ2amdEN3A0cnNGdGc5WHRsYU4wWnUxcEQxQmx2d1Z1Wko4WGdFV3h5ZXl0Y3VETXdGeHNjQTM5eHFZa0FmNV9nQ0huSGNxSEZWZGRzalJPTW8yUTZidmZVemlPbTgxNnBzOS1VRzBmaVN3VEVZN1lmaUhoTUFwWmw0emdXa1NldjRsTUdWclljaXJHSjM2d1paTXdFTS1uWHI1N3c?oc=5",
+    "published": "Sun, 27 Dec 2026 21:34:10 GMT",
+    "summary": "Google führt Gemini-Schutzvorkehrungen gegen Risiken für die Kryptografie ein MarketScreener Deutschland",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "5a8370c16200eefe",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini 4 Carbon und Neon erhalten Schutzmaßnahmen gegen Kryptanalyse - OrcaRouter",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS3pPeUpaUVBsVl9Ea1BOUTdlR3RNQXZlV0FlYjEycjhDQTRwclB1OVVzZHRPMlpXT0MzUnZYYlJNWjlpd2g0dDFXdXBfN2Q0SDFEMTJCb0JxbE1iajh1RTlSR0VrMVNlTnJtc19GYlREamJmUzlEejVubUEySWc1d1hLQ3E3QQ?oc=5",
+    "published": "Sun, 27 Dec 2026 15:55:02 GMT",
+    "summary": "Gemini 4 Carbon und Neon erhalten Schutzmaßnahmen gegen Kryptanalyse OrcaRouter",
+    "matched_keywords": [
+      "Gemini"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "7ca79342aebeba0b",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
+    "link": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-28T08:00:00+01:00",
+    "summary": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
+    "matched_keywords": [
+      "Sicherheit",
+      "Cloud"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
+    "id": "768b611b1386ceb6",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "China setzt Touchscreens im Auto Grenzen",
+    "link": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-28T07:08:00+01:00",
+    "summary": "Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen die Bedienung von Autos ins Visier.",
+    "matched_keywords": [
+      "KI",
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": true
+  },
+  {
     "id": "f5230ca8cf7904d5",
     "source_id": "heise-news",
     "source_name": "Heise Online Ticker",
@@ -10,8 +193,8 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
-    "is_new": true
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": false
   },
   {
     "id": "634bcf04483f0a65",
@@ -24,7 +207,7 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
+    "collected_at": "2026-12-28T07:52:09+00:00",
     "is_new": false
   },
   {
@@ -38,7 +221,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
+    "collected_at": "2026-12-28T07:52:09+00:00",
     "is_new": false
   },
   {
@@ -52,7 +235,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
+    "collected_at": "2026-12-28T07:52:09+00:00",
     "is_new": false
   },
   {
@@ -66,7 +249,7 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
+    "collected_at": "2026-12-28T07:52:09+00:00",
     "is_new": false
   },
   {
@@ -80,7 +263,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
+    "collected_at": "2026-12-28T07:52:09+00:00",
     "is_new": false
   },
   {
@@ -94,21 +277,7 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
-    "is_new": false
-  },
-  {
-    "id": "588baf46e063e4a9",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
-    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-26T10:00:00+01:00",
-    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-27T21:18:54+00:00",
+    "collected_at": "2026-12-28T07:52:09+00:00",
     "is_new": false
   },
   {
@@ -119,6 +288,20 @@
     "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
     "published": "2026-12-26T10:00:00+01:00",
     "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-28T07:52:09+00:00",
+    "is_new": false
+  },
+  {
+    "id": "588baf46e063e4a9",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+    "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-26T10:00:00+01:00",
+    "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
     "matched_keywords": [
       "KI"
     ],
@@ -137,22 +320,6 @@
       "KI"
     ],
     "collected_at": "2026-12-27T21:18:54+00:00",
-    "is_new": false
-  },
-  {
-    "id": "d93273c8273c5cab",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit - BornCity",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWJIVUdNN2NxMnR4b1pzX3dQazN1VVA3YUtlT1l1LTNzMUlmbDBKUFJXbmE0Rk9zNHdCS0VOX3hBNGlsZTdRdUQ0ZGN6b1lRU3l1N2dtemg0LXdHY3hmdUFlSXlYbnhnQjlRaF9DWkZsbldOU294QjZMYjBTWnpVRkV3bl9kTTdhNFBXSk1TYVE3ZmxJRTU2YkRtR3RCbldB?oc=5",
-    "published": "Fri, 25 Dec 2026 19:49:06 GMT",
-    "summary": "Google Gemini: 70 KI-Tipps zeigen neue Anwendungen für Alltag und Arbeit BornCity",
-    "matched_keywords": [
-      "Gemini",
-      "KI",
-      "Google"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
     "is_new": false
   },
   {
@@ -210,20 +377,6 @@
     "summary": "Google Gemini gratis oder Pro, was sich bei den Tarifen ändert und welcher passt Meteora Web",
     "matched_keywords": [
       "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
-    "is_new": false
-  },
-  {
-    "id": "e710c01875fad227",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Angst um Gmail: Google reagiert auf Ärger um Kontosperren - it-daily.net",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VQy1OQUpRTmpZUlktMXFSb1hlVDI0SXN3UjFIaXRxVjVHUUNuZmxqNjl2YmlSUHNJaU1uZWN0cy1SZ2FDSUxublgxV1A4cHNRTU9IclFsRjB4TnFIZUE?oc=5",
-    "published": "Sat, 26 Dec 2026 13:19:07 GMT",
-    "summary": "Angst um Gmail: Google reagiert auf Ärger um Kontosperren it-daily.net",
-    "matched_keywords": [
       "Google"
     ],
     "collected_at": "2026-12-27T15:57:34+00:00",
