@@ -1,33 +1,18 @@
 [
   {
-    "id": "416eb6a7af81e609",
+    "id": "8a1c52644b91173c",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
-    "title": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker - 3Druck.com",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMC1UUEttcE15ZU9FRnhieGJPd0Zkak91Q0VBbTlPR0hJVWFUaUJWTVdyRlp0NmxEWXZNOXpLN0Y0SXNqMW44NEhlbmdUbUVnY0lOSG4tLWc0YU5zV2ZhY0dWN2kydmxxNHF4UnRWQkgxYjVGUkNfRlFrS2xPVThtQlNuc0NGZ1NlMzRXUGhCVnVXeER5aHBjOWQzRHBWeHVuQ0pENk5BVktDTWc1ajVOM3h0SkJvZTQ1eUxWVGF2aTFiQQ?oc=5",
-    "published": "Mon, 28 Dec 2026 16:07:19 GMT",
-    "summary": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker 3Druck.com",
+    "title": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5",
+    "published": "Mon, 28 Dec 2026 14:00:00 GMT",
+    "summary": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle Notebookcheck",
     "matched_keywords": [
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
-  },
-  {
-    "id": "fa7f1fcc6d5d0e17",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google verbietet Gemini das Knacken von Verschlüsselung - it-daily.net",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQWQ2QXhDc0tSZXlhQ0MtOEIyQ3g3bzc5b1NYcnFtNEhhVm5IQ09tWjBYLVlKWDVWVVJleXVYNGQ5d05QclNWSWJjRnhQYVQ3eHJ0X0UxY19IenZMOXpjcUVyZm9JcWdNcEYyR1QxZ0FHYlVF?oc=5",
-    "published": "Mon, 28 Dec 2026 12:11:30 GMT",
-    "summary": "Google verbietet Gemini das Knacken von Verschlüsselung it-daily.net",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "d93273c8273c5cab",
@@ -42,23 +27,38 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
+    "collected_at": "2026-12-29T03:31:53+00:00",
     "is_new": false
   },
   {
-    "id": "8a1c52644b91173c",
+    "id": "416eb6a7af81e609",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5",
-    "published": "Mon, 28 Dec 2026 14:00:00 GMT",
-    "summary": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle Notebookcheck",
+    "title": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker - 3Druck.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMC1UUEttcE15ZU9FRnhieGJPd0Zkak91Q0VBbTlPR0hJVWFUaUJWTVdyRlp0NmxEWXZNOXpLN0Y0SXNqMW44NEhlbmdUbUVnY0lOSG4tLWc0YU5zV2ZhY0dWN2kydmxxNHF4UnRWQkgxYjVGUkNfRlFrS2xPVThtQlNuc0NGZ1NlMzRXUGhCVnVXeER5aHBjOWQzRHBWeHVuQ0pENk5BVktDTWc1ajVOM3h0SkJvZTQ1eUxWVGF2aTFiQQ?oc=5",
+    "published": "Mon, 28 Dec 2026 16:07:19 GMT",
+    "summary": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker 3Druck.com",
     "matched_keywords": [
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
+  },
+  {
+    "id": "fa7f1fcc6d5d0e17",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google verbietet Gemini das Knacken von Verschlüsselung - it-daily.net",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQWQ2QXhDc0tSZXlhQ0MtOEIyQ3g3bzc5b1NYcnFtNEhhVm5IQ09tWjBYLVlKWDVWVVJleXVYNGQ5d05QclNWSWJjRnhQYVQ3eHJ0X0UxY19IenZMOXpjcUVyZm9JcWdNcEYyR1QxZ0FHYlVF?oc=5",
+    "published": "Mon, 28 Dec 2026 12:11:30 GMT",
+    "summary": "Google verbietet Gemini das Knacken von Verschlüsselung it-daily.net",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "e0f11c09cf4cd0cb",
@@ -72,8 +72,8 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "f4dbb65d37cb2370",
@@ -88,8 +88,8 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "93bd9badc4b066d3",
@@ -103,8 +103,24 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
+  },
+  {
+    "id": "ad033697a9cde8cc",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini: Google verwirrt die Nutzer - neue KI-Modelle starten viel zu schnell und sind nicht mehr überschaubar - GoogleWatchBlog",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMWFaRUpSWDc3bFUyemg3d3B2WjhUaHc3ZFhRSjJMQTc3S3prYlpVWjVzV1FZYml0amRXVVVReE9rdUlITXBIUkJKLWJEM0xqOGppR21zVkE2WlF5cjk4SXdETFA4Nng2R0tNbXprM1pBZy1rLUo2R3hVQTdsbWMzWmJQVnExc2doamdkQUlscm5VQzRwQjJFZUhhZURUVkg3Q2FxbzZoRVFoU1loeGl3eXpBcnlVNUNucklRRnZvckJMZkwzQ3dKcXVQaXROb0hRS1Q0VWxyM3o0by1BMUdSR9IB5gFBVV95cUxNRWZSem5iNWR1dU1ZN0xzd284V0xlN2lDaHRoN29iUlZ0MUhtZXhqMGYxRGZWYl9SVFpwV0NMOGR4TXhGOVlONEI3ZjdDMm16OVBGNWJnOG9ZaXFmTnVNUUFzZ0RVNjdWVkNfUlB6bEpHMmt3QVVTM0JBWWgyNUdMY19ta0U2c2h6OFA5M2lrNXl5YVdFckdWWTdNS3FGVU9NZnU0NGhrTVRPWndxUkx3VUV0VjQyNVVnLUN1NVozT1lFVFdUMV9oOGlOYXBDREtLU2RsMExQU1ZfV3BtWEg1TC1GUTU3Zw?oc=5",
+    "published": "Sat, 26 Dec 2026 16:00:58 GMT",
+    "summary": "Gemini: Google verwirrt die Nutzer - neue KI-Modelle starten viel zu schnell und sind nicht mehr überschaubar GoogleWatchBlog",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "2bf30be6fef186de",
@@ -119,8 +135,8 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "646af840027a693e",
@@ -134,24 +150,8 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
-  },
-  {
-    "id": "6ba5194cf22df862",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten - gigantisches Trainingslager für die... - GoogleWatchBlog",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlFrdWdMR3UxbTROUGo3SmJTckE1U2JsU09XT3ktcFhBMTgweDJGVlJrdHJ5TnVOY3p1amNtMnRmdXFiZGxkaFhmcDNxRVNsRVluM2FOamtHUXQ2YmM4QTZOUm5vNGJlMk1SQ3hKd3lYa19KWDFQZF85Mm1KTG90c3dvaFBoRHUwWl95SGpOZ3B2S2VhaGpLWUp3VWhpRlFWX1dDTmxOZElvSkpEVE1kckV3SE5LOENVQm5IRmVGZVhJdDJ1alZEZTBqTXB6SHZIRUp0S3k1bXNQUnVhajBUaUdzNnA3QVnSAewBQVVfeXFMTzM4UVpNUmFDRzdDTWx1c3lYU2VseHNKa09OUmkxS3drVWlBMS16ckxKQmRzcjEwX2U3QkN6UVpOaG10ckE5ODVPTFJZSkNnclJsLUJmVmNYWXdvbXlYMXU4eGV4Z1pLVlNjOVludnoyWTRPUDBGbUg1b2E0TFZQQ1phTkJzU1FfU3YzZlBLOUJWM0FrSnZ4dFgydHZoZG5NX1Q1UVVjWnhuaGNFOXg5TktBM2NzSXJkckFZZTVaZmY4SU1BTEtxY2lQeG11SlVmSTBmb0NxSnVoejM4VEQyWnZGZzBYMnhIZE90R0s?oc=5",
-    "published": "Mon, 28 Dec 2026 14:23:32 GMT",
-    "summary": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten - gigantisches Trainingslager für die... GoogleWatchBlog",
-    "matched_keywords": [
-      "KI",
-      "Google",
-      "Agent"
-    ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "6642b0fd2de6ad52",
@@ -164,8 +164,8 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "35bdfd467bb6c9f4",
@@ -178,8 +178,8 @@
     "matched_keywords": [
       "Sicherheit"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "1c8e484f458e9186",
@@ -192,8 +192,8 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "7897ecaaaa62aad1",
@@ -206,8 +206,8 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "3314e71ba0e8c392",
@@ -220,8 +220,8 @@
     "matched_keywords": [
       "GitHub"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "3a776d99778b4624",
@@ -234,8 +234,8 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "ad76e42e0b7fa456",
@@ -248,8 +248,8 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
-    "is_new": true
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
   },
   {
     "id": "7ca79342aebeba0b",
@@ -263,7 +263,7 @@
       "Sicherheit",
       "Cloud"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
+    "collected_at": "2026-12-29T03:31:53+00:00",
     "is_new": false
   },
   {
@@ -278,7 +278,7 @@
       "KI",
       "Sicherheit"
     ],
-    "collected_at": "2026-12-28T19:53:41+00:00",
+    "collected_at": "2026-12-29T03:31:53+00:00",
     "is_new": false
   },
   {
@@ -291,6 +291,22 @@
     "summary": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
     "matched_keywords": [
       "Sicherheit"
+    ],
+    "collected_at": "2026-12-29T03:31:53+00:00",
+    "is_new": false
+  },
+  {
+    "id": "6ba5194cf22df862",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten - gigantisches Trainingslager für die... - GoogleWatchBlog",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlFrdWdMR3UxbTROUGo3SmJTckE1U2JsU09XT3ktcFhBMTgweDJGVlJrdHJ5TnVOY3p1amNtMnRmdXFiZGxkaFhmcDNxRVNsRVluM2FOamtHUXQ2YmM4QTZOUm5vNGJlMk1SQ3hKd3lYa19KWDFQZF85Mm1KTG90c3dvaFBoRHUwWl95SGpOZ3B2S2VhaGpLWUp3VWhpRlFWX1dDTmxOZElvSkpEVE1kckV3SE5LOENVQm5IRmVGZVhJdDJ1alZEZTBqTXB6SHZIRUp0S3k1bXNQUnVhajBUaUdzNnA3QVnSAewBQVVfeXFMTzM4UVpNUmFDRzdDTWx1c3lYU2VseHNKa09OUmkxS3drVWlBMS16ckxKQmRzcjEwX2U3QkN6UVpOaG10ckE5ODVPTFJZSkNnclJsLUJmVmNYWXdvbXlYMXU4eGV4Z1pLVlNjOVludnoyWTRPUDBGbUg1b2E0TFZQQ1phTkJzU1FfU3YzZlBLOUJWM0FrSnZ4dFgydHZoZG5NX1Q1UVVjWnhuaGNFOXg5TktBM2NzSXJkckFZZTVaZmY4SU1BTEtxY2lQeG11SlVmSTBmb0NxSnVoejM4VEQyWnZGZzBYMnhIZE90R0s?oc=5",
+    "published": "Mon, 28 Dec 2026 14:23:32 GMT",
+    "summary": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten - gigantisches Trainingslager für die... GoogleWatchBlog",
+    "matched_keywords": [
+      "KI",
+      "Google",
+      "Agent"
     ],
     "collected_at": "2026-12-28T19:53:41+00:00",
     "is_new": false
@@ -556,22 +572,6 @@
       "KI"
     ],
     "collected_at": "2026-12-27T21:18:54+00:00",
-    "is_new": false
-  },
-  {
-    "id": "ad033697a9cde8cc",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Gemini: Google verwirrt die Nutzer - neue KI-Modelle starten viel zu schnell und sind nicht mehr überschaubar - GoogleWatchBlog",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMWFaRUpSWDc3bFUyemg3d3B2WjhUaHc3ZFhRSjJMQTc3S3prYlpVWjVzV1FZYml0amRXVVVReE9rdUlITXBIUkJKLWJEM0xqOGppR21zVkE2WlF5cjk4SXdETFA4Nng2R0tNbXprM1pBZy1rLUo2R3hVQTdsbWMzWmJQVnExc2doamdkQUlscm5VQzRwQjJFZUhhZURUVkg3Q2FxbzZoRVFoU1loeGl3eXpBcnlVNUNucklRRnZvckJMZkwzQ3dKcXVQaXROb0hRS1Q0VWxyM3o0by1BMUdSR9IB5gFBVV95cUxNRWZSem5iNWR1dU1ZN0xzd284V0xlN2lDaHRoN29iUlZ0MUhtZXhqMGYxRGZWYl9SVFpwV0NMOGR4TXhGOVlONEI3ZjdDMm16OVBGNWJnOG9ZaXFmTnVNUUFzZ0RVNjdWVkNfUlB6bEpHMmt3QVVTM0JBWWgyNUdMY19ta0U2c2h6OFA5M2lrNXl5YVdFckdWWTdNS3FGVU9NZnU0NGhrTVRPWndxUkx3VUV0VjQyNVVnLUN1NVozT1lFVFdUMV9oOGlOYXBDREtLU2RsMExQU1ZfV3BtWEg1TC1GUTU3Zw?oc=5",
-    "published": "Sat, 26 Dec 2026 16:00:58 GMT",
-    "summary": "Gemini: Google verwirrt die Nutzer - neue KI-Modelle starten viel zu schnell und sind nicht mehr überschaubar GoogleWatchBlog",
-    "matched_keywords": [
-      "Gemini",
-      "KI",
-      "Google"
-    ],
-    "collected_at": "2026-12-27T15:57:34+00:00",
     "is_new": false
   },
   {

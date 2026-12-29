@@ -1,16 +1,6 @@
 # Pro Automation Hub – Laufbericht
-- **Zeitpunkt (UTC):** 2026-12-28T19:53:51+00:00
+- **Zeitpunkt (UTC):** 2026-12-29T03:32:03+00:00
 - **Modus:** `live`
 - **Preise geprüft:** 3 (Alarme: 0)
-- **Neue News:** 16 (Gesamt gespeichert: 154)
+- **Neue News:** 0 (Gesamt gespeichert: 154)
 - **Webseiten geprüft:** 2 (Änderungen: 0)
-
-## Neue News-Highlights
-- [Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker - 3Druck.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMC1UUEttcE15ZU9FRnhieGJPd0Zkak91Q0VBbTlPR0hJVWFUaUJWTVdyRlp0NmxEWXZNOXpLN0Y0SXNqMW44NEhlbmdUbUVnY0lOSG4tLWc0YU5zV2ZhY0dWN2kydmxxNHF4UnRWQkgxYjVGUkNfRlFrS2xPVThtQlNuc0NGZ1NlMzRXUGhCVnVXeER5aHBjOWQzRHBWeHVuQ0pENk5BVktDTWc1ajVOM3h0SkJvZTQ1eUxWVGF2aTFiQQ?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Google verbietet Gemini das Knacken von Verschlüsselung - it-daily.net](https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQWQ2QXhDc0tSZXlhQ0MtOEIyQ3g3bzc5b1NYcnFtNEhhVm5IQ09tWjBYLVlKWDVWVVJleXVYNGQ5d05QclNWSWJjRnhQYVQ3eHJ0X0UxY19IenZMOXpjcUVyZm9JcWdNcEYyR1QxZ0FHYlVF?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern - heise online](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnRaclRmUmxmV0cxWURNbzg2eVJNTmhScVlncVhMa1AzN3ZhMXluQ2Z0eTVuNUJ4SGg2LU5JNTFLVE5lYVQ5UHBHWkE4YXdRT2RJdUY3c2xhUFJmNFlBTXlWMmVBV2ttMzNLdE9GR25CT2oza25xNjRnUDJZWlJ4a3Yyc3Z2QmdnQndSdVFvbksyQjh1SFliVm5yVFRheFo1UlBmLV9TSjVuWUpsU3lEVFpOazBZMHNmTExj?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails - t3n](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1teU5IQUthSFowZjdPUmRZMTVYdVZGYVp5LUNuS3NaUzBmSUZqTW9xbGR2Sk9PTlFrXzM5MUlEQ09DVkhsWGNEZkJqZUlhSmlwMXhoa0V1UzJlUFlVcDNfeVNocU50ZDQ?oc=5) (KI & Google Updates (DE)) `[Gemini, KI, Google]`
-- [Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş - LIGABlatt](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0xJaDVnZ1RFdzZpX1c3OU1lbkd4bnVTZjJsSTc5NEFaaFF5YVVveWpVVnVjLXhkUmFZdk5oNkRGSjJlTEFoSUhYT011OUlRaUJNT0lYTnh6QWlfdmlyb3BfY2NoQVBGUjdqUUtXdjlWdmMwc3F2S2RLREpUS2dmMnlPSVpPZE1nSUtQazYxRFdnVmh4Qkl2Tm0tcW55NEF5WWVHaVQ3a2Q2VXZWeDdTNmVwYktRSlU?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
-- [Google kehrt überraschend mit Gemini ins KI-Rennen zurück - aktien.news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjBWaDczdFktU2hadXl1VUJmc2RPb3pZTXJLdmNMcWZtNDJBRlBoUlFqdVN0a3FtRm9tVWh6V2RQOWdpZm1MNnBfNFliMEJSd3FtenVjUXBxcjRpbDBiaTlyXzBXS1lBNU82VnNhTGZwMnpfdEwxOGRQMjNyZDBlQTZGUkdjVGtt?oc=5) (KI & Google Updates (DE)) `[Gemini, KI, Google]`
-- [Gemini: Google schützt Verschlüsselung mit neuen Sperren - All About SECURITY](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHNFU3VYTmZDNl95R1hfODNrVXhwcWVoaDNIM1RiYVp0YW9SMHRHQnE2aHNsUjhsckdiMVNIWFRiRTAyU0JXVGg4QkQ3VlFTZzVCYmFhcDhlRFhWdnN4SDVpVUJsMk5rRmhlRi1YU1hyaUxkQlFCcmxFTFlhYlRJZkVZb0VGZTA1WDNnOVZmbVEzYmItTGxr?oc=5) (KI & Google Updates (DE)) `[Gemini, Google]`
