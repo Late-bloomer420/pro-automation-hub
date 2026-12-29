@@ -1,20 +1,5 @@
 [
   {
-    "id": "8a1c52644b91173c",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5",
-    "published": "Mon, 28 Dec 2026 14:00:00 GMT",
-    "summary": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle Notebookcheck",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
-    "is_new": false
-  },
-  {
     "id": "d93273c8273c5cab",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -27,8 +12,37 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
+    "collected_at": "2026-12-29T13:23:12+00:00",
     "is_new": false
+  },
+  {
+    "id": "8a1c52644b91173c",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5",
+    "published": "Mon, 28 Dec 2026 14:00:00 GMT",
+    "summary": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle Notebookcheck",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "2766203936ee9689",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Qwen4 vs. Gemini 4 Pro: Drei Modelle, es gibt keine Pro-Stufe - OrcaRouter",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yaEpRaC1ncVd4eFJ4N1N2OW16TjJkMS1ZWlRnZm9FT3ZYOHVKbUt0XzlSZVc0bUIyZ01ZRjIzbEN0UnUzd011REhhSldBQTBUakxyOG1rSXo4cE43NDdIVDRiQTdXOWs?oc=5",
+    "published": "Tue, 29 Dec 2026 11:52:46 GMT",
+    "summary": "Qwen4 vs. Gemini 4 Pro: Drei Modelle, es gibt keine Pro-Stufe OrcaRouter",
+    "matched_keywords": [
+      "Gemini"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
   },
   {
     "id": "416eb6a7af81e609",
@@ -42,22 +56,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
-    "is_new": false
-  },
-  {
-    "id": "fa7f1fcc6d5d0e17",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google verbietet Gemini das Knacken von Verschlüsselung - it-daily.net",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQWQ2QXhDc0tSZXlhQ0MtOEIyQ3g3bzc5b1NYcnFtNEhhVm5IQ09tWjBYLVlKWDVWVVJleXVYNGQ5d05QclNWSWJjRnhQYVQ3eHJ0X0UxY19IenZMOXpjcUVyZm9JcWdNcEYyR1QxZ0FHYlVF?oc=5",
-    "published": "Mon, 28 Dec 2026 12:11:30 GMT",
-    "summary": "Google verbietet Gemini das Knacken von Verschlüsselung it-daily.net",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
+    "collected_at": "2026-12-29T13:23:12+00:00",
     "is_new": false
   },
   {
@@ -72,7 +71,22 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "fa7f1fcc6d5d0e17",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google verbietet Gemini das Knacken von Verschlüsselung - it-daily.net",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tQWQ2QXhDc0tSZXlhQ0MtOEIyQ3g3bzc5b1NYcnFtNEhhVm5IQ09tWjBYLVlKWDVWVVJleXVYNGQ5d05QclNWSWJjRnhQYVQ3eHJ0X0UxY19IenZMOXpjcUVyZm9JcWdNcEYyR1QxZ0FHYlVF?oc=5",
+    "published": "Mon, 28 Dec 2026 12:11:30 GMT",
+    "summary": "Google verbietet Gemini das Knacken von Verschlüsselung it-daily.net",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
     "is_new": false
   },
   {
@@ -88,22 +102,7 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
-    "is_new": false
-  },
-  {
-    "id": "93bd9badc4b066d3",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş - LIGABlatt",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0xJaDVnZ1RFdzZpX1c3OU1lbkd4bnVTZjJsSTc5NEFaaFF5YVVveWpVVnVjLXhkUmFZdk5oNkRGSjJlTEFoSUhYT011OUlRaUJNT0lYTnh6QWlfdmlyb3BfY2NoQVBGUjdqUUtXdjlWdmMwc3F2S2RLREpUS2dmMnlPSVpPZE1nSUtQazYxRFdnVmh4Qkl2Tm0tcW55NEF5WWVHaVQ3a2Q2VXZWeDdTNmVwYktRSlU?oc=5",
-    "published": "Mon, 28 Dec 2026 12:39:14 GMT",
-    "summary": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş LIGABlatt",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
+    "collected_at": "2026-12-29T13:23:12+00:00",
     "is_new": false
   },
   {
@@ -117,6 +116,189 @@
     "matched_keywords": [
       "Gemini",
       "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f57aca46c347182d",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund - ComputerBase",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHZWam9ka2x3aUhHdVhJTmtZSV9UOUphRWJUWGxqQ0xSNy1jTVFOSTlyVU1lU3NLUEJiREtnc0dxVmdJbXVQcWlWa1NpVEZyVFl0YnZXU0hSZGhtNkxxZHA1cnM0Rk5ZQmJHN1RSbnMwT0VvM2hCd21jdUVrOWw0eldrTU5ISjJHYUdWV1BHMDh6TW84UW14ZHYtVEc1U2dNOFdUWlQxbFlsaWhXX2Y0?oc=5",
+    "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "summary": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund ComputerBase",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "4dae203f66979319",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Antigravity mobil: Funktionen und Verfügbarkeit - KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN0trb011U1N6Z2xiWElMMzNCNVZoR3ZDNFIxUXhFdFpOSEM4ZWg5QnpHN29nZVZlVWlMb1hIYmREcHRnbGdoTE1Eblo3NTBQdVlyMkxYZXkwUEpyREpTVEpLTEtmaHN4c3RxbkRWN0tma3ZUamJ0eVVjZUJEVU03a0VLblFkX2lqaExoTnFtSDliTmJMRmxOREZMRXB3S2RhTUZRUF9mbXpKTk1zSEd1bWhvczhGa1ZlcWc?oc=5",
+    "published": "Tue, 29 Dec 2026 06:34:54 GMT",
+    "summary": "Google Antigravity mobil: Funktionen und Verfügbarkeit KarloBag.eu",
+    "matched_keywords": [
+      "Google"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "38fbcc5dd5c6ea3d",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "OpenAI: Mitarbeiter ermutigte eigenwillige KI-Agenten",
+    "link": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T14:00:00+01:00",
+    "summary": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "d829068a89f99602",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+    "link": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T12:27:00+01:00",
+    "summary": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "e8c5ff8009b5d1ca",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
+    "link": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T12:00:00+01:00",
+    "summary": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "f0cbb4b204ef6e8e",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "CES: Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem",
+    "link": "https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T11:43:00+01:00",
+    "summary": "Auro-3D und Nakamichi präsentieren am Rande der CES ein drahtloses Heimkinosystem mit bis zu 27 diskreten Kanälen – ganz ohne Höhenlautsprecher an der Decke.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "ab5e4e8c852648f1",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
+    "link": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T11:40:00+01:00",
+    "summary": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "2044013681e0d7ed",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "KI-Detektor Pangram: Der Schreibstil kann verdächtig machen",
+    "link": "https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T10:58:00+01:00",
+    "summary": "Pangram lernt anhand älterer Texte, wie Menschen schreiben. Eine umfangreiche Untersuchung zeigt, warum das ein Problem sein könnte.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "4a0cbd521287990f",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
+    "link": "https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T08:00:00+01:00",
+    "summary": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "6642b0fd2de6ad52",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
+    "link": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-28T20:42:00+01:00",
+    "summary": "Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "35bdfd467bb6c9f4",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
+    "link": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-28T19:39:00+01:00",
+    "summary": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "1c8e484f458e9186",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
+    "link": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-28T17:49:00+01:00",
+    "summary": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T13:23:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "93bd9badc4b066d3",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş - LIGABlatt",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0xJaDVnZ1RFdzZpX1c3OU1lbkd4bnVTZjJsSTc5NEFaaFF5YVVveWpVVnVjLXhkUmFZdk5oNkRGSjJlTEFoSUhYT011OUlRaUJNT0lYTnh6QWlfdmlyb3BfY2NoQVBGUjdqUUtXdjlWdmMwc3F2S2RLREpUS2dmMnlPSVpPZE1nSUtQazYxRFdnVmh4Qkl2Tm0tcW55NEF5WWVHaVQ3a2Q2VXZWeDdTNmVwYktRSlU?oc=5",
+    "published": "Mon, 28 Dec 2026 12:39:14 GMT",
+    "summary": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş LIGABlatt",
+    "matched_keywords": [
+      "Gemini",
       "Google"
     ],
     "collected_at": "2026-12-29T03:31:53+00:00",
@@ -149,48 +331,6 @@
     "matched_keywords": [
       "Gemini",
       "Google"
-    ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
-    "is_new": false
-  },
-  {
-    "id": "6642b0fd2de6ad52",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
-    "link": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-28T20:42:00+01:00",
-    "summary": "Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
-    "is_new": false
-  },
-  {
-    "id": "35bdfd467bb6c9f4",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
-    "link": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-28T19:39:00+01:00",
-    "summary": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-29T03:31:53+00:00",
-    "is_new": false
-  },
-  {
-    "id": "1c8e484f458e9186",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
-    "link": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-28T17:49:00+01:00",
-    "summary": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.",
-    "matched_keywords": [
-      "KI"
     ],
     "collected_at": "2026-12-29T03:31:53+00:00",
     "is_new": false
@@ -835,20 +975,6 @@
       "Google"
     ],
     "collected_at": "2026-12-26T20:41:05+00:00",
-    "is_new": false
-  },
-  {
-    "id": "f57aca46c347182d",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund - ComputerBase",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHZWam9ka2x3aUhHdVhJTmtZSV9UOUphRWJUWGxqQ0xSNy1jTVFOSTlyVU1lU3NLUEJiREtnc0dxVmdJbXVQcWlWa1NpVEZyVFl0YnZXU0hSZGhtNkxxZHA1cnM0Rk5ZQmJHN1RSbnMwT0VvM2hCd21jdUVrOWw0eldrTU5ISjJHYUdWV1BHMDh6TW84UW14ZHYtVEc1U2dNOFdUWlQxbFlsaWhXX2Y0?oc=5",
-    "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-    "summary": "1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund ComputerBase",
-    "matched_keywords": [
-      "Google"
-    ],
-    "collected_at": "2026-12-26T15:35:50+00:00",
     "is_new": false
   },
   {
