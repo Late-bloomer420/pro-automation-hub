@@ -1,5 +1,83 @@
 [
   {
+    "id": "e565ff43981a8517",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Künstliche Intelligenz: Hacker stiehlt Code zweier KI-Modelle bei Google - DIE ZEIT",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0t1a2ZPZVEybzdUYnRNdjNLVVNaSmFzd0kyaldxTUx5RFg0U3pqd3R5WmtSd2w4U2R3eVoySmxqOFJzWS1CMmt2QThCQmZRMHVNMF9rQnJxaDduVW92VmJyaFhFT2FvRkRVRUJEUkU5b05nSHJwVTZFdHE5azRkMVVHTE9GX2R5T2ZCVGtoUko?oc=5",
+    "published": "Tue, 29 Dec 2026 19:38:35 GMT",
+    "summary": "Künstliche Intelligenz: Hacker stiehlt Code zweier KI-Modelle bei Google DIE ZEIT",
+    "matched_keywords": [
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "62c9411f914fa362",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen - n-tv.de",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDluUWpQVXZ6YTl4Y2NOMGRlS0JMRnliOF9RV1czSXk3YzZ6bHBXemJKSG5LaENhS3BPeGtzTlFhMTBhZ21IZExHQWtJV3NRRnVWUUtqUDNiYzlIUnFwTkwwT2hfU1pTeXE0Z19Wd1BCemFydDZKOFRQaHhIU1JVdmVVNUxRaTI1aWIwZ0piZW1Pb0EyZENKMF93?oc=5",
+    "published": "Tue, 29 Dec 2026 15:48:07 GMT",
+    "summary": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen n-tv.de",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "32e8739fc8af396a",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini gehackt: Angreifer stiehlt Code von zwei KI-Modellen - Around Prague",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG02T2lPclAyYUF1eVZ2b2NBaEtIREQ5ZGJXOFVfdEo2MklsRDhMZVFvTHVSTWNjSW0xLUc4NHhwbzFra19YSWpXbGRuTkFxYzdzdEdNd3lqRlR5cDRkTllXTUdHYjBzZGdNVTRlTGVKTXNwU1FmZVF5dTAtaGQybXZnWmJwakNBZ1NZbmVuSW5odUhzWkxGU3gzZw?oc=5",
+    "published": "Tue, 29 Dec 2026 15:15:10 GMT",
+    "summary": "Google Gemini gehackt: Angreifer stiehlt Code von zwei KI-Modellen Around Prague",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "740ccc10847e513e",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon - Spiegel",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRzNuODliUUZvYUpHZ1I4NGU2elNQdEFZVEZmdFRFaEVDSjRkY19sNm1xdkdDdnVtOW1XaHkwZFhDT2czbEd1bTVrMTM1NmVLTnZMVVZmSmx2d0gtSnpPSjFpVkh6b1NUMkpVdTVPS05GaGRUVnNJLXFCTktkajZ4eDlGOW96ZkdJb3BWWHlJZVlzdGpSNWhrQUNELU55d2FablI1bmllUzktU1lRR0ZBQnJfU2pjNURQV05zbVJabE5kUlN3Yzh2Wk1oME5aWk0?oc=5",
+    "published": "Tue, 29 Dec 2026 18:01:00 GMT",
+    "summary": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon Spiegel",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "bf2a8e04f477a00f",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Hackerangriff auf Google: Code von Gemini-Modellen gestohlen - WirtschaftsWoche",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1VxaGw2VDhpTXRHNE5sM3o4ZWVLOWttVnNOT09MNXYyajlrN01SYUtGM1VGX3hzZTQwbHJjVG40TGV2TXNSSEJKSGdEZTB3aGl0RnpEQTR6WVdRd2h1eG1WZnFRWTZRQlhPU3oxcHhyMGt0eHZJNlVrazg2WHdIeVF1XzVSMFIwZTM5ZjlFbnlVcERPTFltNlpMVHg2THdCS3l2NFlSdjAwOFdlRWc?oc=5",
+    "published": "Tue, 29 Dec 2026 16:42:24 GMT",
+    "summary": "Hackerangriff auf Google: Code von Gemini-Modellen gestohlen WirtschaftsWoche",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
     "id": "d93273c8273c5cab",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -12,8 +90,24 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
+    "collected_at": "2026-12-29T22:37:08+00:00",
     "is_new": false
+  },
+  {
+    "id": "58399cf7414fa0ba",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdXlUeWhlU0tIUTZBVWFfM0FmaGdWbUgyM0h2UVdWd2lONHZObVpkLXNXNlh4enBCSEpPX09WOXdXaVlfN1BMTGhfMVNmdUdNaFBZRmpWOWhsU1U2WDN2Mi1zbnQ3N1NVSE5VbE4ycmwyQ1pycjJMTWRwVW1TTURCN2ZGMmJZWUNRV0piUU1sZEdXVnJ5cXp3TnZoR3Z1QWpGTUI3Z0x5bU1HMDFjeTZaV1FZNkhNV280WjdWbXRTdzB6TThLaVAyaDVhdElxcjhHVVUzenZyd0I0RkNlYTRLWjNUbTViTUdMNnBFVHBoMzZISVBKMUtRSTFxV19CekpT?oc=5",
+    "published": "Tue, 29 Dec 2026 14:15:00 GMT",
+    "summary": "Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf BörsenNEWS.de",
+    "matched_keywords": [
+      "Gemini",
+      "Google",
+      "Cloud"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
   },
   {
     "id": "8a1c52644b91173c",
@@ -27,7 +121,179 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": false
+  },
+  {
+    "id": "5210ebfe040fa263",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Einbruch bei Google: Hacker stehlen Code von Gemini Carbon & Hydrogen - Trending Topics",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczRiLV85eHY5eHNhSzRYdi1oQlFJdWlQd1RvVGEyMW53SVNTNWkxODJSWjJBZThyMEp1S1NTV1oyM24xekRqOWlTb3JNeXZFTk1YT2FiWnRsbzktNGpoekp4OE9UcEVoRUtIdEhpLXItcUVrSWktRHJSSWZDNXFTWGhZNF9Za3c?oc=5",
+    "published": "Tue, 29 Dec 2026 15:10:46 GMT",
+    "summary": "Einbruch bei Google: Hacker stehlen Code von Gemini Carbon & Hydrogen Trending Topics",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "201c80be48185819",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Alphabet-Aktie fällt: Google meldet Code-Diebstahl bei zwei Gemini-KI-Modellen - Invezz",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHhPd0ZUaVV1STZKNXQ4SVd6N1VnUUhqNElGTDdOVHVfaXIwNktDSTNGeUllSkx2eEdYNlNnVDdJb0tiS09jbWxkU2YwMnpQdzZ2UWV1QW10aUUwOFJ4NVRhRzBZNGxHZXl1WTN4T1JaNGpuVzA3MDdsUTYtN0lPRE9sUXVyYTBuanNNeHRrZUFtU180bnRNOXBrMl9NNHdvU0sxcFU3cFFqTnBsM0xIbTB3ZGxSNEU?oc=5",
+    "published": "Tue, 29 Dec 2026 18:03:00 GMT",
+    "summary": "Alphabet-Aktie fällt: Google meldet Code-Diebstahl bei zwei Gemini-KI-Modellen Invezz",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "65b77cd4dbb90494",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Digital Curfew: Bürgerrechtler starten Kampagne gegen den EU Kids Act",
+    "link": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T19:12:00+01:00",
+    "summary": "CCC und Bürgerrechtler warnen vor Altersprüfungen und Zensur im Netz: Die Kampagne „Digital Curfew“ richtet sich gegen den EU Kids Act.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "3a663180e9764dd6",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Apple Intelligence nun in China – mit iOS 27.3 und Co.",
+    "link": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T15:06:00+01:00",
+    "summary": "Nach mehr als zwei Jahren Wartezeit hat Apple seine ersten KI-Dienste im Reich der Mitte gestartet. Die Technik ist vergleichsweise veraltet.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "4fc16ac13458f925",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Hue-Kameras bekommen HomeKit-Support",
+    "link": "https://www.heise.de/news/Hue-Kameras-bekommen-HomeKit-Support-11568934.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T14:16:00+01:00",
+    "summary": "Signify bietet im Rahmen seiner Philips-Hue-Serie auch verschiedene Sicherheitskameras an. Die können nun erstmals ins Apple-Home eingebunden werden.",
+    "matched_keywords": [
+      "KI",
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "8d49dfd12da9901c",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
+    "link": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T14:00:00+01:00",
+    "summary": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": true
+  },
+  {
+    "id": "d829068a89f99602",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+    "link": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T12:27:00+01:00",
+    "summary": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": false
+  },
+  {
+    "id": "e8c5ff8009b5d1ca",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
+    "link": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T12:00:00+01:00",
+    "summary": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f0cbb4b204ef6e8e",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "CES: Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem",
+    "link": "https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T11:43:00+01:00",
+    "summary": "Auro-3D und Nakamichi präsentieren am Rande der CES ein drahtloses Heimkinosystem mit bis zu 27 diskreten Kanälen – ganz ohne Höhenlautsprecher an der Decke.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": false
+  },
+  {
+    "id": "ab5e4e8c852648f1",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
+    "link": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T11:40:00+01:00",
+    "summary": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": false
+  },
+  {
+    "id": "2044013681e0d7ed",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "KI-Detektor Pangram: Der Schreibstil kann verdächtig machen",
+    "link": "https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T10:58:00+01:00",
+    "summary": "Pangram lernt anhand älterer Texte, wie Menschen schreiben. Eine umfangreiche Untersuchung zeigt, warum das ein Problem sein könnte.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
+    "is_new": false
+  },
+  {
+    "id": "4a0cbd521287990f",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
+    "link": "https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-29T08:00:00+01:00",
+    "summary": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2026-12-29T22:37:08+00:00",
     "is_new": false
   },
   {
@@ -42,7 +308,7 @@
       "Gemini"
     ],
     "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "416eb6a7af81e609",
@@ -147,7 +413,7 @@
       "Google"
     ],
     "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "38fbcc5dd5c6ea3d",
@@ -161,91 +427,7 @@
       "KI"
     ],
     "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
-  },
-  {
-    "id": "d829068a89f99602",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
-    "link": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-29T12:27:00+01:00",
-    "summary": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
-  },
-  {
-    "id": "e8c5ff8009b5d1ca",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
-    "link": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-29T12:00:00+01:00",
-    "summary": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
-  },
-  {
-    "id": "f0cbb4b204ef6e8e",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "CES: Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem",
-    "link": "https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-29T11:43:00+01:00",
-    "summary": "Auro-3D und Nakamichi präsentieren am Rande der CES ein drahtloses Heimkinosystem mit bis zu 27 diskreten Kanälen – ganz ohne Höhenlautsprecher an der Decke.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
-  },
-  {
-    "id": "ab5e4e8c852648f1",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren",
-    "link": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-29T11:40:00+01:00",
-    "summary": "Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
-  },
-  {
-    "id": "2044013681e0d7ed",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "KI-Detektor Pangram: Der Schreibstil kann verdächtig machen",
-    "link": "https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-29T10:58:00+01:00",
-    "summary": "Pangram lernt anhand älterer Texte, wie Menschen schreiben. Eine umfangreiche Untersuchung zeigt, warum das ein Problem sein könnte.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
-  },
-  {
-    "id": "4a0cbd521287990f",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
-    "link": "https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-29T08:00:00+01:00",
-    "summary": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-29T13:23:12+00:00",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "6642b0fd2de6ad52",
