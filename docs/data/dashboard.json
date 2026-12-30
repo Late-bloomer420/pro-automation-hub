@@ -3,11 +3,11 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2026-12-30T19:09:46+00:00",
+    "run_at": "2026-12-30T22:42:03+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
-    "news_new_count": 20,
+    "news_new_count": 2,
     "news_total_count": 200,
     "pages_checked": 2,
     "pages_changed": [],
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2026-12-30T19:09:21+00:00",
+      "timestamp": "2026-12-30T22:41:39+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-30T19:09:21+00:00",
+      "timestamp": "2026-12-30T22:41:39+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-30T19:09:21+00:00",
+      "timestamp": "2026-12-30T22:41:39+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -221,6 +221,21 @@
   ],
   "news": [
     {
+      "id": "785c02326a9c7384",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google-KI gehackt: Vorfall löst Sicherheitsbedenken aus - ORF",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00UXY2QUJ0czg5R0xPbjh4cEJQMXRTa1ktWDBRWTV4VlMyYklSOGt1aXBXN1ZDa1FXVVN2WEVrb1NhLXZGM0E?oc=5",
+      "published": "Wed, 30 Dec 2026 20:04:31 GMT",
+      "summary": "Google-KI gehackt: Vorfall löst Sicherheitsbedenken aus ORF",
+      "matched_keywords": [
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": true
+    },
+    {
       "id": "9474ef7c6b530803",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -232,8 +247,23 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "500b36e912ee387c",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist - ComputerBase",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTlKVWFTNnZDckpCdDVFREV0RU5hdXNUekJyY1NNS1pfeW03UEdBTVQ4cld0TnlIUUJmNlRpSEZIRGhzNHZTaXB1RE1tOUQyZjZwQkJYUEdfcXNtaTREMldZbUlTcUNxWTcyYnI4bXc0NldOUTBZQlBmaUtmZ2pOTmlGak1xNFBiM2J2M1RaX1gyUFExS0lpTlJxdHp5LVdJQ29LNW5sa1ZaQQ?oc=5",
+      "published": "Wed, 30 Dec 2026 09:42:00 GMT",
+      "summary": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist ComputerBase",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
     },
     {
       "id": "ce937e1de86d556b",
@@ -247,23 +277,8 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "5b0a2c618e358a20",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Hackerangriff auf Google alarmiert die KI-Branche - Handelsblatt",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVlPX1RleWljejFNczJ1N2pDbS05aXY5RTFESTExSE85aHR1bGRRN25JYmhFZXJ3Y3JRMTZqcDU1emFCbWRQREE1V0x1MGJUMXpFa1ZMLXJ5VGdLN2RmZlRwSV80NjV5Ym9PZ2M5Y1pfZlJpR1ZlM2FqRUozYm1CcjNaYVI2cTZJdEd6TElPT1FQUUlNNnhFOWRxYjliSWlIcG5xQkoxenM0SFpnOU4xZQ?oc=5",
-      "published": "Wed, 30 Dec 2026 12:19:00 GMT",
-      "summary": "Hackerangriff auf Google alarmiert die KI-Branche Handelsblatt",
-      "matched_keywords": [
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
     },
     {
       "id": "3f100f3b755d0d73",
@@ -278,7 +293,37 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ef4690a2f697272e",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet - heise online",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1psRkR3ZS1PeEFJMER6NnU2eDNUejc5OVFYaXMxeWJaa1NMNlN5R1J5V2JKRlhhczlYelBYV2ZQVXQtSFZwR25fd3BKemR1dVNvSnpNV2pnb3c5WnJGTTVQancwZlRCRXFCeEdaZkJJTTRLY3F0MVRfR0E4cGJ3bVM4RmY3M0diWHBXbFU3WmNmVWdwRFE?oc=5",
+      "published": "Wed, 30 Dec 2026 07:19:00 GMT",
+      "summary": "Angriff auf Google: Code zweier KI-Modelle entwendet heise online",
+      "matched_keywords": [
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f23e270ee6a3fe67",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Angriff auf Gemini 4: Google meldet Code-Diebstahl – doch eine zentrale Frage bleibt offen - t3n",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE04VklVbWlweGN2em52bi1XWUtIcHhPWlhNQ2xaRjhEX1VFaGVpck93NVBsVXBWZVpkaDhVV0hQV2l2X0FW?oc=5",
+      "published": "Wed, 30 Dec 2026 20:14:34 GMT",
+      "summary": "Angriff auf Gemini 4: Google meldet Code-Diebstahl – doch eine zentrale Frage bleibt offen t3n",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
       "is_new": true
     },
     {
@@ -293,23 +338,8 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "ef4690a2f697272e",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet - heise online",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1psRkR3ZS1PeEFJMER6NnU2eDNUejc5OVFYaXMxeWJaa1NMNlN5R1J5V2JKRlhhczlYelBYV2ZQVXQtSFZwR25fd3BKemR1dVNvSnpNV2pnb3c5WnJGTTVQancwZlRCRXFCeEdaZkJJTTRLY3F0MVRfR0E4cGJ3bVM4RmY3M0diWHBXbFU3WmNmVWdwRFE?oc=5",
-      "published": "Wed, 30 Dec 2026 07:19:00 GMT",
-      "summary": "Angriff auf Google: Code zweier KI-Modelle entwendet heise online",
-      "matched_keywords": [
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
     },
     {
       "id": "5753a55666cad467",
@@ -323,23 +353,180 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
     },
     {
-      "id": "500b36e912ee387c",
+      "id": "9b96ed47014e1361",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
-      "title": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist - ComputerBase",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTlKVWFTNnZDckpCdDVFREV0RU5hdXNUekJyY1NNS1pfeW03UEdBTVQ4cld0TnlIUUJmNlRpSEZIRGhzNHZTaXB1RE1tOUQyZjZwQkJYUEdfcXNtaTREMldZbUlTcUNxWTcyYnI4bXc0NldOUTBZQlBmaUtmZ2pOTmlGak1xNFBiM2J2M1RaX1gyUFExS0lpTlJxdHp5LVdJQ29LNW5sa1ZaQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 09:42:00 GMT",
-      "summary": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist ComputerBase",
+      "title": "Google bestätigt Diebstahl von Gemini-Code: Zwei KI-Modelle sind betroffen - gHacks",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiR3BCc1U2cHprbnZHYVIteG05QnBFbU1uZVhlbnRTVVRCTUNZT1l0TXl2WVFSVm1wZ2Iwb2ExbVRfV0pMV29GRHMxOGVPMFhoVDB4bTE3VGJOSzUyMWlwMmNBSkczbml0aW1KRVVQZzdISnBV?oc=5",
+      "published": "Wed, 30 Dec 2026 06:00:20 GMT",
+      "summary": "Google bestätigt Diebstahl von Gemini-Code: Zwei KI-Modelle sind betroffen gHacks",
       "matched_keywords": [
         "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "d0fb2f4aa8d9bbe6",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+      "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T20:00:00+01:00",
+      "summary": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "c7b7d28b1720a01c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T19:57:00+01:00",
+      "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "19a45c94d6b372d0",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+      "link": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T18:33:00+01:00",
+      "summary": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "eb5223679394e215",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+      "link": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T17:28:00+01:00",
+      "summary": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "6e7e2c40dd9676a2",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+      "link": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T16:30:00+01:00",
+      "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5a10ab6377b719f6",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T16:18:00+01:00",
+      "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+      "matched_keywords": [
+        "KI",
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "8a9bc310dc3f36b1",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "link": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T15:44:00+01:00",
+      "summary": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
+      "matched_keywords": [
+        "Sicherheit"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "6f023162fa5701fa",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "link": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T15:00:00+01:00",
+      "summary": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "c2cfc119e764520c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+      "link": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T14:34:00+01:00",
+      "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "7b701ce04797a6a7",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "China streicht Kaufprämien für Verbrenner",
+      "link": "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T14:03:00+01:00",
+      "summary": "Auf dem weltgrößten Automarkt schwächelt die Nachfrage. Peking weitet die Förderung von E-Autos aus und streicht sie für ausschließliche Verbrenner.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2026-12-30T22:41:53+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5b0a2c618e358a20",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Hackerangriff auf Google alarmiert die KI-Branche - Handelsblatt",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVlPX1RleWljejFNczJ1N2pDbS05aXY5RTFESTExSE85aHR1bGRRN25JYmhFZXJ3Y3JRMTZqcDU1emFCbWRQREE1V0x1MGJUMXpFa1ZMLXJ5VGdLN2RmZlRwSV80NjV5Ym9PZ2M5Y1pfZlJpR1ZlM2FqRUozYm1CcjNaYVI2cTZJdEd6TElPT1FQUUlNNnhFOWRxYjliSWlIcG5xQkoxenM0SFpnOU4xZQ?oc=5",
+      "published": "Wed, 30 Dec 2026 12:19:00 GMT",
+      "summary": "Hackerangriff auf Google alarmiert die KI-Branche Handelsblatt",
+      "matched_keywords": [
+        "KI",
         "Google"
       ],
       "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "34449590bfd78ea3",
@@ -355,164 +542,7 @@
         "Google"
       ],
       "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "9b96ed47014e1361",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google bestätigt Diebstahl von Gemini-Code: Zwei KI-Modelle sind betroffen - gHacks",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiR3BCc1U2cHprbnZHYVIteG05QnBFbU1uZVhlbnRTVVRCTUNZT1l0TXl2WVFSVm1wZ2Iwb2ExbVRfV0pMV29GRHMxOGVPMFhoVDB4bTE3VGJOSzUyMWlwMmNBSkczbml0aW1KRVVQZzdISnBV?oc=5",
-      "published": "Wed, 30 Dec 2026 06:00:20 GMT",
-      "summary": "Google bestätigt Diebstahl von Gemini-Code: Zwei KI-Modelle sind betroffen gHacks",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "d0fb2f4aa8d9bbe6",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
-      "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T20:00:00+01:00",
-      "summary": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "c7b7d28b1720a01c",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
-      "link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T19:57:00+01:00",
-      "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "19a45c94d6b372d0",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
-      "link": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T18:33:00+01:00",
-      "summary": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "eb5223679394e215",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
-      "link": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T17:28:00+01:00",
-      "summary": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "6e7e2c40dd9676a2",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
-      "link": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T16:30:00+01:00",
-      "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "5a10ab6377b719f6",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
-      "link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T16:18:00+01:00",
-      "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
-      "matched_keywords": [
-        "KI",
-        "Sicherheit"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "8a9bc310dc3f36b1",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
-      "link": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T15:44:00+01:00",
-      "summary": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
-      "matched_keywords": [
-        "Sicherheit"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "6f023162fa5701fa",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
-      "link": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T15:00:00+01:00",
-      "summary": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "c2cfc119e764520c",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
-      "link": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T14:34:00+01:00",
-      "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
-    },
-    {
-      "id": "7b701ce04797a6a7",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "China streicht Kaufprämien für Verbrenner",
-      "link": "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T14:03:00+01:00",
-      "summary": "Auf dem weltgrößten Automarkt schwächelt die Nachfrage. Peking weitet die Förderung von E-Autos aus und streicht sie für ausschließliche Verbrenner.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-30T19:09:35+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "62c9411f914fa362",
@@ -1076,42 +1106,11 @@
       ],
       "collected_at": "2026-12-29T13:23:12+00:00",
       "is_new": false
-    },
-    {
-      "id": "93bd9badc4b066d3",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş - LIGABlatt",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0xJaDVnZ1RFdzZpX1c3OU1lbkd4bnVTZjJsSTc5NEFaaFF5YVVveWpVVnVjLXhkUmFZdk5oNkRGSjJlTEFoSUhYT011OUlRaUJNT0lYTnh6QWlfdmlyb3BfY2NoQVBGUjdqUUtXdjlWdmMwc3F2S2RLREpUS2dmMnlPSVpPZE1nSUtQazYxRFdnVmh4Qkl2Tm0tcW55NEF5WWVHaVQ3a2Q2VXZWeDdTNmVwYktRSlU?oc=5",
-      "published": "Mon, 28 Dec 2026 12:39:14 GMT",
-      "summary": "Google Gemini wird Sponsor von Galatasaray, Fenerbahçe und Beşiktaş LIGABlatt",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-29T03:31:53+00:00",
-      "is_new": false
-    },
-    {
-      "id": "2bf30be6fef186de",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google kehrt überraschend mit Gemini ins KI-Rennen zurück - aktien.news",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjBWaDczdFktU2hadXl1VUJmc2RPb3pZTXJLdmNMcWZtNDJBRlBoUlFqdVN0a3FtRm9tVWh6V2RQOWdpZm1MNnBfNFliMEJSd3FtenVjUXBxcjRpbDBiaTlyXzBXS1lBNU82VnNhTGZwMnpfdEwxOGRQMjNyZDBlQTZGUkdjVGtt?oc=5",
-      "published": "Mon, 28 Dec 2026 19:06:39 GMT",
-      "summary": "Google kehrt überraschend mit Gemini ins KI-Rennen zurück aktien.news",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-29T03:31:53+00:00",
-      "is_new": false
     }
   ],
   "pages": [
     {
-      "timestamp": "2026-12-30T19:09:37+00:00",
+      "timestamp": "2026-12-30T22:41:54+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -1123,7 +1122,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2026-12-30T19:09:37+00:00",
+      "timestamp": "2026-12-30T22:41:54+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
