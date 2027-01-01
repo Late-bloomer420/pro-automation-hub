@@ -11,8 +11,23 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
+  },
+  {
+    "id": "1d9b04b84af09298",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "KI-Hack bei Google könnte ein GAU sein - FAZ",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEdDWXlUQVBHbXRrekI2NXdWa01TQ21kN1FyVld5RTJOMzJzci0tVE8wZy1MdS1TWThrOUl0ZkE1NFNuamRzUWg3U3UzdHdoSDY4eGYtd25nTmR5eWMxTTd1T3dIOGJROVhWRTNPOU9RRzFqb3hTRmROZVdaQ1h1aG5UNWZzTTJ3S2lTYW9abXZTc1FObWVnN3pDdTBBTHNRUTZya3diNnpHdFN1WlFzeFJ0djR5TlV6UTlfRExMcVk?oc=5",
+    "published": "Fri, 01 Jan 2027 17:45:51 GMT",
+    "summary": "KI-Hack bei Google könnte ein GAU sein FAZ",
+    "matched_keywords": [
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2027-01-01T22:37:10+00:00",
+    "is_new": true
   },
   {
     "id": "ce937e1de86d556b",
@@ -26,22 +41,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
-    "is_new": false
-  },
-  {
-    "id": "9474ef7c6b530803",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code - WELT",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0d6YkdoR0R1c0FkQXV6Y2dKWDR6YWxRRDlhUHA4RXlKb3BudTFKOVE1ZXU0Z0N4YnNvZUNKS3NobnZOd2J6eU8zMWE0eEJmMmJYNXRJcEFrbEVoU255bVA4TnVMQkpMSTlKZ0NjX0RlYXFDMUt4RG5lX2E5LTZMNTRad1ZmN3gtbkRtWjNlWjV4YlJxalU5Q1hmd0tlNGpxQzgyNVdyNEtua3RiTXloVUVkY29IVG41MDVTMjNmVHRMZ3VJMkp0bXpVdzBjeExhWGpuV0NYSQ?oc=5",
-    "published": "Wed, 30 Dec 2026 08:27:14 GMT",
-    "summary": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code WELT",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -56,7 +56,22 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
+    "is_new": false
+  },
+  {
+    "id": "9474ef7c6b530803",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code - WELT",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0d6YkdoR0R1c0FkQXV6Y2dKWDR6YWxRRDlhUHA4RXlKb3BudTFKOVE1ZXU0Z0N4YnNvZUNKS3NobnZOd2J6eU8zMWE0eEJmMmJYNXRJcEFrbEVoU255bVA4TnVMQkpMSTlKZ0NjX0RlYXFDMUt4RG5lX2E5LTZMNTRad1ZmN3gtbkRtWjNlWjV4YlJxalU5Q1hmd0tlNGpxQzgyNVdyNEtua3RiTXloVUVkY29IVG41MDVTMjNmVHRMZ3VJMkp0bXpVdzBjeExhWGpuV0NYSQ?oc=5",
+    "published": "Wed, 30 Dec 2026 08:27:14 GMT",
+    "summary": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code WELT",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -71,7 +86,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -86,7 +101,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -101,7 +116,7 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -117,23 +132,7 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
-    "is_new": false
-  },
-  {
-    "id": "3f100f3b755d0d73",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen - CHIP",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
-    "published": "Wed, 30 Dec 2026 10:45:00 GMT",
-    "summary": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen CHIP",
-    "matched_keywords": [
-      "Gemini",
-      "KI",
-      "Google"
-    ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -149,7 +148,7 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -163,8 +162,8 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
-    "is_new": true
+    "collected_at": "2027-01-01T22:37:10+00:00",
+    "is_new": false
   },
   {
     "id": "39a42674632118a0",
@@ -177,7 +176,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -191,7 +190,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -206,7 +205,7 @@
       "KI",
       "Sicherheit"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -220,7 +219,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -234,7 +233,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -248,7 +247,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -262,7 +261,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -276,7 +275,7 @@
     "matched_keywords": [
       "KI"
     ],
-    "collected_at": "2027-01-01T13:28:14+00:00",
+    "collected_at": "2027-01-01T22:37:10+00:00",
     "is_new": false
   },
   {
@@ -290,6 +289,22 @@
     "matched_keywords": [
       "KI",
       "Sicherheit"
+    ],
+    "collected_at": "2027-01-01T22:37:10+00:00",
+    "is_new": false
+  },
+  {
+    "id": "3f100f3b755d0d73",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen - CHIP",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
+    "published": "Wed, 30 Dec 2026 10:45:00 GMT",
+    "summary": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen CHIP",
+    "matched_keywords": [
+      "Gemini",
+      "KI",
+      "Google"
     ],
     "collected_at": "2027-01-01T13:28:14+00:00",
     "is_new": false
@@ -2908,21 +2923,6 @@
       "KI"
     ],
     "collected_at": "2026-12-22T07:24:41+00:00",
-    "is_new": false
-  },
-  {
-    "id": "d9c1be92c7b6d67f",
-    "source_id": "ki-google-news",
-    "source_name": "KI & Google Updates (DE)",
-    "title": "Gemini Helium: Google arbeitet sich durchs Periodensystem - Trending Topics",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYlJNZlhwLXlYZUxaUXo5clRabjhWMHJ1UE15ZkR2STFWOUxZcGNIRng4OGhJNS1FRzVkRGZrRHRqZzR2WnlzNWtDejdiTlk5dE43NE1OVGQwQWRtVzZONmFzRkFlQkR2b3ZoWUpvT2JkelRN?oc=5",
-    "published": "Fri, 18 Dec 2026 16:51:00 GMT",
-    "summary": "Gemini Helium: Google arbeitet sich durchs Periodensystem Trending Topics",
-    "matched_keywords": [
-      "Gemini",
-      "Google"
-    ],
-    "collected_at": "2026-12-21T21:32:41+00:00",
     "is_new": false
   }
 ]

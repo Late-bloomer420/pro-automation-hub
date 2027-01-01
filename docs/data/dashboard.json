@@ -3,7 +3,7 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2027-01-01T13:28:25+00:00",
+    "run_at": "2027-01-01T22:37:21+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2027-01-01T13:28:00+00:00",
+      "timestamp": "2027-01-01T22:36:57+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2027-01-01T13:28:00+00:00",
+      "timestamp": "2027-01-01T22:36:57+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2027-01-01T13:28:00+00:00",
+      "timestamp": "2027-01-01T22:36:57+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -232,8 +232,23 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
+    },
+    {
+      "id": "1d9b04b84af09298",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "KI-Hack bei Google könnte ein GAU sein - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEdDWXlUQVBHbXRrekI2NXdWa01TQ21kN1FyVld5RTJOMzJzci0tVE8wZy1MdS1TWThrOUl0ZkE1NFNuamRzUWg3U3UzdHdoSDY4eGYtd25nTmR5eWMxTTd1T3dIOGJROVhWRTNPOU9RRzFqb3hTRmROZVdaQ1h1aG5UNWZzTTJ3S2lTYW9abXZTc1FObWVnN3pDdTBBTHNRUTZya3diNnpHdFN1WlFzeFJ0djR5TlV6UTlfRExMcVk?oc=5",
+      "published": "Fri, 01 Jan 2027 17:45:51 GMT",
+      "summary": "KI-Hack bei Google könnte ein GAU sein FAZ",
+      "matched_keywords": [
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T22:37:10+00:00",
+      "is_new": true
     },
     {
       "id": "ce937e1de86d556b",
@@ -247,22 +262,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
-      "is_new": false
-    },
-    {
-      "id": "9474ef7c6b530803",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code - WELT",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0d6YkdoR0R1c0FkQXV6Y2dKWDR6YWxRRDlhUHA4RXlKb3BudTFKOVE1ZXU0Z0N4YnNvZUNKS3NobnZOd2J6eU8zMWE0eEJmMmJYNXRJcEFrbEVoU255bVA4TnVMQkpMSTlKZ0NjX0RlYXFDMUt4RG5lX2E5LTZMNTRad1ZmN3gtbkRtWjNlWjV4YlJxalU5Q1hmd0tlNGpxQzgyNVdyNEtua3RiTXloVUVkY29IVG41MDVTMjNmVHRMZ3VJMkp0bXpVdzBjeExhWGpuV0NYSQ?oc=5",
-      "published": "Wed, 30 Dec 2026 08:27:14 GMT",
-      "summary": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code WELT",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -277,7 +277,22 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
+      "is_new": false
+    },
+    {
+      "id": "9474ef7c6b530803",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0d6YkdoR0R1c0FkQXV6Y2dKWDR6YWxRRDlhUHA4RXlKb3BudTFKOVE1ZXU0Z0N4YnNvZUNKS3NobnZOd2J6eU8zMWE0eEJmMmJYNXRJcEFrbEVoU255bVA4TnVMQkpMSTlKZ0NjX0RlYXFDMUt4RG5lX2E5LTZMNTRad1ZmN3gtbkRtWjNlWjV4YlJxalU5Q1hmd0tlNGpxQzgyNVdyNEtua3RiTXloVUVkY29IVG41MDVTMjNmVHRMZ3VJMkp0bXpVdzBjeExhWGpuV0NYSQ?oc=5",
+      "published": "Wed, 30 Dec 2026 08:27:14 GMT",
+      "summary": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code WELT",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -292,7 +307,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -307,7 +322,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -322,7 +337,7 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -338,23 +353,7 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
-      "is_new": false
-    },
-    {
-      "id": "3f100f3b755d0d73",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen - CHIP",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
-      "published": "Wed, 30 Dec 2026 10:45:00 GMT",
-      "summary": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen CHIP",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -370,7 +369,7 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -384,8 +383,8 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
-      "is_new": true
+      "collected_at": "2027-01-01T22:37:10+00:00",
+      "is_new": false
     },
     {
       "id": "39a42674632118a0",
@@ -398,7 +397,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -412,7 +411,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -427,7 +426,7 @@
         "KI",
         "Sicherheit"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -441,7 +440,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -455,7 +454,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -469,7 +468,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -483,7 +482,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -497,7 +496,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T13:28:14+00:00",
+      "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
     },
     {
@@ -511,6 +510,22 @@
       "matched_keywords": [
         "KI",
         "Sicherheit"
+      ],
+      "collected_at": "2027-01-01T22:37:10+00:00",
+      "is_new": false
+    },
+    {
+      "id": "3f100f3b755d0d73",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
+      "published": "Wed, 30 Dec 2026 10:45:00 GMT",
+      "summary": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen CHIP",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
       ],
       "collected_at": "2027-01-01T13:28:14+00:00",
       "is_new": false
@@ -1095,25 +1110,11 @@
       ],
       "collected_at": "2026-12-29T22:37:08+00:00",
       "is_new": false
-    },
-    {
-      "id": "2766203936ee9689",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Qwen4 vs. Gemini 4 Pro: Drei Modelle, es gibt keine Pro-Stufe - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yaEpRaC1ncVd4eFJ4N1N2OW16TjJkMS1ZWlRnZm9FT3ZYOHVKbUt0XzlSZVc0bUIyZ01ZRjIzbEN0UnUzd011REhhSldBQTBUakxyOG1rSXo4cE43NDdIVDRiQTdXOWs?oc=5",
-      "published": "Tue, 29 Dec 2026 11:52:46 GMT",
-      "summary": "Qwen4 vs. Gemini 4 Pro: Drei Modelle, es gibt keine Pro-Stufe OrcaRouter",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "collected_at": "2026-12-29T13:23:12+00:00",
-      "is_new": false
     }
   ],
   "pages": [
     {
-      "timestamp": "2027-01-01T13:28:16+00:00",
+      "timestamp": "2027-01-01T22:37:12+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -1125,7 +1126,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2027-01-01T13:28:16+00:00",
+      "timestamp": "2027-01-01T22:37:12+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
