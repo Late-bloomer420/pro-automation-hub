@@ -3,11 +3,11 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2027-01-01T01:50:17+00:00",
+    "run_at": "2027-01-01T13:28:25+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
-    "news_new_count": 0,
+    "news_new_count": 1,
     "news_total_count": 200,
     "pages_checked": 2,
     "pages_changed": [],
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2027-01-01T01:49:53+00:00",
+      "timestamp": "2027-01-01T13:28:00+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2027-01-01T01:49:53+00:00",
+      "timestamp": "2027-01-01T13:28:00+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2027-01-01T01:49:53+00:00",
+      "timestamp": "2027-01-01T13:28:00+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -232,22 +232,7 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "601530d9ddc8fadb",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Hacker-Angriff auf Google – Gemini-4-Code gestohlen – FBI ermittelt - Heute",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DUUpVV3Q4NHRsZnFKMFc0d1d4TXhkY2JRZ2I1cFkxd2h2QXhhQVIxa2cyMkJ2a0hUWnJPcU8wQUkwZjRsQWFWN2Q5ZnAyVXYwWENveVhpNklxZmxHbExQQnVSN2VkdjF1SVlJdlJVc2VjMkRzOG9ZemxR?oc=5",
-      "published": "Thu, 31 Dec 2026 12:07:00 GMT",
-      "summary": "Hacker-Angriff auf Google – Gemini-4-Code gestohlen – FBI ermittelt Heute",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
+      "collected_at": "2027-01-01T13:28:14+00:00",
       "is_new": false
     },
     {
@@ -262,7 +247,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
+      "collected_at": "2027-01-01T13:28:14+00:00",
       "is_new": false
     },
     {
@@ -277,7 +262,22 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "601530d9ddc8fadb",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Hacker-Angriff auf Google – Gemini-4-Code gestohlen – FBI ermittelt - Heute",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DUUpVV3Q4NHRsZnFKMFc0d1d4TXhkY2JRZ2I1cFkxd2h2QXhhQVIxa2cyMkJ2a0hUWnJPcU8wQUkwZjRsQWFWN2Q5ZnAyVXYwWENveVhpNklxZmxHbExQQnVSN2VkdjF1SVlJdlJVc2VjMkRzOG9ZemxR?oc=5",
+      "published": "Thu, 31 Dec 2026 12:07:00 GMT",
+      "summary": "Hacker-Angriff auf Google – Gemini-4-Code gestohlen – FBI ermittelt Heute",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
       "is_new": false
     },
     {
@@ -292,22 +292,22 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
+      "collected_at": "2027-01-01T13:28:14+00:00",
       "is_new": false
     },
     {
-      "id": "a8e7122a53df7541",
+      "id": "8a1c52644b91173c",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
-      "title": "Google Gemini: Offline-Chat im Code entdeckt, was heute schon geht - Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3cyRFl6MmkxMDZKbEpDckZZNHBrcDdLOXdwUVcza05Oc3lZREtzOGhSNXVwMThJZFpLZW5aTWpQY1p5UVMtZUg4bzVCMFhCY2xUOW1QUHRoeUlOUzY0WVJYdWxsR0tjSUVCeU5GZVp3TDFxb1ZERzIydWNJZS1qbGt1dS0xa3ZXMTdKLW9mVFlSVkNab3lkWUkzVFNmMEk4bHhRbGxqRVU4Z21FdVE?oc=5",
-      "published": "Thu, 31 Dec 2026 14:00:00 GMT",
-      "summary": "Google Gemini: Offline-Chat im Code entdeckt, was heute schon geht Notebookcheck",
+      "title": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5",
+      "published": "Mon, 28 Dec 2026 14:00:00 GMT",
+      "summary": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle Notebookcheck",
       "matched_keywords": [
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
+      "collected_at": "2027-01-01T13:28:14+00:00",
       "is_new": false
     },
     {
@@ -320,6 +320,211 @@
       "summary": "Angriff auf Google: Code zweier KI-Modelle entwendet heise online",
       "matched_keywords": [
         "KI",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "62c9411f914fa362",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen - n-tv.de",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDluUWpQVXZ6YTl4Y2NOMGRlS0JMRnliOF9RV1czSXk3YzZ6bHBXemJKSG5LaENhS3BPeGtzTlFhMTBhZ21IZExHQWtJV3NRRnVWUUtqUDNiYzlIUnFwTkwwT2hfU1pTeXE0Z19Wd1BCemFydDZKOFRQaHhIU1JVdmVVNUxRaTI1aWIwZ0piZW1Pb0EyZENKMF93?oc=5",
+      "published": "Tue, 29 Dec 2026 15:48:07 GMT",
+      "summary": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen n-tv.de",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "3f100f3b755d0d73",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
+      "published": "Wed, 30 Dec 2026 10:45:00 GMT",
+      "summary": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen CHIP",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "509475415304ce1a",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche - NZZ",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFRWOGlBdDZ0WDYwaVliU2dBMnhWcmpsU18wUEFWY0d3cFBwZm8yWlE2RWtzdUlGODEtWm9QVlNqN2Uzd0plZy10X2NhbGl2Y1ZrY1JFeF8zVzNvWTByWi1kUTJ4alhYdGJGbThEN0djbHZlWEgtNUhwOHhQN0ZzV3dVTnBCaHc0LThleUlvVnIwX1FmYS1zRjV6WndFN1Y4d3NXbjBpeUZJdlRQempyMG9LcDl5TVZPbzR3TlpXdmpwdjJXYlRUZ3Y3Si1qcnJVOWVQbA?oc=5",
+      "published": "Wed, 30 Dec 2026 15:46:49 GMT",
+      "summary": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche NZZ",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "f0111eeb10cb70c2",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+      "link": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2027-01-01T08:08:00+01:00",
+      "summary": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": true
+    },
+    {
+      "id": "39a42674632118a0",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
+      "link": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-31T13:27:00+01:00",
+      "summary": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "43b75d1f7c92484c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+      "link": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-31T12:50:00+01:00",
+      "summary": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "7659c71fe275b4ad",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+      "link": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-31T11:07:00+01:00",
+      "summary": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
+      "matched_keywords": [
+        "KI",
+        "Sicherheit"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "d0fb2f4aa8d9bbe6",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+      "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T20:00:00+01:00",
+      "summary": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "c7b7d28b1720a01c",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+      "link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T19:57:00+01:00",
+      "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "19a45c94d6b372d0",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+      "link": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T18:33:00+01:00",
+      "summary": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "eb5223679394e215",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+      "link": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T17:28:00+01:00",
+      "summary": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "6e7e2c40dd9676a2",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+      "link": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T16:30:00+01:00",
+      "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
+      "matched_keywords": [
+        "KI"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5a10ab6377b719f6",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published": "2026-12-30T16:18:00+01:00",
+      "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+      "matched_keywords": [
+        "KI",
+        "Sicherheit"
+      ],
+      "collected_at": "2027-01-01T13:28:14+00:00",
+      "is_new": false
+    },
+    {
+      "id": "a8e7122a53df7541",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Gemini: Offline-Chat im Code entdeckt, was heute schon geht - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3cyRFl6MmkxMDZKbEpDckZZNHBrcDdLOXdwUVcza05Oc3lZREtzOGhSNXVwMThJZFpLZW5aTWpQY1p5UVMtZUg4bzVCMFhCY2xUOW1QUHRoeUlOUzY0WVJYdWxsR0tjSUVCeU5GZVp3TDFxb1ZERzIydWNJZS1qbGt1dS0xa3ZXMTdKLW9mVFlSVkNab3lkWUkzVFNmMEk4bHhRbGxqRVU4Z21FdVE?oc=5",
+      "published": "Thu, 31 Dec 2026 14:00:00 GMT",
+      "summary": "Google Gemini: Offline-Chat im Code entdeckt, was heute schon geht Notebookcheck",
+      "matched_keywords": [
+        "Gemini",
         "Google"
       ],
       "collected_at": "2027-01-01T01:50:07+00:00",
@@ -341,22 +546,6 @@
       "is_new": false
     },
     {
-      "id": "62c9411f914fa362",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen - n-tv.de",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDluUWpQVXZ6YTl4Y2NOMGRlS0JMRnliOF9RV1czSXk3YzZ6bHBXemJKSG5LaENhS3BPeGtzTlFhMTBhZ21IZExHQWtJV3NRRnVWUUtqUDNiYzlIUnFwTkwwT2hfU1pTeXE0Z19Wd1BCemFydDZKOFRQaHhIU1JVdmVVNUxRaTI1aWIwZ0piZW1Pb0EyZENKMF93?oc=5",
-      "published": "Tue, 29 Dec 2026 15:48:07 GMT",
-      "summary": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen n-tv.de",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
       "id": "6156977547aad12a",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -367,134 +556,6 @@
       "matched_keywords": [
         "Gemini",
         "Google"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "39a42674632118a0",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
-      "link": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-31T13:27:00+01:00",
-      "summary": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "43b75d1f7c92484c",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
-      "link": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-31T12:50:00+01:00",
-      "summary": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "7659c71fe275b4ad",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
-      "link": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-31T11:07:00+01:00",
-      "summary": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
-      "matched_keywords": [
-        "KI",
-        "Sicherheit"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "d0fb2f4aa8d9bbe6",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
-      "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T20:00:00+01:00",
-      "summary": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "c7b7d28b1720a01c",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
-      "link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T19:57:00+01:00",
-      "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "19a45c94d6b372d0",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
-      "link": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T18:33:00+01:00",
-      "summary": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "eb5223679394e215",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
-      "link": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T17:28:00+01:00",
-      "summary": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "6e7e2c40dd9676a2",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
-      "link": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T16:30:00+01:00",
-      "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2027-01-01T01:50:07+00:00",
-      "is_new": false
-    },
-    {
-      "id": "5a10ab6377b719f6",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
-      "link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-30T16:18:00+01:00",
-      "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
-      "matched_keywords": [
-        "KI",
-        "Sicherheit"
       ],
       "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
@@ -545,22 +606,6 @@
       "is_new": false
     },
     {
-      "id": "3f100f3b755d0d73",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen - CHIP",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
-      "published": "Wed, 30 Dec 2026 10:45:00 GMT",
-      "summary": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen CHIP",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-31T07:46:30+00:00",
-      "is_new": false
-    },
-    {
       "id": "7f3003e8883fce15",
       "source_id": "ki-google-news",
       "source_name": "KI & Google Updates (DE)",
@@ -598,22 +643,6 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWJIVUdNN2NxMnR4b1pzX3dQazN1VVA3YUtlT1l1LTNzMUlmbDBKUFJXbmE0Rk9zNHdCS0VOX3hBNGlsZTdRdUQ0ZGN6b1lRU3l1N2dtemg0LXdHY3hmdUFlSXlYbnhnQjlRaF9DWkZsbldOU294QjZMYjBTWnpVRkV3bl9kTTdhNFBXSk1TYVE3ZmxJRTU2YkRtR3RCbldB?oc=5",
       "published": "Fri, 25 Dec 2026 19:49:06 GMT",
       "summary": "Google Gemini: 70 KI-⁠Tipps zeigen neue Anwendungen für Alltag und Arbeit BornCity",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-31T07:46:30+00:00",
-      "is_new": false
-    },
-    {
-      "id": "509475415304ce1a",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche - NZZ",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFRWOGlBdDZ0WDYwaVliU2dBMnhWcmpsU18wUEFWY0d3cFBwZm8yWlE2RWtzdUlGODEtWm9QVlNqN2Uzd0plZy10X2NhbGl2Y1ZrY1JFeF8zVzNvWTByWi1kUTJ4alhYdGJGbThEN0djbHZlWEgtNUhwOHhQN0ZzV3dVTnBCaHc0LThleUlvVnIwX1FmYS1zRjV6WndFN1Y4d3NXbjBpeUZJdlRQempyMG9LcDl5TVZPbzR3TlpXdmpwdjJXYlRUZ3Y3Si1qcnJVOWVQbA?oc=5",
-      "published": "Wed, 30 Dec 2026 15:46:49 GMT",
-      "summary": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche NZZ",
       "matched_keywords": [
         "Gemini",
         "KI",
@@ -783,21 +812,6 @@
       "matched_keywords": [
         "Gemini",
         "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-30T07:43:52+00:00",
-      "is_new": false
-    },
-    {
-      "id": "8a1c52644b91173c",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle - Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmtTd0R2T2FPRi12Z3hWb2YwcVZsaVU5S0E1VmdvbExBZWdla20yWElOYXZkUW5nUHNRbW1IM1EwUkI0ajJ0QXBrX3gwZVdMdXE4Z1pIWS1keXdzcWZNUDMxcF84QmpSQnBLeUdqV3ZYdWZtaHRtWG1LS19ObDJVbzhwWEF3MXBxN2ZFLWQ0WEZTVlhjN0lfOHZuckpaNzRwMzh3UFY4QQ?oc=5",
-      "published": "Mon, 28 Dec 2026 14:00:00 GMT",
-      "summary": "Google Gemini: Ab 5. Januar gelten strengere Regeln für alle Notebookcheck",
-      "matched_keywords": [
-        "Gemini",
         "Google"
       ],
       "collected_at": "2026-12-30T07:43:52+00:00",
@@ -1095,26 +1109,11 @@
       ],
       "collected_at": "2026-12-29T13:23:12+00:00",
       "is_new": false
-    },
-    {
-      "id": "416eb6a7af81e609",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker - 3Druck.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMC1UUEttcE15ZU9FRnhieGJPd0Zkak91Q0VBbTlPR0hJVWFUaUJWTVdyRlp0NmxEWXZNOXpLN0Y0SXNqMW44NEhlbmdUbUVnY0lOSG4tLWc0YU5zV2ZhY0dWN2kydmxxNHF4UnRWQkgxYjVGUkNfRlFrS2xPVThtQlNuc0NGZ1NlMzRXUGhCVnVXeER5aHBjOWQzRHBWeHVuQ0pENk5BVktDTWc1ajVOM3h0SkJvZTQ1eUxWVGF2aTFiQQ?oc=5",
-      "published": "Mon, 28 Dec 2026 16:07:19 GMT",
-      "summary": "Google baut Chrome-Dino mit Gemini Helium als laufenden Roboter aus dem 3D-Drucker 3Druck.com",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-29T13:23:12+00:00",
-      "is_new": false
     }
   ],
   "pages": [
     {
-      "timestamp": "2027-01-01T01:50:08+00:00",
+      "timestamp": "2027-01-01T13:28:16+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -1126,7 +1125,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2027-01-01T01:50:08+00:00",
+      "timestamp": "2027-01-01T13:28:16+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
