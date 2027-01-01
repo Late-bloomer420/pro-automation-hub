@@ -3,11 +3,11 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2026-12-31T17:02:30+00:00",
+    "run_at": "2027-01-01T01:50:17+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
-    "news_new_count": 8,
+    "news_new_count": 0,
     "news_total_count": 200,
     "pages_checked": 2,
     "pages_changed": [],
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2026-12-31T17:02:03+00:00",
+      "timestamp": "2027-01-01T01:49:53+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-31T17:02:03+00:00",
+      "timestamp": "2027-01-01T01:49:53+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-31T17:02:03+00:00",
+      "timestamp": "2027-01-01T01:49:53+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -232,7 +232,7 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -247,8 +247,8 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
     },
     {
       "id": "ce937e1de86d556b",
@@ -262,7 +262,37 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
+    },
+    {
+      "id": "9474ef7c6b530803",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0d6YkdoR0R1c0FkQXV6Y2dKWDR6YWxRRDlhUHA4RXlKb3BudTFKOVE1ZXU0Z0N4YnNvZUNKS3NobnZOd2J6eU8zMWE0eEJmMmJYNXRJcEFrbEVoU255bVA4TnVMQkpMSTlKZ0NjX0RlYXFDMUt4RG5lX2E5LTZMNTRad1ZmN3gtbkRtWjNlWjV4YlJxalU5Q1hmd0tlNGpxQzgyNVdyNEtua3RiTXloVUVkY29IVG41MDVTMjNmVHRMZ3VJMkp0bXpVdzBjeExhWGpuV0NYSQ?oc=5",
+      "published": "Wed, 30 Dec 2026 08:27:14 GMT",
+      "summary": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code WELT",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
+    },
+    {
+      "id": "500b36e912ee387c",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist - ComputerBase",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTlKVWFTNnZDckpCdDVFREV0RU5hdXNUekJyY1NNS1pfeW03UEdBTVQ4cld0TnlIUUJmNlRpSEZIRGhzNHZTaXB1RE1tOUQyZjZwQkJYUEdfcXNtaTREMldZbUlTcUNxWTcyYnI4bXc0NldOUTBZQlBmaUtmZ2pOTmlGak1xNFBiM2J2M1RaX1gyUFExS0lpTlJxdHp5LVdJQ29LNW5sa1ZaQQ?oc=5",
+      "published": "Wed, 30 Dec 2026 09:42:00 GMT",
+      "summary": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist ComputerBase",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -277,8 +307,23 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ef4690a2f697272e",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet - heise online",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1psRkR3ZS1PeEFJMER6NnU2eDNUejc5OVFYaXMxeWJaa1NMNlN5R1J5V2JKRlhhczlYelBYV2ZQVXQtSFZwR25fd3BKemR1dVNvSnpNV2pnb3c5WnJGTTVQancwZlRCRXFCeEdaZkJJTTRLY3F0MVRfR0E4cGJ3bVM4RmY3M0diWHBXbFU3WmNmVWdwRFE?oc=5",
+      "published": "Wed, 30 Dec 2026 07:19:00 GMT",
+      "summary": "Angriff auf Google: Code zweier KI-Modelle entwendet heise online",
+      "matched_keywords": [
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
     },
     {
       "id": "62f43f97144d2d89",
@@ -292,68 +337,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
-    },
-    {
-      "id": "6156977547aad12a",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Okta Aktie steigt 4,8 % auf 254,05 $ nach Google Gemini Breach - FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41ZkdWUXZiSDduVGJkbGZMUU9iR1BRSVM3U2Y5T2JHaXlGQXRNZndoODZORzZEdkZ6V0tHREpYcmViaV9Da2JzMGRFR2U2Q3hYOWxqNnQ5NUVxVFVHVE5jYkduQWJDeWJzeUZrRUdoLVNLQk0?oc=5",
-      "published": "Thu, 31 Dec 2026 16:21:02 GMT",
-      "summary": "Okta Aktie steigt 4,8 % auf 254,05 $ nach Google Gemini Breach FinanceFeeds",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
-    },
-    {
-      "id": "9474ef7c6b530803",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code - WELT",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0d6YkdoR0R1c0FkQXV6Y2dKWDR6YWxRRDlhUHA4RXlKb3BudTFKOVE1ZXU0Z0N4YnNvZUNKS3NobnZOd2J6eU8zMWE0eEJmMmJYNXRJcEFrbEVoU255bVA4TnVMQkpMSTlKZ0NjX0RlYXFDMUt4RG5lX2E5LTZMNTRad1ZmN3gtbkRtWjNlWjV4YlJxalU5Q1hmd0tlNGpxQzgyNVdyNEtua3RiTXloVUVkY29IVG41MDVTMjNmVHRMZ3VJMkp0bXpVdzBjeExhWGpuV0NYSQ?oc=5",
-      "published": "Wed, 30 Dec 2026 08:27:14 GMT",
-      "summary": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code WELT",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": false
-    },
-    {
-      "id": "bcdf06f45fcedfc7",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google Gemini: KI-Assistent könnte bald ohne Internetverbindung funktionieren - TopTechNews",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSXVoME84ZU1WdDdqcWJLZjRVLUJSRjA1am1YUk13SGZRYkVKOVpkelRjbkZ5U3QtUktKVkxRbmJlVXB4dW1mSXhsT1NrOVZNMllCWW9xUDRiM1piMjB5Wi1sOVV6Zk9Pdk1qMmktVTRaaTRuTmYyd3NuQ0xYRFk2V3JkWUtGUTRCMFhlcW5LVTVETzZ0T3c?oc=5",
-      "published": "Thu, 31 Dec 2026 06:28:06 GMT",
-      "summary": "Google Gemini: KI-Assistent könnte bald ohne Internetverbindung funktionieren TopTechNews",
-      "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
-    },
-    {
-      "id": "500b36e912ee387c",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist - ComputerBase",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTlKVWFTNnZDckpCdDVFREV0RU5hdXNUekJyY1NNS1pfeW03UEdBTVQ4cld0TnlIUUJmNlRpSEZIRGhzNHZTaXB1RE1tOUQyZjZwQkJYUEdfcXNtaTREMldZbUlTcUNxWTcyYnI4bXc0NldOUTBZQlBmaUtmZ2pOTmlGak1xNFBiM2J2M1RaX1gyUFExS0lpTlJxdHp5LVdJQ29LNW5sa1ZaQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 09:42:00 GMT",
-      "summary": "Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist ComputerBase",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -369,7 +353,22 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
+    },
+    {
+      "id": "6156977547aad12a",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Okta Aktie steigt 4,8 % auf 254,05 $ nach Google Gemini Breach - FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41ZkdWUXZiSDduVGJkbGZMUU9iR1BRSVM3U2Y5T2JHaXlGQXRNZndoODZORzZEdkZ6V0tHREpYcmViaV9Da2JzMGRFR2U2Q3hYOWxqNnQ5NUVxVFVHVE5jYkduQWJDeWJzeUZrRUdoLVNLQk0?oc=5",
+      "published": "Thu, 31 Dec 2026 16:21:02 GMT",
+      "summary": "Okta Aktie steigt 4,8 % auf 254,05 $ nach Google Gemini Breach FinanceFeeds",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -383,8 +382,8 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
     },
     {
       "id": "43b75d1f7c92484c",
@@ -397,8 +396,8 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
     },
     {
       "id": "7659c71fe275b4ad",
@@ -412,8 +411,8 @@
         "KI",
         "Sicherheit"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": true
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
     },
     {
       "id": "d0fb2f4aa8d9bbe6",
@@ -426,7 +425,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -440,7 +439,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -454,7 +453,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -468,7 +467,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -482,7 +481,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -497,7 +496,7 @@
         "KI",
         "Sicherheit"
       ],
-      "collected_at": "2026-12-31T17:02:17+00:00",
+      "collected_at": "2027-01-01T01:50:07+00:00",
       "is_new": false
     },
     {
@@ -510,6 +509,22 @@
       "summary": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.",
       "matched_keywords": [
         "Sicherheit"
+      ],
+      "collected_at": "2027-01-01T01:50:07+00:00",
+      "is_new": false
+    },
+    {
+      "id": "bcdf06f45fcedfc7",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google Gemini: KI-Assistent könnte bald ohne Internetverbindung funktionieren - TopTechNews",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSXVoME84ZU1WdDdqcWJLZjRVLUJSRjA1am1YUk13SGZRYkVKOVpkelRjbkZ5U3QtUktKVkxRbmJlVXB4dW1mSXhsT1NrOVZNMllCWW9xUDRiM1piMjB5Wi1sOVV6Zk9Pdk1qMmktVTRaaTRuTmYyd3NuQ0xYRFk2V3JkWUtGUTRCMFhlcW5LVTVETzZ0T3c?oc=5",
+      "published": "Thu, 31 Dec 2026 06:28:06 GMT",
+      "summary": "Google Gemini: KI-Assistent könnte bald ohne Internetverbindung funktionieren TopTechNews",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
       ],
       "collected_at": "2026-12-31T17:02:17+00:00",
       "is_new": false
@@ -647,21 +662,6 @@
         "KI"
       ],
       "collected_at": "2026-12-31T07:46:30+00:00",
-      "is_new": false
-    },
-    {
-      "id": "ef4690a2f697272e",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet - heise online",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1psRkR3ZS1PeEFJMER6NnU2eDNUejc5OVFYaXMxeWJaa1NMNlN5R1J5V2JKRlhhczlYelBYV2ZQVXQtSFZwR25fd3BKemR1dVNvSnpNV2pnb3c5WnJGTTVQancwZlRCRXFCeEdaZkJJTTRLY3F0MVRfR0E4cGJ3bVM4RmY3M0diWHBXbFU3WmNmVWdwRFE?oc=5",
-      "published": "Wed, 30 Dec 2026 07:19:00 GMT",
-      "summary": "Angriff auf Google: Code zweier KI-Modelle entwendet heise online",
-      "matched_keywords": [
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-30T22:41:53+00:00",
       "is_new": false
     },
     {
@@ -1114,7 +1114,7 @@
   ],
   "pages": [
     {
-      "timestamp": "2026-12-31T17:02:20+00:00",
+      "timestamp": "2027-01-01T01:50:08+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -1126,7 +1126,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2026-12-31T17:02:20+00:00",
+      "timestamp": "2027-01-01T01:50:08+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
