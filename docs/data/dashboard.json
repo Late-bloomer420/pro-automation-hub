@@ -3,7 +3,7 @@
   "timezone": "Europe/Vienna",
   "schedule_hint": "Alle 4 Stunden (6x täglich) via GitHub Actions",
   "summary": {
-    "run_at": "2027-01-01T22:37:21+00:00",
+    "run_at": "2027-01-02T07:37:26+00:00",
     "mode": "live",
     "prices_checked": 3,
     "price_alerts": [],
@@ -21,7 +21,7 @@
   },
   "prices": [
     {
-      "timestamp": "2027-01-01T22:36:57+00:00",
+      "timestamp": "2027-01-02T07:37:02+00:00",
       "tracker_id": "sony-wh1000xm5",
       "name": "Sony WH-1000XM5 Kopfhörer",
       "url": "https://example.com/shop/sony-wh1000xm5",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "timestamp": "2027-01-01T22:36:57+00:00",
+      "timestamp": "2027-01-02T07:37:02+00:00",
       "tracker_id": "kindle-paperwhite",
       "name": "Kindle Paperwhite (16 GB)",
       "url": "https://example.com/shop/kindle-paperwhite",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "timestamp": "2027-01-01T22:36:57+00:00",
+      "timestamp": "2027-01-02T07:37:02+00:00",
       "tracker_id": "ssd-2tb-nvme",
       "name": "Samsung 990 PRO 2TB NVMe SSD",
       "url": "https://example.com/shop/samsung-990-pro-2tb",
@@ -232,7 +232,22 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
+      "is_new": false
+    },
+    {
+      "id": "ce937e1de86d556b",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Google bestätigt Diebstahl von Gemini-4-Code – brisante Frage bleibt offen - Der Standard",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWEtTMWdzbzBkd0JINmJLLV91cUlDVUtwZVptN0ZoWmlNbzI0RUdVTXJTbGVTVHZURFdlNU9xVHk2S1YxYk1sQ3ZyT1BhOXFRTU1HUmRXeGg0dmxnV3Ric0FFemI2TEl1WUxCbURybFg0UDR0SUFjUTU5SzBEc3FSclZBeEZNeENoaE1UTFJFUlhzeHI4UGs5OEpLdjM4OVJ3aExmYkg2Qk9JemstU2I0dXMxR2hjNE9oWm1ncA?oc=5",
+      "published": "Wed, 30 Dec 2026 10:11:00 GMT",
+      "summary": "Google bestätigt Diebstahl von Gemini-4-Code – brisante Frage bleibt offen Der Standard",
+      "matched_keywords": [
+        "Gemini",
+        "Google"
+      ],
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -247,22 +262,7 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
-      "is_new": true
-    },
-    {
-      "id": "ce937e1de86d556b",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Google bestätigt Diebstahl von Gemini-4-Code – brisante Frage bleibt offen - Der Standard",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWEtTMWdzbzBkd0JINmJLLV91cUlDVUtwZVptN0ZoWmlNbzI0RUdVTXJTbGVTVHZURFdlNU9xVHk2S1YxYk1sQ3ZyT1BhOXFRTU1HUmRXeGg0dmxnV3Ric0FFemI2TEl1WUxCbURybFg0UDR0SUFjUTU5SzBEc3FSclZBeEZNeENoaE1UTFJFUlhzeHI4UGs5OEpLdjM4OVJ3aExmYkg2Qk9JemstU2I0dXMxR2hjNE9oWm1ncA?oc=5",
-      "published": "Wed, 30 Dec 2026 10:11:00 GMT",
-      "summary": "Google bestätigt Diebstahl von Gemini-4-Code – brisante Frage bleibt offen Der Standard",
-      "matched_keywords": [
-        "Gemini",
-        "Google"
-      ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -277,7 +277,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -292,7 +292,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -307,7 +307,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -322,7 +322,7 @@
         "Gemini",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -337,7 +337,22 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
+      "is_new": false
+    },
+    {
+      "id": "5b0a2c618e358a20",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Hackerangriff auf Google alarmiert die KI-Branche - Handelsblatt",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVlPX1RleWljejFNczJ1N2pDbS05aXY5RTFESTExSE85aHR1bGRRN25JYmhFZXJ3Y3JRMTZqcDU1emFCbWRQREE1V0x1MGJUMXpFa1ZMLXJ5VGdLN2RmZlRwSV80NjV5Ym9PZ2M5Y1pfZlJpR1ZlM2FqRUozYm1CcjNaYVI2cTZJdEd6TElPT1FQUUlNNnhFOWRxYjliSWlIcG5xQkoxenM0SFpnOU4xZQ?oc=5",
+      "published": "Wed, 30 Dec 2026 12:19:00 GMT",
+      "summary": "Hackerangriff auf Google alarmiert die KI-Branche Handelsblatt",
+      "matched_keywords": [
+        "KI",
+        "Google"
+      ],
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -353,24 +368,22 @@
         "KI",
         "Google"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
-      "id": "509475415304ce1a",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche - NZZ",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFRWOGlBdDZ0WDYwaVliU2dBMnhWcmpsU18wUEFWY0d3cFBwZm8yWlE2RWtzdUlGODEtWm9QVlNqN2Uzd0plZy10X2NhbGl2Y1ZrY1JFeF8zVzNvWTByWi1kUTJ4alhYdGJGbThEN0djbHZlWEgtNUhwOHhQN0ZzV3dVTnBCaHc0LThleUlvVnIwX1FmYS1zRjV6WndFN1Y4d3NXbjBpeUZJdlRQempyMG9LcDl5TVZPbzR3TlpXdmpwdjJXYlRUZ3Y3Si1qcnJVOWVQbA?oc=5",
-      "published": "Wed, 30 Dec 2026 15:46:49 GMT",
-      "summary": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche NZZ",
+      "id": "e4c21dbd68f59210",
+      "source_id": "heise-news",
+      "source_name": "Heise Online Ticker",
+      "title": "heise+ | Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
+      "link": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "published": "2027-01-02T06:02:00+01:00",
+      "summary": "Digital gedrehte Filme aus den 2000er-Jahren sind nur schwer zu restaurieren. Wie gut schlägt sich die KI SamurAI bei diesem trashigen Manga-Spektakel?",
       "matched_keywords": [
-        "Gemini",
-        "KI",
-        "Google"
+        "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
-      "is_new": false
+      "collected_at": "2027-01-02T07:37:15+00:00",
+      "is_new": true
     },
     {
       "id": "f0111eeb10cb70c2",
@@ -383,7 +396,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -397,7 +410,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -411,7 +424,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -426,7 +439,7 @@
         "KI",
         "Sicherheit"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -440,7 +453,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -454,7 +467,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -468,7 +481,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -482,7 +495,7 @@
       "matched_keywords": [
         "KI"
       ],
-      "collected_at": "2027-01-01T22:37:10+00:00",
+      "collected_at": "2027-01-02T07:37:15+00:00",
       "is_new": false
     },
     {
@@ -495,6 +508,22 @@
       "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
       "matched_keywords": [
         "KI"
+      ],
+      "collected_at": "2027-01-02T07:37:15+00:00",
+      "is_new": false
+    },
+    {
+      "id": "509475415304ce1a",
+      "source_id": "ki-google-news",
+      "source_name": "KI & Google Updates (DE)",
+      "title": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche - NZZ",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFRWOGlBdDZ0WDYwaVliU2dBMnhWcmpsU18wUEFWY0d3cFBwZm8yWlE2RWtzdUlGODEtWm9QVlNqN2Uzd0plZy10X2NhbGl2Y1ZrY1JFeF8zVzNvWTByWi1kUTJ4alhYdGJGbThEN0djbHZlWEgtNUhwOHhQN0ZzV3dVTnBCaHc0LThleUlvVnIwX1FmYS1zRjV6WndFN1Y4d3NXbjBpeUZJdlRQempyMG9LcDl5TVZPbzR3TlpXdmpwdjJXYlRUZ3Y3Si1qcnJVOWVQbA?oc=5",
+      "published": "Wed, 30 Dec 2026 15:46:49 GMT",
+      "summary": "Gemini-Hack bei Google: Ein Weckruf für die gesamte KI-Branche NZZ",
+      "matched_keywords": [
+        "Gemini",
+        "KI",
+        "Google"
       ],
       "collected_at": "2027-01-01T22:37:10+00:00",
       "is_new": false
@@ -603,21 +632,6 @@
         "Google"
       ],
       "collected_at": "2026-12-31T17:02:17+00:00",
-      "is_new": false
-    },
-    {
-      "id": "5b0a2c618e358a20",
-      "source_id": "ki-google-news",
-      "source_name": "KI & Google Updates (DE)",
-      "title": "Hackerangriff auf Google alarmiert die KI-Branche - Handelsblatt",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVlPX1RleWljejFNczJ1N2pDbS05aXY5RTFESTExSE85aHR1bGRRN25JYmhFZXJ3Y3JRMTZqcDU1emFCbWRQREE1V0x1MGJUMXpFa1ZMLXJ5VGdLN2RmZlRwSV80NjV5Ym9PZ2M5Y1pfZlJpR1ZlM2FqRUozYm1CcjNaYVI2cTZJdEd6TElPT1FQUUlNNnhFOWRxYjliSWlIcG5xQkoxenM0SFpnOU4xZQ?oc=5",
-      "published": "Wed, 30 Dec 2026 12:19:00 GMT",
-      "summary": "Hackerangriff auf Google alarmiert die KI-Branche Handelsblatt",
-      "matched_keywords": [
-        "KI",
-        "Google"
-      ],
-      "collected_at": "2026-12-31T07:46:30+00:00",
       "is_new": false
     },
     {
@@ -1096,25 +1110,11 @@
       ],
       "collected_at": "2026-12-29T22:37:08+00:00",
       "is_new": false
-    },
-    {
-      "id": "4a0cbd521287990f",
-      "source_id": "heise-news",
-      "source_name": "Heise Online Ticker",
-      "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
-      "link": "https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "published": "2026-12-29T08:00:00+01:00",
-      "summary": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.",
-      "matched_keywords": [
-        "KI"
-      ],
-      "collected_at": "2026-12-29T22:37:08+00:00",
-      "is_new": false
     }
   ],
   "pages": [
     {
-      "timestamp": "2027-01-01T22:37:12+00:00",
+      "timestamp": "2027-01-02T07:37:17+00:00",
       "monitor_id": "status-releases",
       "name": "Produkt-Changelog & Releases",
       "url": "https://example.com/changelog",
@@ -1126,7 +1126,7 @@
       "error": "Abruf fehlgeschlagen für https://example.com/changelog: 404 Client Error: Not Found for url: https://example.com/changelog"
     },
     {
-      "timestamp": "2027-01-01T22:37:12+00:00",
+      "timestamp": "2027-01-02T07:37:17+00:00",
       "monitor_id": "foerderungen-portal",
       "name": "Förderungen & Fristen",
       "url": "https://example.com/foerderungen",
