@@ -1,5 +1,20 @@
 [
   {
+    "id": "baa73e52d0d9a039",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Gemini-Code gestohlen, FBI ermittelt nach Angriff auf Google - Golem",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHlrR2lKY2NxR29JWnNkUkxVV0VfWVRfXy1EOXpQRkpMMlZJNkk2bmd2M1VUZWNyd2RTcEdnR3JOV1VkWG9mUXlsSm03b0E4TzVNN1I5UzRQV09SSXpaeW1RbHUyWnNFMlc5YUVpdktkZlNrckZacVVvM3JSNjFNYi1qeU5veGQ4OWNDNHJtMVlHV0hlODdvRUpZRWdjdTZDZDRtYlZwU1ZVQQ?oc=5",
+    "published": "Sat, 02 Jan 2027 09:16:02 GMT",
+    "summary": "Gemini-Code gestohlen, FBI ermittelt nach Angriff auf Google Golem",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": true
+  },
+  {
     "id": "785c02326a9c7384",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
@@ -11,7 +26,7 @@
       "KI",
       "Google"
     ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
+    "collected_at": "2027-01-02T16:02:12+00:00",
     "is_new": false
   },
   {
@@ -26,23 +41,24 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
+    "collected_at": "2027-01-02T16:02:12+00:00",
     "is_new": false
   },
   {
-    "id": "1d9b04b84af09298",
+    "id": "8304689ba6d9541e",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
-    "title": "KI-Hack bei Google könnte ein GAU sein - FAZ",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEdDWXlUQVBHbXRrekI2NXdWa01TQ21kN1FyVld5RTJOMzJzci0tVE8wZy1MdS1TWThrOUl0ZkE1NFNuamRzUWg3U3UzdHdoSDY4eGYtd25nTmR5eWMxTTd1T3dIOGJROVhWRTNPOU9RRzFqb3hTRmROZVdaQ1h1aG5UNWZzTTJ3S2lTYW9abXZTc1FObWVnN3pDdTBBTHNRUTZya3diNnpHdFN1WlFzeFJ0djR5TlV6UTlfRExMcVk?oc=5",
-    "published": "Fri, 01 Jan 2027 17:45:51 GMT",
-    "summary": "KI-Hack bei Google könnte ein GAU sein FAZ",
+    "title": "Gemini Skills: Google erlaubt unbegrenzt viele kostenlose Anweisungen - BornCity",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMThLR0RJZDVDeVZuZWREWTlxeGZiellydHRSSWF2c2JGUzlsSkI5U3g0VTRPUHItQW55cXJxYS1pYWphRlZHTDkxcVk3cFp3TDl6TUJQUm5Yb01GV0hIMTZpcUdzQmpqOXVhN29ENDZ4aWhVNXNZYUtveWp1T1pBVUc5b20tTERsNFFoRllTVFpKN1VYZzN1c2RmVQ?oc=5",
+    "published": "Sat, 02 Jan 2027 12:22:08 GMT",
+    "summary": "Gemini Skills: Google erlaubt unbegrenzt viele kostenlose Anweisungen BornCity",
     "matched_keywords": [
+      "Gemini",
       "KI",
       "Google"
     ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": false
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": true
   },
   {
     "id": "601530d9ddc8fadb",
@@ -56,7 +72,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
+    "collected_at": "2027-01-02T16:02:12+00:00",
     "is_new": false
   },
   {
@@ -71,7 +87,7 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
+    "collected_at": "2027-01-02T16:02:12+00:00",
     "is_new": false
   },
   {
@@ -86,7 +102,37 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "dae10fd436e6a337",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Hacker haben den Quellcode von Google Gemini gestohlen. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TbWYySW9YdWtVd2NKUXRVZUZWY1JmeXBURkctbDZRajF4dmI3OHFNdzRRbXhxVDAycmVJV0FPcEVFVWZpX3Vud3lEbVZsWHktdEJRNHUxcUhISW1sX1dZLTFlR1BadG5GOGNyZVA0VzdpQQ?oc=5",
+    "published": "Sat, 02 Jan 2027 08:30:56 GMT",
+    "summary": "Hacker haben den Quellcode von Google Gemini gestohlen. Vietnam.vn",
+    "matched_keywords": [
+      "Gemini",
+      "Google"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "ef4690a2f697272e",
+    "source_id": "ki-google-news",
+    "source_name": "KI & Google Updates (DE)",
+    "title": "Angriff auf Google: Code zweier KI-Modelle entwendet - heise online",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1psRkR3ZS1PeEFJMER6NnU2eDNUejc5OVFYaXMxeWJaa1NMNlN5R1J5V2JKRlhhczlYelBYV2ZQVXQtSFZwR25fd3BKemR1dVNvSnpNV2pnb3c5WnJGTTVQancwZlRCRXFCeEdaZkJJTTRLY3F0MVRfR0E4cGJ3bVM4RmY3M0diWHBXbFU3WmNmVWdwRFE?oc=5",
+    "published": "Wed, 30 Dec 2026 07:19:00 GMT",
+    "summary": "Angriff auf Google: Code zweier KI-Modelle entwendet heise online",
+    "matched_keywords": [
+      "KI",
+      "Google"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
     "is_new": false
   },
   {
@@ -101,17 +147,158 @@
       "Gemini",
       "Google"
     ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
+    "collected_at": "2027-01-02T16:02:12+00:00",
     "is_new": false
   },
   {
-    "id": "ef4690a2f697272e",
+    "id": "7effe89c277b230b",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Linux 7.4: Neues für KI, GPUs und eBPF",
+    "link": "https://www.heise.de/hintergrund/Linux-7-4-Neues-fuer-KI-GPUs-und-eBPF-11574364.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2027-01-02T14:10:00+01:00",
+    "summary": "Linux-Kernel 7.4 kommt mit HDMI 2.1 auf AMD-Grafikkarten, stellt sich für KI auf und schraubt an Scheduler und eBPF.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "31c42dc5264d73ca",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "US-Chipgesetz gegen China tritt in Kraft",
+    "link": "https://www.heise.de/news/US-Chipgesetz-gegen-China-tritt-in-Kraft-11574390.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2027-01-02T13:27:00+01:00",
+    "summary": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Dennoch gelten sie jetzt.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "e483eb7739d2125a",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+    "link": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11550541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2027-01-02T10:00:00+01:00",
+    "summary": "XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.",
+    "matched_keywords": [
+      "Sicherheit"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": true
+  },
+  {
+    "id": "e4c21dbd68f59210",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "heise+ | Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
+    "link": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+    "published": "2027-01-02T06:02:00+01:00",
+    "summary": "Digital gedrehte Filme aus den 2000er-Jahren sind nur schwer zu restaurieren. Wie gut schlägt sich die KI SamurAI bei diesem trashigen Manga-Spektakel?",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "f0111eeb10cb70c2",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+    "link": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2027-01-01T08:08:00+01:00",
+    "summary": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "39a42674632118a0",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
+    "link": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-31T13:27:00+01:00",
+    "summary": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "43b75d1f7c92484c",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+    "link": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-31T12:50:00+01:00",
+    "summary": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "7659c71fe275b4ad",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+    "link": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-31T11:07:00+01:00",
+    "summary": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
+    "matched_keywords": [
+      "KI",
+      "Sicherheit"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "d0fb2f4aa8d9bbe6",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+    "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-30T20:00:00+01:00",
+    "summary": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "c7b7d28b1720a01c",
+    "source_id": "heise-news",
+    "source_name": "Heise Online Ticker",
+    "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+    "link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published": "2026-12-30T19:57:00+01:00",
+    "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
+    "matched_keywords": [
+      "KI"
+    ],
+    "collected_at": "2027-01-02T16:02:12+00:00",
+    "is_new": false
+  },
+  {
+    "id": "1d9b04b84af09298",
     "source_id": "ki-google-news",
     "source_name": "KI & Google Updates (DE)",
-    "title": "Angriff auf Google: Code zweier KI-Modelle entwendet - heise online",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1psRkR3ZS1PeEFJMER6NnU2eDNUejc5OVFYaXMxeWJaa1NMNlN5R1J5V2JKRlhhczlYelBYV2ZQVXQtSFZwR25fd3BKemR1dVNvSnpNV2pnb3c5WnJGTTVQancwZlRCRXFCeEdaZkJJTTRLY3F0MVRfR0E4cGJ3bVM4RmY3M0diWHBXbFU3WmNmVWdwRFE?oc=5",
-    "published": "Wed, 30 Dec 2026 07:19:00 GMT",
-    "summary": "Angriff auf Google: Code zweier KI-Modelle entwendet heise online",
+    "title": "KI-Hack bei Google könnte ein GAU sein - FAZ",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEdDWXlUQVBHbXRrekI2NXdWa01TQ21kN1FyVld5RTJOMzJzci0tVE8wZy1MdS1TWThrOUl0ZkE1NFNuamRzUWg3U3UzdHdoSDY4eGYtd25nTmR5eWMxTTd1T3dIOGJROVhWRTNPOU9RRzFqb3hTRmROZVdaQ1h1aG5UNWZzTTJ3S2lTYW9abXZTc1FObWVnN3pDdTBBTHNRUTZya3diNnpHdFN1WlFzeFJ0djR5TlV6UTlfRExMcVk?oc=5",
+    "published": "Fri, 01 Jan 2027 17:45:51 GMT",
+    "summary": "KI-Hack bei Google könnte ein GAU sein FAZ",
     "matched_keywords": [
       "KI",
       "Google"
@@ -146,105 +333,6 @@
       "Gemini",
       "KI",
       "Google"
-    ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "e4c21dbd68f59210",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "heise+ | Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
-    "link": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-    "published": "2027-01-02T06:02:00+01:00",
-    "summary": "Digital gedrehte Filme aus den 2000er-Jahren sind nur schwer zu restaurieren. Wie gut schlägt sich die KI SamurAI bei diesem trashigen Manga-Spektakel?",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": true
-  },
-  {
-    "id": "f0111eeb10cb70c2",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
-    "link": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2027-01-01T08:08:00+01:00",
-    "summary": "Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "39a42674632118a0",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
-    "link": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-31T13:27:00+01:00",
-    "summary": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "43b75d1f7c92484c",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
-    "link": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-31T12:50:00+01:00",
-    "summary": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "7659c71fe275b4ad",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
-    "link": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-31T11:07:00+01:00",
-    "summary": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
-    "matched_keywords": [
-      "KI",
-      "Sicherheit"
-    ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "d0fb2f4aa8d9bbe6",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
-    "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-30T20:00:00+01:00",
-    "summary": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2027-01-02T07:37:15+00:00",
-    "is_new": false
-  },
-  {
-    "id": "c7b7d28b1720a01c",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
-    "link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-30T19:57:00+01:00",
-    "summary": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
-    "matched_keywords": [
-      "KI"
     ],
     "collected_at": "2027-01-02T07:37:15+00:00",
     "is_new": false
@@ -2837,90 +2925,6 @@
     "matched_keywords": [
       "KI",
       "Sicherheit"
-    ],
-    "collected_at": "2026-12-22T07:24:41+00:00",
-    "is_new": false
-  },
-  {
-    "id": "0c42e1a3d2c47bbf",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Heimkino-Jahresrückblick: Unsere liebsten Filme 2026",
-    "link": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-22T06:02:00+01:00",
-    "summary": "Wenn einzelne Blockbuster alle Aufmerksamkeit auf sich ziehen, gehen sehenswerte Filme unter. Unsere Favoriten zeigen, was 2026 abseits davon zu entdecken war.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-22T07:24:41+00:00",
-    "is_new": false
-  },
-  {
-    "id": "691d2c3a2191a570",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
-    "link": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-22T05:40:00+01:00",
-    "summary": "Ein niederländischer IT-Verbrecher soll aus dem Gefängnis heraus zwei Morde in Auftrag gegeben haben. Ein Ziel war ein ehemaliger Googler.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-22T07:24:41+00:00",
-    "is_new": false
-  },
-  {
-    "id": "3a788ce9d86f7da2",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
-    "link": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-22T05:05:00+01:00",
-    "summary": "In ungewöhnlicher Eile und Einigkeit verschärft das US-Parlament Exportverbote für KI-Chips. In beiden Kammern gab es nicht einmal eine Gegenstimme.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-22T07:24:41+00:00",
-    "is_new": false
-  },
-  {
-    "id": "9ea5389d5a599f7c",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
-    "link": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-21T21:09:00+01:00",
-    "summary": "Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.",
-    "matched_keywords": [
-      "Sicherheit"
-    ],
-    "collected_at": "2026-12-22T07:24:41+00:00",
-    "is_new": false
-  },
-  {
-    "id": "470f45078aba840c",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
-    "link": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-21T20:30:00+01:00",
-    "summary": "Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.",
-    "matched_keywords": [
-      "KI"
-    ],
-    "collected_at": "2026-12-22T07:24:41+00:00",
-    "is_new": false
-  },
-  {
-    "id": "bed3e508653b6618",
-    "source_id": "heise-news",
-    "source_name": "Heise Online Ticker",
-    "title": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
-    "link": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "published": "2026-12-21T18:01:00+01:00",
-    "summary": "Wer künftig Zugang zu den leistungsfähigsten KI-Modellen bekommt, könnte auch eine Frage des Geldes sein. OpenAI will am Erfolg seiner Kunden mitverdienen.",
-    "matched_keywords": [
-      "KI"
     ],
     "collected_at": "2026-12-22T07:24:41+00:00",
     "is_new": false
